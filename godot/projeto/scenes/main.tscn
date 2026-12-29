@@ -1,0 +1,55 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://core/game.gd" id="game"]
+[ext_resource type="Script" path="res://core/sim.gd" id="sim"]
+[ext_resource type="PackedScene" path="res://scenes/serra.tscn" id="ground"]
+[ext_resource type="Script" path="res://forest/forest.gd" id="forest"]
+[ext_resource type="Script" path="res://bike/bike.gd" id="bike"]
+[ext_resource type="Script" path="res://weather/weather.gd" id="weather"]
+[ext_resource type="Script" path="res://ui/hud.gd" id="hud"]
+[ext_resource type="Script" path="res://audio/mixer.gd" id="audio"]
+[ext_resource type="Script" path="res://core/editor_preview.gd" id="preview"]
+
+[node name="RastroMX" type="Node3D"]
+script = ExtResource("game")
+
+[node name="Simulacao" type="Node" parent="."]
+script = ExtResource("sim")
+
+[node name="Pista" parent="." instance=ExtResource("ground")]
+
+[node name="Floresta" type="Node3D" parent="."]
+script = ExtResource("forest")
+
+[node name="Moto" type="Node3D" parent="."]
+script = ExtResource("bike")
+
+[node name="Camera" type="Camera3D" parent="."]
+position = Vector3(3.36, 0.72, 2.63)
+rotation = Vector3(-0.22, 0.853, 0)
+current = true
+fov = 39.0
+near = 0.039
+far = 350.0
+
+[node name="Clima" type="Node3D" parent="."]
+script = ExtResource("weather")
+
+[node name="PreviaNoEditor" type="Node3D" parent="."]
+script = ExtResource("preview")
+
+[node name="Audio" type="Node" parent="."]
+script = ExtResource("audio")
+
+[node name="Interface" type="CanvasLayer" parent="."]
+layer = 10
+
+[node name="HUD" type="Control" parent="Interface"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("hud")

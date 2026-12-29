@@ -1,0 +1,1434 @@
+{
+	"audio": "Dummy",
+	"checks": [
+		{
+			"name": "Simulação a 120 Hz",
+			"ok": true
+		},
+		{
+			"name": "Cena inicial disponível",
+			"ok": true
+		},
+		{
+			"name": "Carregamento da cena",
+			"ok": true
+		},
+		{
+			"name": "Ambiente de testes",
+			"ok": true
+		},
+		{
+			"name": "Dados da Copa disponíveis",
+			"ok": true
+		},
+		{
+			"name": "Quatro recordes independentes",
+			"ok": true
+		},
+		{
+			"name": "Câmera principal ativa",
+			"ok": true
+		},
+		{
+			"name": "Modelos completos disponíveis",
+			"ok": true
+		},
+		{
+			"name": "Trilha em reprodução no driver de teste",
+			"ok": true
+		},
+		{
+			"name": "Início · Botões visíveis, navegáveis e sem sobreposição dos centros",
+			"ok": true
+		},
+		{
+			"name": "Campeonato selecionado ao iniciar",
+			"ok": true
+		},
+		{
+			"name": "S destaca corrida rápida",
+			"ok": true
+		},
+		{
+			"name": "W destaca a Copa",
+			"ok": true
+		},
+		{
+			"name": "Copa inicial · Botões visíveis, navegáveis e sem sobreposição dos centros",
+			"ok": true
+		},
+		{
+			"name": "Copa nova sem classificação herdada",
+			"ok": true
+		},
+		{
+			"name": "Seta avança a dificuldade",
+			"ok": true
+		},
+		{
+			"name": "Seta retrocede a dificuldade",
+			"ok": true
+		},
+		{
+			"name": "Controle B retorna ao campeonato no menu",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · settings",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · settings",
+			"ok": true
+		},
+		{
+			"name": "Ajustes abertos",
+			"ok": true
+		},
+		{
+			"name": "Atalho de áudio no painel",
+			"ok": true
+		},
+		{
+			"name": "Silenciamento nos dois barramentos",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · sound",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · sound",
+			"ok": true
+		},
+		{
+			"name": "Botão de áudio restaura o estado",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · low",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · low",
+			"ok": true
+		},
+		{
+			"name": "Qualidade selecionada · low",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · medium",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · medium",
+			"ok": true
+		},
+		{
+			"name": "Qualidade selecionada · medium",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · high",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · high",
+			"ok": true
+		},
+		{
+			"name": "Qualidade selecionada · high",
+			"ok": true
+		},
+		{
+			"name": "Controle visível · music",
+			"ok": true
+		},
+		{
+			"name": "Volume independente · music",
+			"ok": true
+		},
+		{
+			"name": "Zerar apenas o barramento escolhido · music",
+			"ok": true
+		},
+		{
+			"name": "Controle visível · effects",
+			"ok": true
+		},
+		{
+			"name": "Volume independente · effects",
+			"ok": true
+		},
+		{
+			"name": "Zerar apenas o barramento escolhido · effects",
+			"ok": true
+		},
+		{
+			"name": "Esc fecha apenas a gaveta",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · settings",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · settings",
+			"ok": true
+		},
+		{
+			"name": "Ajustes · Botões visíveis, navegáveis e sem sobreposição dos centros",
+			"ok": true
+		},
+		{
+			"name": "Modo manual ao iniciar",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · assist",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · assist",
+			"ok": true
+		},
+		{
+			"name": "Clique ativa o freio assistido",
+			"ok": true
+		},
+		{
+			"name": "F também desliga a assistência nos ajustes",
+			"ok": true
+		},
+		{
+			"name": "LB também liga a assistência nos ajustes",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · close",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · close",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · compare",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · compare",
+			"ok": true
+		},
+		{
+			"name": "Entrar em compare",
+			"ok": true
+		},
+		{
+			"name": "Oficina 3D visível",
+			"ok": true
+		},
+		{
+			"name": "Dados integrais da oficina correspondem ao registro local",
+			"ok": true
+		},
+		{
+			"name": "Contagem de triângulos em cada bancada",
+			"ok": true
+		},
+		{
+			"name": "Mesmo comprimento de exibição em metros",
+			"ok": true
+		},
+		{
+			"name": "Mundos independentes com lente e exposição ACES idênticas",
+			"ok": true
+		},
+		{
+			"name": "Três luzes iguais com as mesmas sombras nas duas bancadas",
+			"ok": true
+		},
+		{
+			"name": "Órbita sincronizada por teclado",
+			"ok": true
+		},
+		{
+			"name": "Zoom sincronizado nas duas câmeras",
+			"ok": true
+		},
+		{
+			"name": "Restaurar a órbita e as lentes",
+			"ok": true
+		},
+		{
+			"name": "Conteúdo da oficina íntegro · tripo",
+			"ok": true
+		},
+		{
+			"name": "Conteúdo da oficina íntegro · astra",
+			"ok": true
+		},
+		{
+			"name": "Conteúdo da oficina íntegro · ref",
+			"ok": true
+		},
+		{
+			"name": "Conteúdo da oficina íntegro · prompt",
+			"ok": true
+		},
+		{
+			"name": "Conteúdo da oficina íntegro · results",
+			"ok": true
+		},
+		{
+			"name": "Conteúdo da oficina íntegro · credits",
+			"ok": true
+		},
+		{
+			"name": "Conteúdo da oficina íntegro · studio_log",
+			"ok": true
+		},
+		{
+			"name": "Oficina mantém a trilha e silencia efeitos da pista",
+			"ok": true
+		},
+		{
+			"name": "Giro automático",
+			"ok": true
+		},
+		{
+			"name": "Pausa do giro",
+			"ok": true
+		},
+		{
+			"name": "Malha ativa",
+			"ok": true
+		},
+		{
+			"name": "Aproximação altera o zoom",
+			"ok": true
+		},
+		{
+			"name": "Afastamento reverte a direção do zoom",
+			"ok": true
+		},
+		{
+			"name": "Enquadramento restaurado",
+			"ok": true
+		},
+		{
+			"name": "Ficha técnica aberta",
+			"ok": true
+		},
+		{
+			"name": "Esc fecha apenas a ficha",
+			"ok": true
+		},
+		{
+			"name": "Entrar em menu",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · quit",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · quit",
+			"ok": true
+		},
+		{
+			"name": "Confirmação de saída começa em Cancelar",
+			"ok": true
+		},
+		{
+			"name": "Cancelar a saída mantém o jogo aberto",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · quick",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · quick",
+			"ok": true
+		},
+		{
+			"name": "Corrida rápida · Botões visíveis, navegáveis e sem sobreposição dos centros",
+			"ok": true
+		},
+		{
+			"name": "Primeira pista selecionada",
+			"ok": true
+		},
+		{
+			"name": "Selecionar pista 2 por tecla",
+			"ok": true
+		},
+		{
+			"name": "Selecionar pista 3 por tecla",
+			"ok": true
+		},
+		{
+			"name": "Selecionar pista 4 por tecla",
+			"ok": true
+		},
+		{
+			"name": "Reinício não pula o seletor",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · stage2",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · stage2",
+			"ok": true
+		},
+		{
+			"name": "Entrar em countdown",
+			"ok": true
+		},
+		{
+			"name": "Largada 3 · Pista e extensão da etapa",
+			"ok": true
+		},
+		{
+			"name": "Largada 3 · Modalidade solicitada",
+			"ok": true
+		},
+		{
+			"name": "Largada 3 · Relógio, postos e parciais zerados",
+			"ok": true
+		},
+		{
+			"name": "Largada 3 · Recorde da pista selecionada",
+			"ok": true
+		},
+		{
+			"name": "Largada 3 · Reiniciar preserva o histórico",
+			"ok": true
+		},
+		{
+			"name": "Largada 3 · Pelotão na cena da corrida",
+			"ok": true
+		},
+		{
+			"name": "Largada 3 · Cinco pilotos com capacete e rodas montados em posição",
+			"ok": true
+		},
+		{
+			"name": "Freio assistido selecionado na largada",
+			"ok": true
+		},
+		{
+			"name": "F volta ao modo manual durante a contagem",
+			"ok": true
+		},
+		{
+			"name": "Entrar em paused",
+			"ok": true
+		},
+		{
+			"name": "Pausa · Botões visíveis, navegáveis e sem sobreposição dos centros",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · assets",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · assets",
+			"ok": true
+		},
+		{
+			"name": "Painel de modelos aberto",
+			"ok": true
+		},
+		{
+			"name": "Botão Y sintético alterna modelos na gaveta",
+			"ok": true
+		},
+		{
+			"name": "B restaura os modelos na gaveta",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · close",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · close",
+			"ok": true
+		},
+		{
+			"name": "Fechar os modelos e retornar à tela de origem",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · resume",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · resume",
+			"ok": true
+		},
+		{
+			"name": "Entrar em countdown",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · pause",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · pause",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · menu",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · menu",
+			"ok": true
+		},
+		{
+			"name": "Entrar em menu",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · time_trial",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · time_trial",
+			"ok": true
+		},
+		{
+			"name": "Contrarrelógio não oferece nível de adversários",
+			"ok": true
+		},
+		{
+			"name": "Pista anterior mantida ao alternar modalidade",
+			"ok": true
+		},
+		{
+			"name": "Direcional seleciona a Arena",
+			"ok": true
+		},
+		{
+			"name": "A abre a pista selecionada",
+			"ok": true
+		},
+		{
+			"name": "Entrar em countdown",
+			"ok": true
+		},
+		{
+			"name": "Largada 4 · Pista e extensão da etapa",
+			"ok": true
+		},
+		{
+			"name": "Largada 4 · Modalidade solicitada",
+			"ok": true
+		},
+		{
+			"name": "Largada 4 · Relógio, postos e parciais zerados",
+			"ok": true
+		},
+		{
+			"name": "Largada 4 · Recorde da pista selecionada",
+			"ok": true
+		},
+		{
+			"name": "Largada 4 · Reiniciar preserva o histórico",
+			"ok": true
+		},
+		{
+			"name": "Largada 4 · Cena solo livre do pelotão anterior",
+			"ok": true
+		},
+		{
+			"name": "Entrar em paused",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · menu",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · menu",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · cup",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · cup",
+			"ok": true
+		},
+		{
+			"name": "Foco em iniciar a Copa",
+			"ok": true
+		},
+		{
+			"name": "Enter inicia a Copa",
+			"ok": true
+		},
+		{
+			"name": "Entrar em countdown",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Pista e extensão da etapa",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Modalidade solicitada",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Relógio, postos e parciais zerados",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Recorde da pista selecionada",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Reiniciar preserva o histórico",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Pelotão na cena da corrida",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Cinco pilotos com capacete e rodas montados em posição",
+			"ok": true
+		},
+		{
+			"name": "copa-pelo-menu · Contagem 3, 2 e 1",
+			"ok": true
+		},
+		{
+			"name": "copa-pelo-menu · Largada autorizada",
+			"ok": true
+		},
+		{
+			"name": "copa-pelo-menu · Chegada sem queda no percurso automático",
+			"ok": true
+		},
+		{
+			"name": "copa-pelo-menu · Estado e numeração consistentes ",
+			"ok": true
+		},
+		{
+			"name": "copa-pelo-menu · Prova completa com tempo positivo",
+			"ok": true
+		},
+		{
+			"name": "copa-pelo-menu · Todos os postos em sequência",
+			"ok": true
+		},
+		{
+			"name": "copa-pelo-menu · Doze setores somam o tempo da prova",
+			"ok": true
+		},
+		{
+			"name": "copa-pelo-menu · Cinco marchas e inclinação para ambos os lados",
+			"ok": true
+		},
+		{
+			"name": "copa-pelo-menu · Suspensão, salto e aterrissagem",
+			"ok": true
+		},
+		{
+			"name": "copa-pelo-menu · Terra e cascalho percorridos",
+			"ok": true
+		},
+		{
+			"name": "copa-pelo-menu · Chão úmido e água na primeira prova",
+			"ok": true
+		},
+		{
+			"name": "copa-pelo-menu · Cinco adversários identificados e em movimento",
+			"ok": true
+		},
+		{
+			"name": "copa-pelo-menu · Posição na pista confere com as ultrapassagens",
+			"ok": true
+		},
+		{
+			"name": "copa-pelo-menu · Centros das motos separados em pelo menos 0,5 m na pista",
+			"ok": true
+		},
+		{
+			"name": "copa-pelo-menu · Resultado da prova ordenado e nomes conferidos",
+			"ok": true
+		},
+		{
+			"name": "copa-pelo-menu · Telemetria registrada",
+			"ok": true
+		},
+		{
+			"name": "copa-pelo-menu · Apenas o recorde da pista atual pode melhorar",
+			"ok": true
+		},
+		{
+			"name": "copa-pelo-menu · Aviso de recorde coerente",
+			"ok": true
+		},
+		{
+			"name": "copa-pelo-menu · Etapas confirmadas uma única vez",
+			"ok": true
+		},
+		{
+			"name": "copa-pelo-menu · Seis pilotos distintos em cada prova",
+			"ok": true
+		},
+		{
+			"name": "copa-pelo-menu · Identidades e números estáveis",
+			"ok": true
+		},
+		{
+			"name": "copa-pelo-menu · Tempos de prova válidos e ordenados",
+			"ok": true
+		},
+		{
+			"name": "copa-pelo-menu · Pontos de cada posição",
+			"ok": true
+		},
+		{
+			"name": "copa-pelo-menu · Tempo e posição do piloto 27 coincidem com a chegada",
+			"ok": true
+		},
+		{
+			"name": "copa-pelo-menu · Geral confere com a soma de pontos, vitórias e tempos",
+			"ok": true
+		},
+		{
+			"name": "copa-pelo-menu · Desempates por vitórias, tempo e identificação",
+			"ok": true
+		},
+		{
+			"name": "copa-pelo-menu · Conservação de 95 pontos e uma vitória por prova",
+			"ok": true
+		},
+		{
+			"name": "copa-pelo-menu · Premiação exclusiva da última etapa",
+			"ok": true
+		},
+		{
+			"name": "Chegada · Botões visíveis, navegáveis e sem sobreposição dos centros",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · standings",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · standings",
+			"ok": true
+		},
+		{
+			"name": "Voltar da classificação preserva o resultado",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · menu",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · menu",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · cup",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · cup",
+			"ok": true
+		},
+		{
+			"name": "Copa em andamento · Botões visíveis, navegáveis e sem sobreposição dos centros",
+			"ok": true
+		},
+		{
+			"name": "Pódio indisponível antes da quarta etapa",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · new_cup",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · new_cup",
+			"ok": true
+		},
+		{
+			"name": "Confirmar nova Copa começa em Cancelar",
+			"ok": true
+		},
+		{
+			"name": "Cancelar preserva o progresso",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · championship",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · championship",
+			"ok": true
+		},
+		{
+			"name": "Entrar em countdown",
+			"ok": true
+		},
+		{
+			"name": "Largada 2 · Pista e extensão da etapa",
+			"ok": true
+		},
+		{
+			"name": "Largada 2 · Modalidade solicitada",
+			"ok": true
+		},
+		{
+			"name": "Largada 2 · Relógio, postos e parciais zerados",
+			"ok": true
+		},
+		{
+			"name": "Largada 2 · Recorde da pista selecionada",
+			"ok": true
+		},
+		{
+			"name": "Largada 2 · Reiniciar preserva o histórico",
+			"ok": true
+		},
+		{
+			"name": "Largada 2 · Pelotão na cena da corrida",
+			"ok": true
+		},
+		{
+			"name": "Largada 2 · Cinco pilotos com capacete e rodas montados em posição",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · pause",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · pause",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · menu",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · menu",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · cup",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · cup",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · new_cup",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · new_cup",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · reset_cup",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · reset_cup",
+			"ok": true
+		},
+		{
+			"name": "Entrar em countdown",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Pista e extensão da etapa",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Modalidade solicitada",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Relógio, postos e parciais zerados",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Recorde da pista selecionada",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Reiniciar preserva o histórico",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Pelotão na cena da corrida",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Cinco pilotos com capacete e rodas montados em posição",
+			"ok": true
+		},
+		{
+			"name": "Confirmar nova Copa limpa classificação e conserva recorde",
+			"ok": true
+		}
+	],
+	"display": "headless",
+	"endedUtc": "2026-12-29T02:57:56",
+	"engine": "4.7.2-stable (official)",
+	"failed": 0,
+	"interactions": [
+		{
+			"from": "menu",
+			"gamepad": 0
+		},
+		{
+			"from": "menu",
+			"gamepad": 1
+		},
+		{
+			"from": "menu",
+			"mouse": "settings"
+		},
+		{
+			"from": "menu",
+			"mouse": "assist"
+		},
+		{
+			"from": "menu",
+			"gamepad": 9
+		},
+		{
+			"from": "menu",
+			"mouse": "close"
+		},
+		{
+			"from": "menu",
+			"mouse": "quit"
+		},
+		{
+			"from": "menu",
+			"mouse": "quick"
+		},
+		{
+			"from": "menu",
+			"mouse": "stage2"
+		},
+		{
+			"from": "paused",
+			"mouse": "resume"
+		},
+		{
+			"from": "countdown",
+			"mouse": "pause"
+		},
+		{
+			"from": "paused",
+			"mouse": "menu"
+		},
+		{
+			"from": "menu",
+			"mouse": "time_trial"
+		},
+		{
+			"from": "menu",
+			"gamepad": 12
+		},
+		{
+			"from": "menu",
+			"gamepad": 0
+		},
+		{
+			"from": "countdown",
+			"gamepad": 6
+		},
+		{
+			"from": "paused",
+			"mouse": "menu"
+		},
+		{
+			"from": "menu",
+			"mouse": "cup"
+		},
+		{
+			"from": "finish",
+			"mouse": "standings"
+		},
+		{
+			"from": "finish",
+			"gamepad": 1
+		},
+		{
+			"from": "finish",
+			"mouse": "menu"
+		},
+		{
+			"from": "menu",
+			"mouse": "cup"
+		},
+		{
+			"from": "menu",
+			"mouse": "new_cup"
+		},
+		{
+			"from": "menu",
+			"gamepad": 0
+		},
+		{
+			"from": "menu",
+			"mouse": "championship"
+		},
+		{
+			"from": "countdown",
+			"mouse": "pause"
+		},
+		{
+			"from": "paused",
+			"mouse": "menu"
+		},
+		{
+			"from": "menu",
+			"mouse": "cup"
+		},
+		{
+			"from": "menu",
+			"mouse": "new_cup"
+		},
+		{
+			"from": "menu",
+			"mouse": "reset_cup"
+		}
+	],
+	"physicsHz": 120,
+	"races": [
+		{
+			"activePeak": 5,
+			"airborneEpisodes": 14,
+			"airborneRivalSamples": 674,
+			"analog": {
+				"brake": true,
+				"gas": true,
+				"steer": true
+			},
+			"best": 109.59137422102012,
+			"championship": true,
+			"checkpoints": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11
+			],
+			"closestRivalPairM": 1.4576712846755981,
+			"computedTable": [
+				{
+					"id": 0,
+					"name": "Você",
+					"number": 27,
+					"points": 25,
+					"time": 109.59137422102012,
+					"wins": 1
+				},
+				{
+					"id": 1,
+					"name": "Bia Lopes",
+					"number": 12,
+					"points": 20,
+					"time": 131.74929580245484,
+					"wins": 0
+				},
+				{
+					"id": 3,
+					"name": "Theo Cruz",
+					"number": 7,
+					"points": 16,
+					"time": 134.95994005093402,
+					"wins": 0
+				},
+				{
+					"id": 2,
+					"name": "Davi Nunes",
+					"number": 84,
+					"points": 13,
+					"time": 137.87062712206628,
+					"wins": 0
+				},
+				{
+					"id": 4,
+					"name": "Luna Reis",
+					"number": 39,
+					"points": 11,
+					"time": 139.5703908063236,
+					"wins": 0
+				},
+				{
+					"id": 5,
+					"name": "Caio Lima",
+					"number": 61,
+					"points": 10,
+					"time": 145.02854189887347,
+					"wins": 0
+				}
+			],
+			"elapsed": 109.59137422102012,
+			"frameChecks": 2192,
+			"gears": [
+				1,
+				2,
+				3,
+				4,
+				5
+			],
+			"grid": true,
+			"id": "copa-pelo-menu",
+			"leanDegrees": [
+				-41.61693086019001,
+				41.3325805516438
+			],
+			"lengthM": 2000.0,
+			"maxCameraStepDegrees": 2.6703199255502246,
+			"maxImpact": 0.9200444146293233,
+			"maxOffsetM": 2.327408674734357,
+			"maxStrokeDifferenceM": 0.1949828436466959,
+			"nearestOpponentM": 1.7318484783172607,
+			"newBest": true,
+			"overlapSamples": 0,
+			"peakSpeedKmh": 102.04886462039644,
+			"position": 1,
+			"positions": [
+				3,
+				2,
+				1
+			],
+			"rankComparisons": 2115,
+			"rankMismatches": 0,
+			"records": [
+				109.59137422102012,
+				-1.0,
+				-1.0,
+				-1.0
+			],
+			"results": [
+				{
+					"color": "(1.0, 0.3765, 0.1059, 1.0)",
+					"id": 0,
+					"name": "Você",
+					"number": 27,
+					"points": 25,
+					"time": 109.59137422102012
+				},
+				{
+					"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+					"id": 1,
+					"name": "Bia Lopes",
+					"number": 12,
+					"points": 20,
+					"time": 131.74929580245484
+				},
+				{
+					"color": "(0.8314, 0.2863, 0.298, 1.0)",
+					"id": 3,
+					"name": "Theo Cruz",
+					"number": 7,
+					"points": 16,
+					"time": 134.95994005093402
+				},
+				{
+					"color": "(1.0, 0.8157, 0.2784, 1.0)",
+					"id": 2,
+					"name": "Davi Nunes",
+					"number": 84,
+					"points": 13,
+					"time": 137.87062712206628
+				},
+				{
+					"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+					"id": 4,
+					"name": "Luna Reis",
+					"number": 39,
+					"points": 11,
+					"time": 139.5703908063236
+				},
+				{
+					"color": "(0.6431, 0.8392, 0.302, 1.0)",
+					"id": 5,
+					"name": "Caio Lima",
+					"number": 61,
+					"points": 10,
+					"time": 145.02854189887347
+				}
+			],
+			"roster": [
+				{
+					"activeSamples": 2192,
+					"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+					"maxS": 1615.4490008821906,
+					"maxSpeed": 23.798728919183738,
+					"minS": 3.55,
+					"name": "Bia Lopes",
+					"number": 12
+				},
+				{
+					"activeSamples": 2192,
+					"color": "(1.0, 0.8157, 0.2784, 1.0)",
+					"maxS": 1547.406982126597,
+					"maxSpeed": 21.276311043514923,
+					"minS": 3.1,
+					"name": "Davi Nunes",
+					"number": 84
+				},
+				{
+					"activeSamples": 2192,
+					"color": "(0.8314, 0.2863, 0.298, 1.0)",
+					"maxS": 1574.8788678805115,
+					"maxSpeed": 23.1989895565333,
+					"minS": -0.54,
+					"name": "Theo Cruz",
+					"number": 7
+				},
+				{
+					"activeSamples": 2192,
+					"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+					"maxS": 1531.2250159951038,
+					"maxSpeed": 21.61260389506252,
+					"minS": -1.17,
+					"name": "Luna Reis",
+					"number": 39
+				},
+				{
+					"activeSamples": 2192,
+					"color": "(0.6431, 0.8392, 0.302, 1.0)",
+					"maxS": 1470.1001917152996,
+					"maxSpeed": 19.94098975693776,
+					"minS": -3.63,
+					"name": "Caio Lima",
+					"number": 61
+				}
+			],
+			"samples": 216,
+			"sha256": "5c54ac5ac501644207d1ec0acaf07b7e14b4b415c81c4317b2be518a50ed1ddc",
+			"splits": [
+				9.895812599000061,
+				9.391882162122288,
+				9.211608348806855,
+				9.565304060965754,
+				9.960341867880054,
+				8.76964482336055,
+				8.546558477151883,
+				9.143034180106511,
+				10.177770560505621,
+				8.845469912352087,
+				9.04152669116769,
+				7.042420537600762
+			],
+			"stage": 0,
+			"surfaces": [
+				"soil",
+				"mud",
+				"gravel",
+				"water"
+			],
+			"trace": "copa-pelo-menu.json"
+		}
+	],
+	"round": "01",
+	"screenshots": {},
+	"snapshots": [
+		{
+			"assist": false,
+			"best": 109.59137422102012,
+			"championship": true,
+			"cup": {
+				"difficulty": 0,
+				"results": [
+					[
+						{
+							"color": "(1.0, 0.3765, 0.1059, 1.0)",
+							"id": 0,
+							"name": "Você",
+							"number": 27,
+							"points": 25,
+							"time": 109.59137422102012
+						},
+						{
+							"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+							"id": 1,
+							"name": "Bia Lopes",
+							"number": 12,
+							"points": 20,
+							"time": 131.74929580245484
+						},
+						{
+							"color": "(0.8314, 0.2863, 0.298, 1.0)",
+							"id": 3,
+							"name": "Theo Cruz",
+							"number": 7,
+							"points": 16,
+							"time": 134.95994005093402
+						},
+						{
+							"color": "(1.0, 0.8157, 0.2784, 1.0)",
+							"id": 2,
+							"name": "Davi Nunes",
+							"number": 84,
+							"points": 13,
+							"time": 137.87062712206628
+						},
+						{
+							"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+							"id": 4,
+							"name": "Luna Reis",
+							"number": 39,
+							"points": 11,
+							"time": 139.5703908063236
+						},
+						{
+							"color": "(0.6431, 0.8392, 0.302, 1.0)",
+							"id": 5,
+							"name": "Caio Lima",
+							"number": 61,
+							"points": 10,
+							"time": 145.02854189887347
+						}
+					]
+				],
+				"round": 1,
+				"standings": [
+					{
+						"color": "(1.0, 0.3765, 0.1059, 1.0)",
+						"id": 0,
+						"name": "Você",
+						"number": 27,
+						"points": 25,
+						"time": 109.59137422102012,
+						"wins": 1
+					},
+					{
+						"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+						"id": 1,
+						"name": "Bia Lopes",
+						"number": 12,
+						"points": 20,
+						"time": 131.74929580245484,
+						"wins": 0
+					},
+					{
+						"color": "(0.8314, 0.2863, 0.298, 1.0)",
+						"id": 3,
+						"name": "Theo Cruz",
+						"number": 7,
+						"points": 16,
+						"time": 134.95994005093402,
+						"wins": 0
+					},
+					{
+						"color": "(1.0, 0.8157, 0.2784, 1.0)",
+						"id": 2,
+						"name": "Davi Nunes",
+						"number": 84,
+						"points": 13,
+						"time": 137.87062712206628,
+						"wins": 0
+					},
+					{
+						"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+						"id": 4,
+						"name": "Luna Reis",
+						"number": 39,
+						"points": 11,
+						"time": 139.5703908063236,
+						"wins": 0
+					},
+					{
+						"color": "(0.6431, 0.8392, 0.302, 1.0)",
+						"id": 5,
+						"name": "Caio Lima",
+						"number": 61,
+						"points": 10,
+						"time": 145.02854189887347,
+						"wins": 0
+					}
+				]
+			},
+			"grid": true,
+			"label": "copa-pelo-menu",
+			"phase": "finish",
+			"podium": false,
+			"position": 1,
+			"records": [
+				109.59137422102012,
+				-1.0,
+				-1.0,
+				-1.0
+			],
+			"stage": 0
+		}
+	],
+	"startedUtc": "2026-12-29T02:57:45",
+	"status": "passed",
+	"suite": "ui",
+	"testProfile": false,
+	"timingEnabled": false,
+	"viewport": [
+		64,
+		64
+	],
+	"workshopFiles": {
+		"astra": {
+			"bytes": 4152228,
+			"sha256": "f839292eeb8ce68e22029a650cdcbc222cb8dd3e105aa46efe5e4df345dbed80"
+		},
+		"credits": {
+			"bytes": 4667,
+			"sha256": "831e6c3f74604c69cb3ad9abea752866ea811c6269b9ed0c242ba594801906eb"
+		},
+		"prompt": {
+			"bytes": 886,
+			"sha256": "a851b077647f9fa1be2e0fb1b2dc30ab45ad7c2764260d252fffb869d1b82982"
+		},
+		"ref": {
+			"bytes": 2622229,
+			"sha256": "54887129e9f3571ce90cf6b9ba30a50606a3737bc13075c1f5d0b20ffd6a484d"
+		},
+		"results": {
+			"bytes": 1818,
+			"sha256": "3250d7e9ddc9863589b3365bce2040652e203d8b5c6193694a7592195df83277"
+		},
+		"studio_log": {
+			"bytes": 96854,
+			"sha256": "3bdd7391294277a54334390fd26bc670c4d105462e56ca30fa58ea9583f782c2"
+		},
+		"tripo": {
+			"bytes": 4072804,
+			"sha256": "8a791d006cbcbd95cba23ad062daf7c05cce32f9aab9f69ebb8783857494b56c"
+		}
+	}
+}

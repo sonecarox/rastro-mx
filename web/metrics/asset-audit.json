@@ -1,0 +1,449 @@
+{
+  "service": "Tripo Studio MCP",
+  "recordedCalls": 170,
+  "credits": 755,
+  "method": "GLB 2, nós da cena ativa, SHA-256 dos bytes, dimensões dos cabeçalhos das imagens incorporadas. Durações a partir dos horários do Studio. Débitos transcritos do histórico do Studio e somados novamente aqui.",
+  "tripo": {
+    "bike": {
+      "model": "Nexus-v2.0-20260801",
+      "processing": "v2.0-20260430",
+      "credits": 155,
+      "instances": 1,
+      "raw": {
+        "filename": "source-assets/tripo/bike.glb",
+        "bytes": 6858444,
+        "sha256": "cc5e6f67c11acbe44d6b1ace57cc0c72434494838db8ed5d1c040b62a74b9730",
+        "triangles": 57683,
+        "uniqueMeshTriangles": 57683,
+        "nodes": 1,
+        "meshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "extensions": [
+          "KHR_mesh_quantization",
+          "EXT_meshopt_compression"
+        ],
+        "embeddedImageSizes": {
+          "color": {
+            "2048x2048": 1
+          },
+          "normal": {
+            "2048x2048": 1
+          },
+          "metallicRoughness": {
+            "2048x2048": 1
+          }
+        }
+      },
+      "final": {
+        "filename": "public/assets/tripo/bike.glb",
+        "bytes": 4072804,
+        "sha256": "8a791d006cbcbd95cba23ad062daf7c05cce32f9aab9f69ebb8783857494b56c",
+        "triangles": 57669,
+        "uniqueMeshTriangles": 57669,
+        "nodes": 138,
+        "meshes": 138,
+        "materials": 138,
+        "textures": 414,
+        "extensions": [
+          "KHR_mesh_quantization",
+          "EXT_meshopt_compression"
+        ],
+        "embeddedImageSizes": {
+          "color": {
+            "512x512": 7,
+            "256x256": 26,
+            "64x64": 31,
+            "32x32": 46,
+            "128x128": 28
+          },
+          "normal": {
+            "512x512": 7,
+            "256x256": 26,
+            "64x64": 31,
+            "32x32": 46,
+            "128x128": 28
+          },
+          "metallicRoughness": {
+            "512x512": 7,
+            "256x256": 26,
+            "64x64": 31,
+            "32x32": 46,
+            "128x128": 28
+          }
+        }
+      }
+    },
+    "glove": {
+      "model": "v3.5-20261108",
+      "processing": "P-v4.0-20261209",
+      "credits": 100,
+      "instances": 2,
+      "raw": {
+        "filename": "source-assets/tripo/glove.glb",
+        "bytes": 3026524,
+        "sha256": "ca1ade7f2d2d8670f659e808c4d7a8cccc163ec95f7dc0b9dd42500060b8be38",
+        "triangles": 153262,
+        "uniqueMeshTriangles": 153262,
+        "nodes": 1,
+        "meshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "extensions": [
+          "KHR_mesh_quantization",
+          "EXT_meshopt_compression"
+        ],
+        "embeddedImageSizes": {
+          "color": {
+            "2048x2048": 1
+          },
+          "normal": {
+            "2048x2048": 1
+          },
+          "metallicRoughness": {
+            "2048x2048": 1
+          }
+        }
+      },
+      "final": {
+        "filename": "public/assets/tripo/glove.glb",
+        "bytes": 1733704,
+        "sha256": "868f09307def57e745cfc6549f382095a152594839df28190048fd88126cf3d1",
+        "triangles": 10223,
+        "uniqueMeshTriangles": 10223,
+        "nodes": 1,
+        "meshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "extensions": [
+          "KHR_mesh_quantization",
+          "EXT_meshopt_compression"
+        ],
+        "embeddedImageSizes": {
+          "color": {
+            "2048x2048": 1
+          },
+          "normal": {
+            "2048x2048": 1
+          },
+          "metallicRoughness": {
+            "1024x1024": 1
+          }
+        }
+      }
+    },
+    "pine": {
+      "model": "v3.5-20261108",
+      "processing": "P-v4.0-20261209",
+      "credits": 100,
+      "instances": 300,
+      "raw": {
+        "filename": "source-assets/tripo/pine.glb",
+        "bytes": 3395080,
+        "sha256": "33d4db17270db5bce942dd21efbee69e31e3889b99cdee2d97aa4b87ae141188",
+        "triangles": 96448,
+        "uniqueMeshTriangles": 96448,
+        "nodes": 1,
+        "meshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "extensions": [
+          "KHR_mesh_quantization",
+          "EXT_meshopt_compression"
+        ],
+        "embeddedImageSizes": {
+          "color": {
+            "2048x2048": 1
+          },
+          "normal": {
+            "2048x2048": 1
+          },
+          "metallicRoughness": {
+            "2048x2048": 1
+          }
+        }
+      },
+      "final": {
+        "filename": "public/assets/tripo/pine.glb",
+        "bytes": 2170308,
+        "sha256": "d956b34b5384329ebc134040002c11e3f0dfa14c2c888a2cfb53f600e8e10fd9",
+        "triangles": 1557,
+        "uniqueMeshTriangles": 1557,
+        "nodes": 1,
+        "meshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "extensions": [
+          "KHR_mesh_quantization",
+          "EXT_meshopt_compression"
+        ],
+        "embeddedImageSizes": {
+          "color": {
+            "2048x2048": 1
+          },
+          "normal": {
+            "2048x2048": 1
+          },
+          "metallicRoughness": {
+            "1024x1024": 1
+          }
+        }
+      }
+    },
+    "fern": {
+      "model": "v3.5-20261108",
+      "processing": "P-v4.0-20261209",
+      "credits": 100,
+      "instances": 776,
+      "raw": {
+        "filename": "source-assets/tripo/fern.glb",
+        "bytes": 3388660,
+        "sha256": "d7d790e8e05723480e4021751275628beb8b0f2dedea5f1c971b57c9d3ea8428",
+        "triangles": 99646,
+        "uniqueMeshTriangles": 99646,
+        "nodes": 1,
+        "meshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "extensions": [
+          "KHR_mesh_quantization",
+          "EXT_meshopt_compression"
+        ],
+        "embeddedImageSizes": {
+          "color": {
+            "2048x2048": 1
+          },
+          "normal": {
+            "2048x2048": 1
+          },
+          "metallicRoughness": {
+            "2048x2048": 1
+          }
+        }
+      },
+      "final": {
+        "filename": "public/assets/tripo/fern.glb",
+        "bytes": 2412828,
+        "sha256": "beba3805ba9b6853723b0c9fc8774ae4a1f15ceef3e339d2e42d34cb2f2a3872",
+        "triangles": 1067,
+        "uniqueMeshTriangles": 1067,
+        "nodes": 1,
+        "meshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "extensions": [
+          "KHR_mesh_quantization",
+          "EXT_meshopt_compression"
+        ],
+        "embeddedImageSizes": {
+          "color": {
+            "2048x2048": 1
+          },
+          "normal": {
+            "2048x2048": 1
+          },
+          "metallicRoughness": {
+            "2048x2048": 1
+          }
+        }
+      }
+    },
+    "rock": {
+      "model": "v3.5-20261108",
+      "processing": "P-v4.0-20261209",
+      "credits": 100,
+      "instances": 298,
+      "raw": {
+        "filename": "source-assets/tripo/rock.glb",
+        "bytes": 3303552,
+        "sha256": "1efa2fd124ab472da82dc9eeef207c5d5a7addb139e158760a6dc7d4f893a152",
+        "triangles": 99512,
+        "uniqueMeshTriangles": 99512,
+        "nodes": 1,
+        "meshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "extensions": [
+          "KHR_mesh_quantization",
+          "EXT_meshopt_compression"
+        ],
+        "embeddedImageSizes": {
+          "color": {
+            "2048x2048": 1
+          },
+          "normal": {
+            "2048x2048": 1
+          },
+          "metallicRoughness": {
+            "2048x2048": 1
+          }
+        }
+      },
+      "final": {
+        "filename": "public/assets/tripo/rock.glb",
+        "bytes": 2140796,
+        "sha256": "c8a134278f63b0aa843648e4ddf3c719acd0ebd2c6363fbc0e2256629af40801",
+        "triangles": 2498,
+        "uniqueMeshTriangles": 2498,
+        "nodes": 1,
+        "meshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "extensions": [
+          "KHR_mesh_quantization",
+          "EXT_meshopt_compression"
+        ],
+        "embeddedImageSizes": {
+          "color": {
+            "2048x2048": 1
+          },
+          "normal": {
+            "2048x2048": 1
+          },
+          "metallicRoughness": {
+            "1024x1024": 1
+          }
+        }
+      }
+    },
+    "log": {
+      "model": "v3.5-20261108",
+      "processing": "P-v4.0-20261209",
+      "credits": 100,
+      "instances": 148,
+      "raw": {
+        "filename": "source-assets/tripo/log.glb",
+        "bytes": 2996836,
+        "sha256": "4f07d5aad7e5199d99cdb13d91a803d6c7ebefb6872f900607fe862fc4365bdc",
+        "triangles": 97746,
+        "uniqueMeshTriangles": 97746,
+        "nodes": 1,
+        "meshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "extensions": [
+          "KHR_mesh_quantization",
+          "EXT_meshopt_compression"
+        ],
+        "embeddedImageSizes": {
+          "color": {
+            "2048x2048": 1
+          },
+          "normal": {
+            "2048x2048": 1
+          },
+          "metallicRoughness": {
+            "2048x2048": 1
+          }
+        }
+      },
+      "final": {
+        "filename": "public/assets/tripo/log.glb",
+        "bytes": 1830612,
+        "sha256": "76d8f8387918f2c46470d75f7474011a0960b59bc9782f5590c3b23c8fbf24d5",
+        "triangles": 3273,
+        "uniqueMeshTriangles": 3273,
+        "nodes": 1,
+        "meshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "extensions": [
+          "KHR_mesh_quantization",
+          "EXT_meshopt_compression"
+        ],
+        "embeddedImageSizes": {
+          "color": {
+            "2048x2048": 1
+          },
+          "normal": {
+            "2048x2048": 1
+          },
+          "metallicRoughness": {
+            "1024x1024": 1
+          }
+        }
+      }
+    },
+    "gate": {
+      "model": "v3.5-20261108",
+      "processing": "P-v4.0-20261209",
+      "credits": 100,
+      "instances": 12,
+      "raw": {
+        "filename": "source-assets/tripo/gate.glb",
+        "bytes": 1740884,
+        "sha256": "4cbe0023652f1c1da37b994ee6030a96dd90607cab74728cb82deafcb665fe08",
+        "triangles": 99792,
+        "uniqueMeshTriangles": 99792,
+        "nodes": 1,
+        "meshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "extensions": [
+          "KHR_mesh_quantization",
+          "EXT_meshopt_compression"
+        ],
+        "embeddedImageSizes": {
+          "color": {
+            "2048x2048": 1
+          },
+          "normal": {
+            "2048x2048": 1
+          },
+          "metallicRoughness": {
+            "2048x2048": 1
+          }
+        }
+      },
+      "final": {
+        "filename": "public/assets/tripo/gate.glb",
+        "bytes": 1307172,
+        "sha256": "fbf2a712b1939663494ae3f957e99c69aca4db2655fd7c7d2cbf7461ca396f0a",
+        "triangles": 6920,
+        "uniqueMeshTriangles": 6920,
+        "nodes": 1,
+        "meshes": 1,
+        "materials": 1,
+        "textures": 3,
+        "extensions": [
+          "KHR_mesh_quantization",
+          "EXT_meshopt_compression"
+        ],
+        "embeddedImageSizes": {
+          "color": {
+            "2048x2048": 1
+          },
+          "normal": {
+            "2048x2048": 1
+          },
+          "metallicRoughness": {
+            "1024x1024": 1
+          }
+        }
+      }
+    }
+  },
+  "native": {
+    "filename": "public/assets/astra-control/bike.glb",
+    "bytes": 4152228,
+    "sha256": "f839292eeb8ce68e22029a650cdcbc222cb8dd3e105aa46efe5e4df345dbed80",
+    "triangles": 93830,
+    "uniqueMeshTriangles": 93830,
+    "nodes": 47,
+    "meshes": 47,
+    "materials": 11,
+    "textures": 6,
+    "extensions": [],
+    "embeddedImageSizes": {
+      "color": {
+        "512x512": 3
+      },
+      "normal": {
+        "256x256": 3
+      }
+    }
+  },
+  "cc0Files": 16,
+  "studioSourceBytes": 24709980,
+  "studioDeliveredBytes": 15668224
+}

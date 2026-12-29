@@ -1,0 +1,251 @@
+{
+  "provider": "ElevenLabs",
+  "model": "eleven_text_to_sound_v3",
+  "sources": {
+    "areia1": {
+      "file": "areia1.ogg",
+      "sha256": "b029026b52150d28be03b4314783f03c391a9226735a934be0cc5e18d6ee139d",
+      "library": "acervo",
+      "evidence": "Créditos e SHA-256 do acervo ElevenLabs Sound Effects v3"
+    },
+    "areia2": {
+      "file": "areia2.ogg",
+      "sha256": "c16ccdd0bf44134184ba9caba29846064becd035afd5715b5a577be8ebd5dad0",
+      "library": "acervo",
+      "evidence": "Créditos e SHA-256 do acervo ElevenLabs Sound Effects v3"
+    },
+    "areia3": {
+      "file": "areia3.ogg",
+      "sha256": "a72b0a820c0f60a47f749fee2bb70fe26e8ea59d294888304df3d8c0d9b30d1d",
+      "library": "acervo",
+      "evidence": "Créditos e SHA-256 do acervo ElevenLabs Sound Effects v3"
+    },
+    "countdown_beep": {
+      "file": "sfx_countdown_beep.mp3",
+      "sha256": "90ea742d7a7ec6c2c8b0b1278a7291273e33a7418352355877b778c79cee3672",
+      "library": "acervo",
+      "evidence": "Registro de geração ElevenLabs Sound Effects v3",
+      "generation_id": "chJKLNCH6Y3dfxfyij5p"
+    },
+    "countdown_go": {
+      "file": "sfx_countdown_go.mp3",
+      "sha256": "ab8d58631e9e23eb6b62d6883ff42dc120414d872c82b0cb2cea7d4fdd649d73",
+      "library": "acervo",
+      "evidence": "Registro de geração ElevenLabs Sound Effects v3",
+      "generation_id": "Wuw8KSJzAn2SED5CQHAz"
+    },
+    "credits_tick": {
+      "file": "sfx_credits_tick.mp3",
+      "sha256": "93349a313802c72d1f63352540c2f8a04b35bda26ed4972fb1a447daa8760b86",
+      "library": "acervo",
+      "evidence": "Registro de geração ElevenLabs Sound Effects v3",
+      "generation_id": "OE3qg55Fh5z4TvIOH0ov"
+    },
+    "crowd_cheer": {
+      "file": "sfx_crowd_cheer.mp3",
+      "sha256": "2798bcbcb22830304a87f5bd8dd7560aaa4d104c4a370220997fce9bc848009b",
+      "library": "acervo",
+      "evidence": "Registro de geração ElevenLabs Sound Effects v3",
+      "generation_id": "QndluQdPOKZNfZ2pyTe6"
+    },
+    "crowd_loop": {
+      "file": "sfx_crowd_loop.mp3",
+      "sha256": "283aa457791c3928338e28c42eb150099139ef96b59d7d8abc3bdf32b105b955",
+      "library": "acervo",
+      "evidence": "Registro de geração ElevenLabs Sound Effects v3",
+      "generation_id": "qjFckHfv2gXaNKVvapGU"
+    },
+    "drift_sparks_loop": {
+      "file": "sfx_drift_sparks_loop.mp3",
+      "sha256": "79f86705421046a7b5ce405612fb9a0bb655ac45366d7c4269c63544894debae",
+      "library": "acervo",
+      "evidence": "Registro de geração ElevenLabs Sound Effects v3",
+      "generation_id": "1KTQeEtodnpHiTdFiNGl"
+    },
+    "engine_hover_loop": {
+      "file": "sfx_engine_hover_loop.mp3",
+      "sha256": "ee4438b5abc08f72a12a61c47e64747496c1e30ad70d5e5ccf26f35d23f98d67",
+      "library": "acervo",
+      "evidence": "Registro de geração ElevenLabs Sound Effects v3",
+      "generation_id": "PXR8g5uGCaAQRQMxCr6e"
+    },
+    "engine_turbine_high_loop": {
+      "file": "sfx_engine_turbine_high_loop.mp3",
+      "sha256": "32bf3d67f79e345fc3c7e1481dafa5be540281c125b9bfd27a097d0b9ded5932",
+      "library": "acervo",
+      "evidence": "Registro de geração ElevenLabs Sound Effects v3",
+      "generation_id": "yb88MOTQMBXJXISGV4HL"
+    },
+    "landing": {
+      "file": "sfx_landing.mp3",
+      "sha256": "8061caddd9e1d6f309182501495a5bf090037ab3610b253f1e9a067c409de123",
+      "library": "acervo",
+      "evidence": "Registro de geração ElevenLabs Sound Effects v3",
+      "generation_id": "4vVc8Q6U6XI6aNmH02Oi"
+    },
+    "lap_chime": {
+      "file": "sfx_lap_chime.mp3",
+      "sha256": "68106a2c045d275bcf192bd507207bb2470a4debff83bf4f647152a2422f759b",
+      "library": "acervo",
+      "evidence": "Registro de geração ElevenLabs Sound Effects v3",
+      "generation_id": "g00SAni5xSAMiqVq43uo"
+    },
+    "mergulho": {
+      "file": "mergulho.ogg",
+      "sha256": "a27a84a7daae64634dfc0e488dc70433cf045829d126ec652475713da3475219",
+      "library": "acervo",
+      "evidence": "Créditos e SHA-256 do acervo ElevenLabs Sound Effects v3"
+    },
+    "nitro_boost": {
+      "file": "sfx_nitro_boost.mp3",
+      "sha256": "98b2e523098c383c36edc24321bc8dc206a800e111a0e1f43481f355d53241b7",
+      "library": "acervo",
+      "evidence": "Registro de geração ElevenLabs Sound Effects v3",
+      "generation_id": "wMcuLbuJiBQVeQjaoVWh"
+    },
+    "nitro_loop": {
+      "file": "sfx_nitro_loop.mp3",
+      "sha256": "346a4fb045bbcd756ac80359b46bdd262e6cb5168a16cce2441fcedd7a1056b2",
+      "library": "acervo",
+      "evidence": "Registro de geração ElevenLabs Sound Effects v3",
+      "generation_id": "GXBhU0Ef1ASuuiomk6ZK"
+    },
+    "ondas": {
+      "file": "ondas.ogg",
+      "sha256": "7db12c5a717d6166d081753f56b4e58df1a4ac69b907c29e8a6f03d43f7d9cba",
+      "library": "acervo",
+      "evidence": "Créditos e SHA-256 do acervo ElevenLabs Sound Effects v3"
+    },
+    "passaro1": {
+      "file": "passaro1.wav",
+      "sha256": "2b64d011e7948f036cada05a35b9980185deda5f7ad8f3f5de9bcb80f3a65a21",
+      "library": "acervo",
+      "evidence": "Créditos e SHA-256 do acervo ElevenLabs Sound Effects v3"
+    },
+    "passaro2": {
+      "file": "passaro2.wav",
+      "sha256": "ec1c9e26114b6dd22ba34161049a40715b7ce5e42cc6e65b8461a603e88a49d2",
+      "library": "acervo",
+      "evidence": "Créditos e SHA-256 do acervo ElevenLabs Sound Effects v3"
+    },
+    "passaro3": {
+      "file": "passaro3.wav",
+      "sha256": "a3b81cb8737a66de9f778492fe9e7acbcc579ffce5dbc185770a7717719cda0d",
+      "library": "acervo",
+      "evidence": "Créditos e SHA-256 do acervo ElevenLabs Sound Effects v3"
+    },
+    "pedra1": {
+      "file": "pedra1.ogg",
+      "sha256": "0667bcbdb65e4d873f4229d62c49ca8310c415bb4d2486b05afa068b61acb5ad",
+      "library": "acervo",
+      "evidence": "Créditos e SHA-256 do acervo ElevenLabs Sound Effects v3"
+    },
+    "pedra2": {
+      "file": "pedra2.ogg",
+      "sha256": "67189a6c21f76853db2a064baa480215a3f89dd5e12648e180b11118c57adc93",
+      "library": "acervo",
+      "evidence": "Créditos e SHA-256 do acervo ElevenLabs Sound Effects v3"
+    },
+    "pedra3": {
+      "file": "pedra3.ogg",
+      "sha256": "0f1b31ccdfa4bfd6140144607af324e2eb68899f63edfbb5d31f585c116e06e1",
+      "library": "acervo",
+      "evidence": "Créditos e SHA-256 do acervo ElevenLabs Sound Effects v3"
+    },
+    "rain_loop": {
+      "file": "sfx_rain_loop.mp3",
+      "sha256": "7b5017d54a67a7222a422bcfab5d2c77ff5b4772bfb1ee20361a6dd42ff0bc5c",
+      "library": "acervo",
+      "evidence": "Registro de geração ElevenLabs Sound Effects v3",
+      "generation_id": "JqsYErsSNFGQwh8QUxix"
+    },
+    "sandstorm_loop": {
+      "file": "sfx_sandstorm_loop.mp3",
+      "sha256": "1e8b7e5c5da6e14a0d79c4e6e69100e5083f3a2e9674f1f1e021f8921b8200a9",
+      "library": "acervo",
+      "evidence": "Registro de geração ElevenLabs Sound Effects v3",
+      "generation_id": "JvjF2h8bHwDJaaE6jIIi"
+    },
+    "shunt_impact": {
+      "file": "sfx_shunt_impact.mp3",
+      "sha256": "bc27d8300cfe2b85b7909ad6036f09b4d7e3590e54ed12ae34f26eb8bf7e39ef",
+      "library": "acervo",
+      "evidence": "Registro de geração ElevenLabs Sound Effects v3",
+      "generation_id": "N5pwGfVJ2Lu4OiwocA9G"
+    },
+    "slipstream_loop": {
+      "file": "sfx_slipstream_loop.mp3",
+      "sha256": "d40665886112ab23ec444398ff787b27632ed9c34c780d3ddca9c011274dc313",
+      "library": "acervo",
+      "evidence": "Registro de geração ElevenLabs Sound Effects v3",
+      "generation_id": "gCXF6uC1rur7ZvabP7tB, PFYe8QNYdJhjqIKhulwR"
+    },
+    "snap": {
+      "file": "OBJCont-An_old_wooden_treasu-Elevenlabs.wav",
+      "sha256": "c6cbd6e74dc23086c567fcb9a9d9bddd19718527c1786183655b250e9930114a",
+      "library": "acervo",
+      "evidence": "Créditos e SHA-256 do acervo ElevenLabs Sound Effects v3"
+    },
+    "steel": {
+      "file": "WEAPSwrd-A_single_perfect_swo-Elevenlabs.wav",
+      "sha256": "3075f6cc3c984b7d83a50d4fdb29acb1edd520cd3ef7574b91154429edb871a1",
+      "library": "acervo",
+      "evidence": "Créditos e SHA-256 do acervo ElevenLabs Sound Effects v3"
+    },
+    "takedown": {
+      "file": "sfx_takedown.mp3",
+      "sha256": "55c46ab0ab4caab12490c3308b7a2f91cd95f774055ac71fa675ed98afeb18ec",
+      "library": "acervo",
+      "evidence": "Registro de geração ElevenLabs Sound Effects v3",
+      "generation_id": "MFWjBo0ITp2HoQXTBi8q"
+    },
+    "thunder_a": {
+      "file": "sfx_thunder_a.mp3",
+      "sha256": "20f30f6b65b01a4964a92074cae62ca7477238e90bdb153f95813c8e6b987bc4",
+      "library": "acervo",
+      "evidence": "Registro de geração ElevenLabs Sound Effects v3",
+      "generation_id": "3MAZFB38Z7tRZ1Ctzzo9"
+    },
+    "ui_click": {
+      "file": "sfx_ui_click.mp3",
+      "sha256": "6f4bcb19b77004f3bddb73818adaffc455a18063a7d2291e490bf2d258428f8b",
+      "library": "acervo",
+      "evidence": "Registro de geração ElevenLabs Sound Effects v3",
+      "generation_id": "5UoCAlqEnoG1k94VLhzB"
+    },
+    "ui_hover": {
+      "file": "sfx_ui_hover.mp3",
+      "sha256": "90ee772508775442cba212ee08dbb0907eabd85ccffd4d00aa5c64c1ac3497d6",
+      "library": "acervo",
+      "evidence": "Registro de geração ElevenLabs Sound Effects v3",
+      "generation_id": "E5b2GO5LGuZCUNMMy7n4"
+    },
+    "ui_upgrade_purchase": {
+      "file": "sfx_ui_upgrade_purchase.mp3",
+      "sha256": "6745d36bea1e6a34e515b1d109684aee7d058eafc1c066150ecb35d087d0f412",
+      "library": "acervo",
+      "evidence": "Registro de geração ElevenLabs Sound Effects v3",
+      "generation_id": "ejwIWP6paheGnR2QcmBj"
+    },
+    "wall_scrape_loop": {
+      "file": "sfx_wall_scrape_loop.mp3",
+      "sha256": "e60498b1cedb7f968184d6ad2a4719ee154c77ce63525397829f3ccf1f8b1eab",
+      "library": "acervo",
+      "evidence": "Registro de geração ElevenLabs Sound Effects v3",
+      "generation_id": "99YOdqcCZC1gqPSueH5i"
+    },
+    "water": {
+      "file": "WATRLap-Calm_night_harbor,_g-Elevenlabs.wav",
+      "sha256": "181ace70cd08a1f6f2cd8d969938615a1ddfbce0a165dde2f13c50b8a043bf8a",
+      "library": "acervo",
+      "evidence": "Créditos e SHA-256 do acervo ElevenLabs Sound Effects v3"
+    },
+    "wind_loop": {
+      "file": "sfx_wind_loop.mp3",
+      "sha256": "316d8bef77d90d6d7a617a44c6dbb1a3f657de140edc59c1a7c3dbfd8a10c87f",
+      "library": "acervo",
+      "evidence": "Registro de geração ElevenLabs Sound Effects v3",
+      "generation_id": "vFVurkhZHNABkH7NVi8S"
+    }
+  }
+}

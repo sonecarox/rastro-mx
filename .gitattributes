@@ -1,0 +1,13 @@
+# Preserve byte-exact source files and the checksums of archived test fixtures.
+* -text
+*.glb binary
+*.hdr binary
+*.jpg binary
+*.mp3 binary
+*.png binary
+*.res binary
+*.scn binary
+*.ttf binary
+*.wav binary
+*.webp binary
+*.zip binary

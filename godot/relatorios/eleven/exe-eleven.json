@@ -1,0 +1,223 @@
+{
+  "checks": 391,
+  "failures": [],
+  "motor": [
+    {
+      "dominant": "idle",
+      "hz": 16.8780479431152,
+      "pitch": 1.0548779964447,
+      "rpm": 2050.0
+    },
+    {
+      "dominant": "mid",
+      "hz": 31.861291885376,
+      "pitch": 0.995665371417999,
+      "rpm": 3840.0
+    },
+    {
+      "dominant": "high",
+      "hz": 79.9814605712891,
+      "pitch": 0.999768257141113,
+      "rpm": 9600.0
+    },
+    {
+      "dominant": "high",
+      "hz": 110.150890350342,
+      "pitch": 1.37688612937927,
+      "rpm": 13200.0
+    }
+  ],
+  "players": 33,
+  "samples": {
+    "chain": {
+      "channels": 1.0,
+      "frames": 120000,
+      "loop": true,
+      "pcmSha256": "c525dd4d1844579ad80364bc075316f3fe9a7c59725b5a88d83edf6533023009"
+    },
+    "count": {
+      "channels": 1.0,
+      "frames": 9024,
+      "loop": false,
+      "pcmSha256": "d2394dc9f34e907d2c8aedf7ea2dedd1d3312a3dde88f8e6271c7e5891a75cfb"
+    },
+    "crash": {
+      "channels": 1.0,
+      "frames": 45120,
+      "loop": false,
+      "pcmSha256": "60f3ffec5d72f9c64f1ce8f4996f2e2861d5747417b68a21fa62775ee59c8e5b"
+    },
+    "dirt": {
+      "channels": 1.0,
+      "frames": 183360,
+      "loop": true,
+      "pcmSha256": "e666e5369cf0bf8bc7b5e831e359042ec1af0e8336b74bb25031790d2a990966"
+    },
+    "drops": {
+      "channels": 2.0,
+      "frames": 351360,
+      "loop": true,
+      "pcmSha256": "de2569bffe3ec7328d8ee256b07c88e4ec9b5ece425f4ecdf4449536a4a4071f"
+    },
+    "exhaust": {
+      "channels": 1.0,
+      "frames": 144000,
+      "loop": true,
+      "pcmSha256": "06777905c093cc621fdc396a85795bbbe2ce9f909807f4f98d6441863d22cb5c"
+    },
+    "finish": {
+      "channels": 1.0,
+      "frames": 39696,
+      "loop": false,
+      "pcmSha256": "b7d08c4db4ad8127d96d78faff9248ff32bdf0dd7dcdcb6caa6a939f0ce3ea67"
+    },
+    "gate": {
+      "channels": 1.0,
+      "frames": 7488,
+      "loop": false,
+      "pcmSha256": "fed2fb25f76a31e26247d996ca68fd218fc49e6636b960e86af4bd581eb9e793"
+    },
+    "gear": {
+      "channels": 1.0,
+      "frames": 10848,
+      "loop": false,
+      "pcmSha256": "6ee7e8289c93f5df978373f6049b7e65a99f115de4fbcf5c8269c9df6fc988b2"
+    },
+    "go": {
+      "channels": 1.0,
+      "frames": 24576,
+      "loop": false,
+      "pcmSha256": "e15f1bf3bc912c26486a0bb7936901c3ad4bd35df33be997cb95f86f983d779b"
+    },
+    "gravel": {
+      "channels": 1.0,
+      "frames": 157440,
+      "loop": true,
+      "pcmSha256": "62bea5dce6bbb177a58b3cb41d9216ffc778956d6a38dd6323810998ebd0459d"
+    },
+    "grit": {
+      "channels": 2.0,
+      "frames": 195840,
+      "loop": true,
+      "pcmSha256": "5ebf45c85728d03ec3245518cb331693317756e770673ccaf34dff777a15b0a9"
+    },
+    "high": {
+      "channels": 1.0,
+      "frames": 115200,
+      "loop": true,
+      "pcmSha256": "eb5da665f4412bb601c1aa83c9a7feed053a3aee8aaf78aecd57ba7154db17f3"
+    },
+    "hover": {
+      "channels": 1.0,
+      "frames": 3744,
+      "loop": false,
+      "pcmSha256": "73f50eb1e19723f035e97aa5467b61c4d5480cd35e7954747dd2eadcc57a3b30"
+    },
+    "idle": {
+      "channels": 1.0,
+      "frames": 204000,
+      "loop": true,
+      "pcmSha256": "e6a6659d9c1f7462281edba1b4c7215a5e272d0beb5a5b7b3a850e4dd117562a"
+    },
+    "landing": {
+      "channels": 1.0,
+      "frames": 24720,
+      "loop": false,
+      "pcmSha256": "809b56dbda87081e0c74cc83bb53d0dfb28418f03eb778813cf9e552274cb1aa"
+    },
+    "mid": {
+      "channels": 1.0,
+      "frames": 138000,
+      "loop": true,
+      "pcmSha256": "d7169408be9e00cbca74841d269b6ee1fa2be0e940199c5197b986feb631d35c"
+    },
+    "mud": {
+      "channels": 1.0,
+      "frames": 159360,
+      "loop": true,
+      "pcmSha256": "a80601ff2c3d6633f811e1ea6783b5cc7ac7674e24143982fcf97c07df8c79b1"
+    },
+    "music": {
+      "channels": 2.0,
+      "frames": 5440000,
+      "loop": true,
+      "pcmSha256": "b4c5ecfafa811a23118b03ca761b94fe848c0e08700540a7928c3bb2da72dc88"
+    },
+    "rain": {
+      "channels": 2.0,
+      "frames": 541920,
+      "loop": true,
+      "pcmSha256": "7d0beee3654e4c254b187521180ecd0fe9d6f200fcf0327613c2fd928144bd76"
+    },
+    "select": {
+      "channels": 1.0,
+      "frames": 8688,
+      "loop": false,
+      "pcmSha256": "1effe56552bd251e3e74148e1ed8d26801db8e0d775e5df756d22ac20f29a47f"
+    },
+    "skid": {
+      "channels": 1.0,
+      "frames": 113760,
+      "loop": true,
+      "pcmSha256": "4526f620708c0979fbdeefd8c20034b1da074414a81496ca5f290b9576512a27"
+    },
+    "splash": {
+      "channels": 1.0,
+      "frames": 49920,
+      "loop": false,
+      "pcmSha256": "5d399509dedf9e66dd84ae95199b897d57845c2afaecb9aa92ea75b8a834450a"
+    },
+    "stands": {
+      "channels": 2.0,
+      "frames": 488160,
+      "loop": true,
+      "pcmSha256": "d1691eb6d3d71c4f9ba1b3a4acebb14514a0db5199a501c508975c7671573bea"
+    },
+    "surf": {
+      "channels": 2.0,
+      "frames": 1192320,
+      "loop": true,
+      "pcmSha256": "22a83f45ffae7e87ea840ab585b73956b35f48e8e031bb368389e04f422ff781"
+    },
+    "thump": {
+      "channels": 1.0,
+      "frames": 12336,
+      "loop": false,
+      "pcmSha256": "efd7c99b3cdfca91e01b576211b7220ab90f2d7194f03db766b426b7f240f49e"
+    },
+    "valley": {
+      "channels": 2.0,
+      "frames": 795840,
+      "loop": true,
+      "pcmSha256": "4be941e46b6425e5cdeefe12068ed4ef63476d515231746afc44077ba39b5c2e"
+    },
+    "wind": {
+      "channels": 2.0,
+      "frames": 320160,
+      "loop": true,
+      "pcmSha256": "85d2ef406972362ee94fa345e5da61adb49da623e3530bfa8ebfa0e1370c8241"
+    }
+  },
+  "stages": [
+    {
+      "active": "rain",
+      "gain": 0.130339965224266,
+      "index": 0
+    },
+    {
+      "active": "valley",
+      "gain": 0.0988518819212914,
+      "index": 1
+    },
+    {
+      "active": "surf",
+      "gain": 0.14694656431675,
+      "index": 2
+    },
+    {
+      "active": "stands",
+      "gain": 0.142723947763443,
+      "index": 3
+    }
+  ]
+}

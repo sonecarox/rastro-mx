@@ -1,0 +1,137 @@
+{
+	"audio": "Dummy",
+	"checks": [
+		{
+			"name": "Simulação a 120 Hz",
+			"ok": true
+		},
+		{
+			"name": "Perfil de teste isolado",
+			"ok": true
+		},
+		{
+			"name": "Empate triplo · Etapas confirmadas uma única vez",
+			"ok": true
+		},
+		{
+			"name": "Empate triplo · Seis pilotos distintos em cada prova",
+			"ok": true
+		},
+		{
+			"name": "Empate triplo · Identidades e números estáveis",
+			"ok": true
+		},
+		{
+			"name": "Empate triplo · Tempos de prova válidos e ordenados",
+			"ok": true
+		},
+		{
+			"name": "Empate triplo · Pontos de cada posição",
+			"ok": true
+		},
+		{
+			"name": "Empate triplo · Tempo e posição do piloto 27 coincidem com a chegada",
+			"ok": true
+		},
+		{
+			"name": "Empate triplo · Geral confere com a soma de pontos, vitórias e tempos",
+			"ok": true
+		},
+		{
+			"name": "Empate triplo · Desempates por vitórias, tempo e identificação",
+			"ok": true
+		},
+		{
+			"name": "Empate triplo · Conservação de 95 pontos e uma vitória por prova",
+			"ok": true
+		},
+		{
+			"name": "Desempate por vitórias antes do tempo total",
+			"ok": true
+		},
+		{
+			"name": "Desempate pelo identificador quando o tempo também empata",
+			"ok": true
+		},
+		{
+			"name": "Empate na linha de chegada",
+			"ok": true
+		},
+		{
+			"name": "Quinta etapa descartada durante recuperação",
+			"ok": true
+		},
+		{
+			"name": "Oito formatos inválidos preservam apenas as etapas anteriores válidas",
+			"ok": true
+		},
+		{
+			"name": "Arquivo sem lista de provas começa com placar zerado",
+			"ok": true
+		},
+		{
+			"name": "Criar amostra de perfil da edição anterior",
+			"ok": true
+		},
+		{
+			"name": "Leitura restrita ao perfil descartável",
+			"ok": true
+		},
+		{
+			"name": "Migração do recorde da Serra apenas para a pista original",
+			"ok": true
+		},
+		{
+			"name": "Preferências antigas preservadas",
+			"ok": true
+		},
+		{
+			"name": "Perfil antigo inicia com frenagem manual",
+			"ok": true
+		},
+		{
+			"name": "Nenhuma etapa inventada na migração",
+			"ok": true
+		},
+		{
+			"name": "Gravação concluída e sem arquivo temporário pendente",
+			"ok": true
+		},
+		{
+			"name": "Freio assistido preservado em nova instância",
+			"ok": true
+		},
+		{
+			"name": "Leitura dos quatro recordes em uma nova instância",
+			"ok": true
+		},
+		{
+			"name": "Preferência de categoria independente da Copa iniciada",
+			"ok": true
+		},
+		{
+			"name": "Classificação reconstruída a partir dos tempos gravados",
+			"ok": true
+		},
+		{
+			"name": "Perfil descartável liberado",
+			"ok": true
+		}
+	],
+	"display": "headless",
+	"endedUtc": "2026-12-29T03:14:48",
+	"engine": "4.7.2-stable (official)",
+	"failed": 0,
+	"interactions": [],
+	"physicsHz": 120,
+	"races": [],
+	"round": "02",
+	"screenshots": {},
+	"snapshots": [],
+	"startedUtc": "2026-12-29T03:14:48",
+	"status": "passed",
+	"suite": "rules",
+	"syntheticFixtures": true,
+	"testProfile": true,
+	"timingEnabled": false
+}

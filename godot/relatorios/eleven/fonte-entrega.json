@@ -1,0 +1,98 @@
+{
+	"audio": {
+		"afterLoop": {
+			"frames": 12288,
+			"peak": 0.210640892386436,
+			"rms": 0.0637038886051642
+		},
+		"engine": {
+			"frames": 16384,
+			"peak": 0.246524140238762,
+			"rms": 0.0593815264936965
+		},
+		"loopPositions": [
+			113.245979309082,
+			0.339312493801117
+		],
+		"music": {
+			"frames": 12288,
+			"peak": 0.315202176570892,
+			"rms": 0.0619269533007807
+		},
+		"muted": {
+			"frames": 8192,
+			"peak": 0.0,
+			"rms": 0.0
+		},
+		"studio": {
+			"frames": 8192,
+			"peak": 0.432589203119278,
+			"rms": 0.0780404221528565
+		}
+	},
+	"camera": {
+		"inFrustum": 1000,
+		"maxMeshPositionErrorM": 0.0,
+		"maxProjectionErrorM": 0.0000205521070029135,
+		"positions": 1000,
+		"sectors": 40
+	},
+	"checks": 1065,
+	"failures": 0,
+	"race": {
+		"jumps": 14,
+		"maxRPM": 12029.0404971813,
+		"peakKmh": 102.062631797531,
+		"phase": "finish",
+		"seconds": 109.59137422102,
+		"soundEvents": {
+			"chain": 0,
+			"count": 5,
+			"crash": 0,
+			"dirt": 0,
+			"drops": 0,
+			"exhaust": 0,
+			"finish": 1,
+			"gate": 11,
+			"gear": 29,
+			"go": 1,
+			"gravel": 0,
+			"grit": 0,
+			"high": 0,
+			"idle": 0,
+			"landing": 14,
+			"mid": 0,
+			"mud": 0,
+			"rain": 0,
+			"skid": 0,
+			"splash": 9,
+			"stands": 0,
+			"surf": 0,
+			"thump": 43,
+			"valley": 0,
+			"wind": 0
+		},
+		"splits": [
+			9.89581259900006,
+			9.39188216212229,
+			9.21160834880686,
+			9.56530406096575,
+			9.96034186788005,
+			8.76964482336055,
+			8.54655847715188,
+			9.14303418010651,
+			10.1777705605056,
+			8.84546991235209,
+			9.04152669116769,
+			7.04242053760076
+		],
+		"waterTicks": 551
+	},
+	"studio": {
+		"files": 7,
+		"triangles": [
+			57669,
+			93830
+		]
+	}
+}

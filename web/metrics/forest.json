@@ -1,0 +1,249 @@
+{
+  "generatedAt": "2026-12-28T23:03:46.407Z",
+  "lapM": 2000,
+  "sections": 50,
+  "checkpoints": 12,
+  "method": "Static scene counts, one placement per object regardless of mesh parts. Distances in metres. Vertices of original GLBs transformed by the game matrices and sampled on nearby terrain triangles. Bases use the lowest vertex per object, separately for each gate support. Road margins apply at 0.19 to 2.25 m above ground, extending to 4.6 m around jumps. Empty samples are null. No claim of continuous collision detection.",
+  "visibilityMethod": "Every two metres, counts after LOD range culling and before camera or shadow culling. Native layers can share placements, such as trunks and crowns. One GLB with multiple parts counts as one instance.",
+  "gateMethod": "At each marked checkpoint, vertical rays spaced 15 cm longitudinally over a 3 m interval, at 29 evenly spaced lateral positions. Center M is limited to the central 7 m. All heights use terrain triangle interpolation.",
+  "assets": {
+    "pine": {
+      "triangles": 1557,
+      "instances": 300,
+      "sectors": 50,
+      "verticesTested": 604200,
+      "floating": 0,
+      "buried": 0,
+      "highestBaseM": -0.3224185437668564,
+      "minExposedHeightM": 9.676862587878048,
+      "roadIntrusions": 0,
+      "smallestRoadMarginM": 5.398328810994197,
+      "minHeightM": 10.11213254019026,
+      "maxHeightM": 18.919138910525362,
+      "bytes": 2170308,
+      "sha256": "d956b34b5384329ebc134040002c11e3f0dfa14c2c888a2cfb53f600e8e10fd9"
+    },
+    "fern": {
+      "triangles": 1067,
+      "instances": 776,
+      "sectors": 50,
+      "verticesTested": 973104,
+      "floating": 0,
+      "buried": 0,
+      "highestBaseM": -0.07149657555095768,
+      "minExposedHeightM": 0.4065618482050426,
+      "roadIntrusions": 0,
+      "smallestRoadMarginM": 0.31056057701812556,
+      "minHeightM": 0.5040445478516631,
+      "maxHeightM": 1.1550024863681756,
+      "bytes": 2412828,
+      "sha256": "beba3805ba9b6853723b0c9fc8774ae4a1f15ceef3e339d2e42d34cb2f2a3872"
+    },
+    "rock": {
+      "triangles": 2498,
+      "instances": 298,
+      "sectors": 50,
+      "verticesTested": 760198,
+      "floating": 0,
+      "buried": 0,
+      "highestBaseM": -0.13260994958094718,
+      "minExposedHeightM": 0.2656247333710464,
+      "roadIntrusions": 0,
+      "smallestRoadMarginM": 1.4815745131285178,
+      "minHeightM": 0.4136362705612555,
+      "maxHeightM": 3.1809051511227153,
+      "bytes": 2140796,
+      "sha256": "c8a134278f63b0aa843648e4ddf3c719acd0ebd2c6363fbc0e2256629af40801"
+    },
+    "log": {
+      "triangles": 3273,
+      "instances": 148,
+      "sectors": 50,
+      "verticesTested": 424168,
+      "floating": 0,
+      "buried": 0,
+      "highestBaseM": -0.08473289026513099,
+      "minExposedHeightM": 0.47032794196377514,
+      "roadIntrusions": 0,
+      "smallestRoadMarginM": 1.2560822609676463,
+      "minHeightM": 0.6465137233753921,
+      "maxHeightM": 1.9440677294041961,
+      "highestEndM": -0.07134770515410827,
+      "bytes": 1830612,
+      "sha256": "76d8f8387918f2c46470d75f7474011a0960b59bc9782f5590c3b23c8fbf24d5"
+    },
+    "gate": {
+      "triangles": 6920,
+      "instances": 12,
+      "sectors": 12,
+      "verticesTested": 57936,
+      "floating": 0,
+      "buried": 0,
+      "highestBaseM": -0.4056794253605682,
+      "minExposedHeightM": 5.855273279250982,
+      "roadIntrusions": 0,
+      "smallestRoadMarginM": 0.5021117629588016,
+      "minHeightM": 5.557120632380247,
+      "maxHeightM": 7.150630509015173,
+      "openings": [
+        {
+          "checkpoint": 0,
+          "overheadM": 4.900036465353976,
+          "centerM": 5.02871355068145,
+          "testedColumns": 29
+        },
+        {
+          "checkpoint": 166,
+          "overheadM": 4.74302442425856,
+          "centerM": 4.7472549663879136,
+          "testedColumns": 29
+        },
+        {
+          "checkpoint": 328,
+          "overheadM": 4.70918587255556,
+          "centerM": 4.720225366311441,
+          "testedColumns": 29
+        },
+        {
+          "checkpoint": 492,
+          "overheadM": 3.919998511720225,
+          "centerM": 4.503950882448301,
+          "testedColumns": 29
+        },
+        {
+          "checkpoint": 655,
+          "overheadM": 4.645842832546373,
+          "centerM": 4.675802761109419,
+          "testedColumns": 29
+        },
+        {
+          "checkpoint": 832,
+          "overheadM": 4.600732617202561,
+          "centerM": 4.690166448129024,
+          "testedColumns": 29
+        },
+        {
+          "checkpoint": 1000,
+          "overheadM": 4.12381982750134,
+          "centerM": 4.564225134408464,
+          "testedColumns": 29
+        },
+        {
+          "checkpoint": 1172,
+          "overheadM": 4.665473073609556,
+          "centerM": 4.690433550442649,
+          "testedColumns": 29
+        },
+        {
+          "checkpoint": 1326,
+          "overheadM": 4.69897840620441,
+          "centerM": 4.732388693045838,
+          "testedColumns": 29
+        },
+        {
+          "checkpoint": 1502,
+          "overheadM": 4.034259353163431,
+          "centerM": 4.551193720814362,
+          "testedColumns": 29
+        },
+        {
+          "checkpoint": 1666,
+          "overheadM": 3.566447033543143,
+          "centerM": 4.414163639613894,
+          "testedColumns": 29
+        },
+        {
+          "checkpoint": 1846,
+          "overheadM": 4.543095105160111,
+          "centerM": 4.663454227328959,
+          "testedColumns": 29
+        }
+      ],
+      "bytes": 1307172,
+      "sha256": "fbf2a712b1939663494ae3f957e99c69aca4db2655fd7c7d2cbf7461ca396f0a"
+    }
+  },
+  "nativeInstancesByLayer": {
+    "Pinheiros · troncos": 1822,
+    "Pinheiros · copas": 1316,
+    "Abetos · copas": 506,
+    "Encosta · troncos": 1530,
+    "Encosta · copas": 1530,
+    "Serra · vegetação distante": 6543,
+    "Musgo · matacões": 3876,
+    "Madeira caída": 47,
+    "Samambaias": 1297,
+    "Arbustos": 5590,
+    "Ciperáceas": 12993,
+    "Gramíneas": 13081,
+    "Folhas caídas": 19801
+  },
+  "activeStudioInstancesBeforeFrustum": {
+    "low": {
+      "pine": {
+        "min": 12,
+        "max": 18
+      },
+      "fern": {
+        "min": 24,
+        "max": 48
+      },
+      "rock": {
+        "min": 11,
+        "max": 18
+      },
+      "log": {
+        "min": 5,
+        "max": 9
+      },
+      "gate": {
+        "min": 1,
+        "max": 2
+      }
+    },
+    "medium": {
+      "pine": {
+        "min": 18,
+        "max": 24
+      },
+      "fern": {
+        "min": 40,
+        "max": 64
+      },
+      "rock": {
+        "min": 17,
+        "max": 24
+      },
+      "log": {
+        "min": 8,
+        "max": 12
+      },
+      "gate": {
+        "min": 1,
+        "max": 2
+      }
+    },
+    "high": {
+      "pine": {
+        "min": 30,
+        "max": 36
+      },
+      "fern": {
+        "min": 56,
+        "max": 80
+      },
+      "rock": {
+        "min": 23,
+        "max": 30
+      },
+      "log": {
+        "min": 11,
+        "max": 15
+      },
+      "gate": {
+        "min": 1,
+        "max": 3
+      }
+    }
+  }
+}

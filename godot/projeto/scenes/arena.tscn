@@ -1,0 +1,176 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://track/ground.gd" id="1"]
+[ext_resource type="Material" path="res://track/arena.tres" id="2"]
+[ext_resource type="ArrayMesh" path="res://track/stage3/sector_0000.res" id="m_0000"]
+[ext_resource type="ArrayMesh" path="res://track/stage3/sector_0050.res" id="m_0050"]
+[ext_resource type="ArrayMesh" path="res://track/stage3/sector_0100.res" id="m_0100"]
+[ext_resource type="ArrayMesh" path="res://track/stage3/sector_0150.res" id="m_0150"]
+[ext_resource type="ArrayMesh" path="res://track/stage3/sector_0200.res" id="m_0200"]
+[ext_resource type="ArrayMesh" path="res://track/stage3/sector_0250.res" id="m_0250"]
+[ext_resource type="ArrayMesh" path="res://track/stage3/sector_0300.res" id="m_0300"]
+[ext_resource type="ArrayMesh" path="res://track/stage3/sector_0350.res" id="m_0350"]
+[ext_resource type="ArrayMesh" path="res://track/stage3/sector_0400.res" id="m_0400"]
+[ext_resource type="ArrayMesh" path="res://track/stage3/sector_0450.res" id="m_0450"]
+[ext_resource type="ArrayMesh" path="res://track/stage3/sector_0500.res" id="m_0500"]
+[ext_resource type="ArrayMesh" path="res://track/stage3/sector_0550.res" id="m_0550"]
+[ext_resource type="ArrayMesh" path="res://track/stage3/sector_0600.res" id="m_0600"]
+[ext_resource type="ArrayMesh" path="res://track/stage3/sector_0650.res" id="m_0650"]
+[ext_resource type="ArrayMesh" path="res://track/stage3/sector_0700.res" id="m_0700"]
+[ext_resource type="ArrayMesh" path="res://track/stage3/sector_0750.res" id="m_0750"]
+[ext_resource type="ArrayMesh" path="res://track/stage3/sector_0800.res" id="m_0800"]
+[ext_resource type="ArrayMesh" path="res://track/stage3/sector_0850.res" id="m_0850"]
+[ext_resource type="ArrayMesh" path="res://track/stage3/sector_0900.res" id="m_0900"]
+[ext_resource type="ArrayMesh" path="res://track/stage3/sector_0950.res" id="m_0950"]
+[ext_resource type="ArrayMesh" path="res://track/stage3/sector_1000.res" id="m_1000"]
+[ext_resource type="ArrayMesh" path="res://track/stage3/sector_1050.res" id="m_1050"]
+[ext_resource type="ArrayMesh" path="res://track/stage3/sector_1100.res" id="m_1100"]
+[ext_resource type="ArrayMesh" path="res://track/stage3/sector_1150.res" id="m_1150"]
+[ext_resource type="ArrayMesh" path="res://track/stage3/sector_1200.res" id="m_1200"]
+[ext_resource type="ArrayMesh" path="res://track/stage3/sector_1250.res" id="m_1250"]
+[ext_resource type="ArrayMesh" path="res://track/stage3/sector_1300.res" id="m_1300"]
+[ext_resource type="ArrayMesh" path="res://track/stage3/sector_1350.res" id="m_1350"]
+
+[node name="ArenaDaPedreira" type="Node3D"]
+script = ExtResource("1")
+circuito = 3
+
+[node name="Trecho0000" type="MeshInstance3D" parent="."]
+material_override = ExtResource("2")
+cast_shadow = 0
+mesh = ExtResource("m_0000")
+
+[node name="Trecho0050" type="MeshInstance3D" parent="."]
+material_override = ExtResource("2")
+cast_shadow = 0
+mesh = ExtResource("m_0050")
+
+[node name="Trecho0100" type="MeshInstance3D" parent="."]
+material_override = ExtResource("2")
+cast_shadow = 0
+mesh = ExtResource("m_0100")
+
+[node name="Trecho0150" type="MeshInstance3D" parent="."]
+material_override = ExtResource("2")
+cast_shadow = 0
+mesh = ExtResource("m_0150")
+
+[node name="Trecho0200" type="MeshInstance3D" parent="."]
+material_override = ExtResource("2")
+cast_shadow = 0
+mesh = ExtResource("m_0200")
+
+[node name="Trecho0250" type="MeshInstance3D" parent="."]
+material_override = ExtResource("2")
+cast_shadow = 0
+mesh = ExtResource("m_0250")
+
+[node name="Trecho0300" type="MeshInstance3D" parent="."]
+material_override = ExtResource("2")
+cast_shadow = 0
+mesh = ExtResource("m_0300")
+
+[node name="Trecho0350" type="MeshInstance3D" parent="."]
+material_override = ExtResource("2")
+cast_shadow = 0
+mesh = ExtResource("m_0350")
+
+[node name="Trecho0400" type="MeshInstance3D" parent="."]
+material_override = ExtResource("2")
+cast_shadow = 0
+mesh = ExtResource("m_0400")
+
+[node name="Trecho0450" type="MeshInstance3D" parent="."]
+material_override = ExtResource("2")
+cast_shadow = 0
+mesh = ExtResource("m_0450")
+
+[node name="Trecho0500" type="MeshInstance3D" parent="."]
+material_override = ExtResource("2")
+cast_shadow = 0
+mesh = ExtResource("m_0500")
+
+[node name="Trecho0550" type="MeshInstance3D" parent="."]
+material_override = ExtResource("2")
+cast_shadow = 0
+mesh = ExtResource("m_0550")
+
+[node name="Trecho0600" type="MeshInstance3D" parent="."]
+material_override = ExtResource("2")
+cast_shadow = 0
+mesh = ExtResource("m_0600")
+
+[node name="Trecho0650" type="MeshInstance3D" parent="."]
+material_override = ExtResource("2")
+cast_shadow = 0
+mesh = ExtResource("m_0650")
+
+[node name="Trecho0700" type="MeshInstance3D" parent="."]
+material_override = ExtResource("2")
+cast_shadow = 0
+mesh = ExtResource("m_0700")
+
+[node name="Trecho0750" type="MeshInstance3D" parent="."]
+material_override = ExtResource("2")
+cast_shadow = 0
+mesh = ExtResource("m_0750")
+
+[node name="Trecho0800" type="MeshInstance3D" parent="."]
+material_override = ExtResource("2")
+cast_shadow = 0
+mesh = ExtResource("m_0800")
+
+[node name="Trecho0850" type="MeshInstance3D" parent="."]
+material_override = ExtResource("2")
+cast_shadow = 0
+mesh = ExtResource("m_0850")
+
+[node name="Trecho0900" type="MeshInstance3D" parent="."]
+material_override = ExtResource("2")
+cast_shadow = 0
+mesh = ExtResource("m_0900")
+
+[node name="Trecho0950" type="MeshInstance3D" parent="."]
+material_override = ExtResource("2")
+cast_shadow = 0
+mesh = ExtResource("m_0950")
+
+[node name="Trecho1000" type="MeshInstance3D" parent="."]
+material_override = ExtResource("2")
+cast_shadow = 0
+mesh = ExtResource("m_1000")
+
+[node name="Trecho1050" type="MeshInstance3D" parent="."]
+material_override = ExtResource("2")
+cast_shadow = 0
+mesh = ExtResource("m_1050")
+
+[node name="Trecho1100" type="MeshInstance3D" parent="."]
+material_override = ExtResource("2")
+cast_shadow = 0
+mesh = ExtResource("m_1100")
+
+[node name="Trecho1150" type="MeshInstance3D" parent="."]
+material_override = ExtResource("2")
+cast_shadow = 0
+mesh = ExtResource("m_1150")
+
+[node name="Trecho1200" type="MeshInstance3D" parent="."]
+material_override = ExtResource("2")
+cast_shadow = 0
+mesh = ExtResource("m_1200")
+
+[node name="Trecho1250" type="MeshInstance3D" parent="."]
+material_override = ExtResource("2")
+cast_shadow = 0
+mesh = ExtResource("m_1250")
+
+[node name="Trecho1300" type="MeshInstance3D" parent="."]
+material_override = ExtResource("2")
+cast_shadow = 0
+mesh = ExtResource("m_1300")
+
+[node name="Trecho1350" type="MeshInstance3D" parent="."]
+material_override = ExtResource("2")
+cast_shadow = 0
+mesh = ExtResource("m_1350")

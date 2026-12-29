@@ -1,0 +1,271 @@
+{
+  "Rastro-MX-Copa-Previa.mp4": {
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "r_frame_rate": "60/1",
+      "start_time": "0.000000",
+      "duration": "75.000000",
+      "nb_frames": "4500"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "start_time": "0.000000",
+      "duration": "75.000000",
+      "nb_frames": "3517"
+    },
+    "bytes": 246252145,
+    "sha256": "9f1181ebab4733f11289bc36f1d65dd15db326298c08265c021e559ffdadf271",
+    "rmsDbfs": -17.165,
+    "peakDbfs": -1.524,
+    "silent100ms": 0,
+    "maxVideoPtsErrorS": 3.333333467026023e-07,
+    "minAudioCorrelation": 0.9994159936904907,
+    "fullDecode": true,
+    "chapters": [
+      {
+        "start_time": "0.000000",
+        "end_time": "22.500000",
+        "tags": {
+          "title": "Serra da Neblina"
+        }
+      },
+      {
+        "start_time": "22.500000",
+        "end_time": "38.333000",
+        "tags": {
+          "title": "Vale do Barro"
+        }
+      },
+      {
+        "start_time": "38.333000",
+        "end_time": "53.333000",
+        "tags": {
+          "title": "Dunas do Farol"
+        }
+      },
+      {
+        "start_time": "53.333000",
+        "end_time": "67.250000",
+        "tags": {
+          "title": "Arena da Pedreira"
+        }
+      },
+      {
+        "start_time": "67.250000",
+        "end_time": "75.000000",
+        "tags": {
+          "title": "Pódio da Copa Rastro"
+        }
+      }
+    ],
+    "cuts": [
+      [
+        0,
+        14,
+        300
+      ],
+      [
+        0,
+        478,
+        300
+      ],
+      [
+        0,
+        1088,
+        300
+      ],
+      [
+        0,
+        2255,
+        200
+      ],
+      [
+        0,
+        7280,
+        250
+      ],
+      [
+        1,
+        10,
+        150
+      ],
+      [
+        1,
+        585,
+        350
+      ],
+      [
+        1,
+        5040,
+        300
+      ],
+      [
+        1,
+        6345,
+        150
+      ],
+      [
+        2,
+        10,
+        150
+      ],
+      [
+        2,
+        940,
+        300
+      ],
+      [
+        2,
+        3234,
+        250
+      ],
+      [
+        2,
+        6096,
+        200
+      ],
+      [
+        3,
+        10,
+        150
+      ],
+      [
+        3,
+        658,
+        400
+      ],
+      [
+        3,
+        4110,
+        150
+      ],
+      [
+        3,
+        5720,
+        250
+      ],
+      [
+        3,
+        6535,
+        150
+      ],
+      [
+        3,
+        6800,
+        200
+      ]
+    ],
+    "sameVideoStream": true,
+    "videoStreamSha256": "417eda25ea47b8339e9652f7564e1cf259ccbccd8e8ccc5fb0f2c7b7598c2d6d",
+    "newAudioStream": true,
+    "audioStreamSha256": "90b2ee87bc12e63fbb34faf333b392a47451855342de1adae7fee53f29ceb68f",
+    "pcmMasterSha256": "a86b1a8b281695433508bb38ef3108c9fd9dc8dd233ba12e24e4396e7fdedd70",
+    "scoreSha256": "8f871abd8d268e2d3886774326da93ee3e8cfc5b710d3893ee72bbea604cb397"
+  },
+  "Rastro-MX-Copa-Completa.mp4": {
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "r_frame_rate": "60/1",
+      "start_time": "0.000000",
+      "duration": "469.600000",
+      "nb_frames": "28176"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "start_time": "0.000000",
+      "duration": "469.600000",
+      "nb_frames": "22014"
+    },
+    "bytes": 1709664263,
+    "sha256": "3b0da801c8c6ef9351d0d1b9aee40c21dbc4ae1283966a5588713d5587b7309f",
+    "rmsDbfs": -17.714,
+    "peakDbfs": -1.464,
+    "silent100ms": 0,
+    "maxVideoPtsErrorS": 3.333333467026023e-07,
+    "minAudioCorrelation": 0.9992341995239258,
+    "fullDecode": true,
+    "chapters": [
+      {
+        "start_time": "0.000000",
+        "end_time": "130.400000",
+        "tags": {
+          "title": "Serra da Neblina"
+        }
+      },
+      {
+        "start_time": "130.400000",
+        "end_time": "241.700000",
+        "tags": {
+          "title": "Vale do Barro"
+        }
+      },
+      {
+        "start_time": "241.700000",
+        "end_time": "353.200000",
+        "tags": {
+          "title": "Dunas do Farol"
+        }
+      },
+      {
+        "start_time": "353.200000",
+        "end_time": "450.583000",
+        "tags": {
+          "title": "Arena da Pedreira"
+        }
+      },
+      {
+        "start_time": "450.583000",
+        "end_time": "469.600000",
+        "tags": {
+          "title": "Pódio da Copa Rastro"
+        }
+      }
+    ],
+    "cuts": [
+      [
+        0,
+        12,
+        7824
+      ],
+      [
+        1,
+        12,
+        6678
+      ],
+      [
+        2,
+        12,
+        6690
+      ],
+      [
+        3,
+        12,
+        6984
+      ]
+    ],
+    "sameVideoStream": true,
+    "videoStreamSha256": "a5fff85dc61d5d40ef239eecabc62bc65af0a0676652f7efc862cd3604733b96",
+    "newAudioStream": true,
+    "audioStreamSha256": "3c3da14f528319440dfc22f95783dfc05441b5dc468f71bfec1e64cc4d4e0cd9",
+    "pcmMasterSha256": "ddfdca0a8f4bf621760bce5178ab6fbd157f1bab812665df77b81ed7e2907026",
+    "scoreSha256": "8f871abd8d268e2d3886774326da93ee3e8cfc5b710d3893ee72bbea604cb397"
+  }
+}

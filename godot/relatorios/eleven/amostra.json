@@ -1,0 +1,13 @@
+{
+  "file": "Rastro-MX-Motor-e-Pista.wav",
+  "stage": 0,
+  "sourceFirstFrame": 315,
+  "frames": 1380,
+  "music": false,
+  "seconds": 23,
+  "rate": 48000,
+  "channels": 2,
+  "sha256": "805dff2a98accbbbd5854c39db57f3801fcaf35365c47587fdb29b6704c8aaca",
+  "peakDbfs": -1.72,
+  "rmsDbfs": -17.16
+}

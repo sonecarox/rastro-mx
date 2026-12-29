@@ -1,0 +1,146 @@
+[
+  {
+    "file": "public/textures/muddy_tracks_Diffuse.jpg",
+    "asset": "muddy_tracks",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/muddy_tracks/muddy_tracks_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/muddy_tracks",
+    "license": "CC0-1.0",
+    "bytes": 2969433,
+    "sha256": "09d45e99ae5338b4cdb0aa1897519bc096bc38a4249c5042512e5ee74b21125c"
+  },
+  {
+    "file": "public/textures/muddy_tracks_nor_gl.jpg",
+    "asset": "muddy_tracks",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/muddy_tracks/muddy_tracks_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/muddy_tracks",
+    "license": "CC0-1.0",
+    "bytes": 1311155,
+    "sha256": "ebb1916209e64efac44ac5f74316ee27a960fc483ed242ac0a8b565495ce4997"
+  },
+  {
+    "file": "public/textures/muddy_tracks_arm.jpg",
+    "asset": "muddy_tracks",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/muddy_tracks/muddy_tracks_arm_1k.jpg",
+    "source": "https://polyhaven.com/a/muddy_tracks",
+    "license": "CC0-1.0",
+    "bytes": 998069,
+    "sha256": "c99bad686d5285a73d3278e227d4dd115193b4394f223bf764850879ef2a939c"
+  },
+  {
+    "file": "public/textures/brown_mud_03_Diffuse.jpg",
+    "asset": "brown_mud_03",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_03/brown_mud_03_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/brown_mud_03",
+    "license": "CC0-1.0",
+    "bytes": 2133326,
+    "sha256": "57a87dae26769677578ab53b8829fe9b1e4dfec1ae1726f2942ce99fc73f400b"
+  },
+  {
+    "file": "public/textures/brown_mud_03_nor_gl.jpg",
+    "asset": "brown_mud_03",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_03/brown_mud_03_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/brown_mud_03",
+    "license": "CC0-1.0",
+    "bytes": 1229474,
+    "sha256": "b53758dbc93f1ab3ad2884ca07a217dd90450e6a70d055f34573573668812a2a"
+  },
+  {
+    "file": "public/textures/brown_mud_03_arm.jpg",
+    "asset": "brown_mud_03",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_03/brown_mud_03_arm_1k.jpg",
+    "source": "https://polyhaven.com/a/brown_mud_03",
+    "license": "CC0-1.0",
+    "bytes": 277655,
+    "sha256": "5ccf63481d1e10893d389a55280c764034e218de173dd6a40610f1b111e06249"
+  },
+  {
+    "file": "public/textures/forest_ground_04_Diffuse.jpg",
+    "asset": "forest_ground_04",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_ground_04/forest_ground_04_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/forest_ground_04",
+    "license": "CC0-1.0",
+    "bytes": 4529321,
+    "sha256": "24b8aaf4c8547305d80b0e029ec365219ab1b90748d4ca5651bdc9e75bfde5e6"
+  },
+  {
+    "file": "public/textures/forest_ground_04_nor_gl.jpg",
+    "asset": "forest_ground_04",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forest_ground_04/forest_ground_04_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/forest_ground_04",
+    "license": "CC0-1.0",
+    "bytes": 1326812,
+    "sha256": "9c3a0200e02ce40edffbbf9f5f623ef08ea9b1b7812b556182ec978f88887151"
+  },
+  {
+    "file": "public/textures/gravel_road_Diffuse.jpg",
+    "asset": "gravel_road",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_road/gravel_road_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/gravel_road",
+    "license": "CC0-1.0",
+    "bytes": 684038,
+    "sha256": "bccbb077a825bdd0eb6f607939578a6ee549822824278fb3a828f6eed3d05d45"
+  },
+  {
+    "file": "public/textures/pine_bark_Diffuse.jpg",
+    "asset": "pine_bark",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/pine_bark/pine_bark_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/pine_bark",
+    "license": "CC0-1.0",
+    "bytes": 837641,
+    "sha256": "89ddfbff0388d30caff902ba600cdf75eb1e651ca71ece6594b5a9b27abb47ab"
+  },
+  {
+    "file": "public/textures/mossy_rock_Diffuse.jpg",
+    "asset": "mossy_rock",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/mossy_rock/mossy_rock_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/mossy_rock",
+    "license": "CC0-1.0",
+    "bytes": 1124438,
+    "sha256": "4dbf37f1b0465c9c8914213163923be159716f5b97fb6946437b6c5e143ef540"
+  },
+  {
+    "file": "public/textures/misty_pines_hdri.hdr",
+    "asset": "misty_pines",
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/misty_pines_1k.hdr",
+    "source": "https://polyhaven.com/a/misty_pines",
+    "license": "CC0-1.0",
+    "bytes": 1798128,
+    "sha256": "08498ace1298518032d26899d42b1fb405ffebb9ee8c447642922001de5a1808"
+  },
+  {
+    "file": "public/textures/kloofendal_overcast_puresky_hdri.hdr",
+    "asset": "kloofendal_overcast_puresky",
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/kloofendal_overcast_puresky_1k.hdr",
+    "source": "https://polyhaven.com/a/kloofendal_overcast_puresky",
+    "license": "CC0-1.0",
+    "bytes": 1174053,
+    "sha256": "5f98aa01d43a49cd899299751a978b3e5559a76300198b5dd2d9c68ecc4ad130"
+  },
+  {
+    "file": "public/textures/brown_mud_rocks_01_Diffuse.jpg",
+    "asset": "brown_mud_rocks_01",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_rocks_01/brown_mud_rocks_01_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/brown_mud_rocks_01",
+    "license": "CC0-1.0",
+    "bytes": 3144138,
+    "sha256": "aa4b314c8e488c2d3d0db399e1023420ffb2198293f7ed07441bde7e70c8c57e"
+  },
+  {
+    "file": "public/textures/brown_mud_rocks_01_nor_gl.jpg",
+    "asset": "brown_mud_rocks_01",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_rocks_01/brown_mud_rocks_01_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/brown_mud_rocks_01",
+    "license": "CC0-1.0",
+    "bytes": 1400087,
+    "sha256": "755bb531b62b3395879d6df2aeb435d1c97104a0c61b6c0e50a428ce676af738"
+  },
+  {
+    "file": "public/textures/brown_mud_rocks_01_arm.jpg",
+    "asset": "brown_mud_rocks_01",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_rocks_01/brown_mud_rocks_01_arm_1k.jpg",
+    "source": "https://polyhaven.com/a/brown_mud_rocks_01",
+    "license": "CC0-1.0",
+    "bytes": 514636,
+    "sha256": "c09dab941481c0cbc33a77901d87f8785f4b8e62aea42bb577cf0f252410cb5d"
+  }
+]

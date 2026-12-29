@@ -1,0 +1,710 @@
+{
+	"audio": "Dummy",
+	"checks": [
+		{
+			"name": "Simulação a 120 Hz",
+			"ok": true
+		},
+		{
+			"name": "Cena inicial disponível",
+			"ok": true
+		},
+		{
+			"name": "Carregamento da cena",
+			"ok": true
+		},
+		{
+			"name": "Ambiente de testes",
+			"ok": true
+		},
+		{
+			"name": "Dados da Copa disponíveis",
+			"ok": true
+		},
+		{
+			"name": "Quatro recordes independentes",
+			"ok": true
+		},
+		{
+			"name": "Câmera principal ativa",
+			"ok": true
+		},
+		{
+			"name": "Modelos completos disponíveis",
+			"ok": true
+		},
+		{
+			"name": "Trilha em reprodução no driver de teste",
+			"ok": true
+		},
+		{
+			"name": "Vulkan Forward+ em 1080p",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · cup",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · cup",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · championship",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · championship",
+			"ok": true
+		},
+		{
+			"name": "Transição de championship · Iniciada com o clique",
+			"ok": true
+		},
+		{
+			"name": "Imagem renderizada · championship-transicao",
+			"ok": true
+		},
+		{
+			"name": "Salvar PNG integral · championship-transicao",
+			"ok": true
+		},
+		{
+			"name": "Transição de championship · Entrada gradual, cobertura total e dissolução",
+			"ok": true
+		},
+		{
+			"name": "Transição de championship · Destino correto e mouse bloqueado durante a troca",
+			"ok": true
+		},
+		{
+			"name": "Transição de championship · A contagem só começa ao terminar a transição",
+			"ok": true
+		},
+		{
+			"name": "Transição de championship · Sem bloqueio residual de comandos",
+			"ok": true
+		},
+		{
+			"name": "Entrar em countdown",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Pista e extensão da etapa",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Modalidade solicitada",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Relógio, postos e parciais zerados",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Recorde da pista selecionada",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Reiniciar preserva o histórico",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Pelotão na cena da corrida",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Cinco pilotos com capacete e rodas montados em posição",
+			"ok": true
+		},
+		{
+			"name": "Imagem renderizada · championship-largada",
+			"ok": true
+		},
+		{
+			"name": "Salvar PNG integral · championship-largada",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · pause",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · pause",
+			"ok": true
+		},
+		{
+			"name": "Entrar em paused",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · resume",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · resume",
+			"ok": true
+		},
+		{
+			"name": "Entrar em running",
+			"ok": true
+		},
+		{
+			"name": "Acelerador liberado após a transição de cup",
+			"ok": true
+		},
+		{
+			"name": "F aceito após dissolução",
+			"ok": true
+		},
+		{
+			"name": "Imagem renderizada · championship-corrida",
+			"ok": true
+		},
+		{
+			"name": "Salvar PNG integral · championship-corrida",
+			"ok": true
+		},
+		{
+			"name": "LB aceito após dissolução",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · pause",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · pause",
+			"ok": true
+		},
+		{
+			"name": "Entrar em paused",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · menu",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · menu",
+			"ok": true
+		},
+		{
+			"name": "Entrar em menu",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · quick",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · quick",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · stage2",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · stage2",
+			"ok": true
+		},
+		{
+			"name": "Transição de stage2 · Iniciada com o clique",
+			"ok": true
+		},
+		{
+			"name": "Imagem renderizada · stage2-transicao",
+			"ok": true
+		},
+		{
+			"name": "Salvar PNG integral · stage2-transicao",
+			"ok": true
+		},
+		{
+			"name": "Transição de stage2 · Entrada gradual, cobertura total e dissolução",
+			"ok": true
+		},
+		{
+			"name": "Transição de stage2 · Destino correto e mouse bloqueado durante a troca",
+			"ok": true
+		},
+		{
+			"name": "Transição de stage2 · A contagem só começa ao terminar a transição",
+			"ok": true
+		},
+		{
+			"name": "Transição de stage2 · Sem bloqueio residual de comandos",
+			"ok": true
+		},
+		{
+			"name": "Entrar em countdown",
+			"ok": true
+		},
+		{
+			"name": "Largada 3 · Pista e extensão da etapa",
+			"ok": true
+		},
+		{
+			"name": "Largada 3 · Modalidade solicitada",
+			"ok": true
+		},
+		{
+			"name": "Largada 3 · Relógio, postos e parciais zerados",
+			"ok": true
+		},
+		{
+			"name": "Largada 3 · Recorde da pista selecionada",
+			"ok": true
+		},
+		{
+			"name": "Largada 3 · Reiniciar preserva o histórico",
+			"ok": true
+		},
+		{
+			"name": "Largada 3 · Pelotão na cena da corrida",
+			"ok": true
+		},
+		{
+			"name": "Largada 3 · Cinco pilotos com capacete e rodas montados em posição",
+			"ok": true
+		},
+		{
+			"name": "Imagem renderizada · stage2-largada",
+			"ok": true
+		},
+		{
+			"name": "Salvar PNG integral · stage2-largada",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · pause",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · pause",
+			"ok": true
+		},
+		{
+			"name": "Entrar em paused",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · resume",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · resume",
+			"ok": true
+		},
+		{
+			"name": "Entrar em running",
+			"ok": true
+		},
+		{
+			"name": "Acelerador liberado após a transição de quick",
+			"ok": true
+		},
+		{
+			"name": "F aceito após dissolução",
+			"ok": true
+		},
+		{
+			"name": "Imagem renderizada · stage2-corrida",
+			"ok": true
+		},
+		{
+			"name": "Salvar PNG integral · stage2-corrida",
+			"ok": true
+		},
+		{
+			"name": "LB aceito após dissolução",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · pause",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · pause",
+			"ok": true
+		},
+		{
+			"name": "Entrar em paused",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · menu",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · menu",
+			"ok": true
+		},
+		{
+			"name": "Entrar em menu",
+			"ok": true
+		}
+	],
+	"display": "Windows",
+	"driver": "vulkan",
+	"endedUtc": "2026-12-29T02:55:56",
+	"engine": "4.7.2-stable (official)",
+	"failed": 0,
+	"gpu": "NVIDIA GeForce RTX 4090",
+	"interactions": [
+		{
+			"from": "menu",
+			"mouse": "cup"
+		},
+		{
+			"from": "menu",
+			"mouse": "championship"
+		},
+		{
+			"from": "countdown",
+			"mouse": "pause"
+		},
+		{
+			"from": "paused",
+			"mouse": "resume"
+		},
+		{
+			"from": "running",
+			"gamepad": 9
+		},
+		{
+			"from": "running",
+			"mouse": "pause"
+		},
+		{
+			"from": "paused",
+			"mouse": "menu"
+		},
+		{
+			"from": "menu",
+			"mouse": "quick"
+		},
+		{
+			"from": "menu",
+			"mouse": "stage2"
+		},
+		{
+			"from": "countdown",
+			"mouse": "pause"
+		},
+		{
+			"from": "paused",
+			"mouse": "resume"
+		},
+		{
+			"from": "running",
+			"gamepad": 9
+		},
+		{
+			"from": "running",
+			"mouse": "pause"
+		},
+		{
+			"from": "paused",
+			"mouse": "menu"
+		}
+	],
+	"physicsHz": 120,
+	"races": [],
+	"renderer": "forward_plus",
+	"round": "01",
+	"screenshots": {
+		"championship-corrida": {
+			"assist": true,
+			"cup": true,
+			"detailed": true,
+			"elapsed": 1.2333333333333314,
+			"encodeUs": 656198,
+			"file": "championship-corrida.png",
+			"gear": 1,
+			"grid": true,
+			"height": 1080,
+			"phase": "running",
+			"podium": false,
+			"position": 3,
+			"quality": "high",
+			"ridersInFrustum": [
+				12,
+				84
+			],
+			"round": 0,
+			"s": 5.806229430293596,
+			"sha256": "83875cc219505b7a8bf7b253dbdfa3997709c19221091dfda7b498e1b27f4dc2",
+			"speedKmh": 31.407373160169882,
+			"stage": 0,
+			"surface": "soil",
+			"width": 1920
+		},
+		"championship-largada": {
+			"assist": false,
+			"cup": true,
+			"detailed": true,
+			"elapsed": 0.0,
+			"encodeUs": 585392,
+			"file": "championship-largada.png",
+			"gear": 1,
+			"grid": true,
+			"height": 1080,
+			"phase": "countdown",
+			"podium": false,
+			"position": 3,
+			"quality": "high",
+			"ridersInFrustum": [
+				12,
+				84
+			],
+			"round": 0,
+			"s": 0.0,
+			"sha256": "41e2aadce62eaee73fb2761427e5ab59df6b9ddd5817e6972200b9d4bd5a8034",
+			"speedKmh": 0.0,
+			"stage": 0,
+			"surface": "soil",
+			"width": 1920
+		},
+		"championship-transicao": {
+			"assist": false,
+			"cup": true,
+			"detailed": true,
+			"elapsed": 0.0,
+			"encodeUs": 793098,
+			"file": "championship-transicao.png",
+			"gear": 1,
+			"grid": true,
+			"height": 1080,
+			"phase": "countdown",
+			"podium": false,
+			"position": 3,
+			"quality": "high",
+			"ridersInFrustum": [
+				12,
+				84
+			],
+			"round": 0,
+			"s": 0.0,
+			"sha256": "d22abe08ddd40739ef53627c03fae6a8ca70e24bc78bf1d9b037581714a058d5",
+			"speedKmh": 0.0,
+			"stage": 0,
+			"surface": "soil",
+			"width": 1920
+		},
+		"stage2-corrida": {
+			"assist": true,
+			"cup": false,
+			"detailed": true,
+			"elapsed": 1.1333333333333317,
+			"encodeUs": 415472,
+			"file": "stage2-corrida.png",
+			"gear": 1,
+			"grid": true,
+			"height": 1080,
+			"phase": "running",
+			"podium": false,
+			"position": 3,
+			"quality": "high",
+			"ridersInFrustum": [
+				84
+			],
+			"round": 0,
+			"s": 5.651857731675158,
+			"sha256": "38e548c5c5793ebe0961b0203137906eca04c83895276f09188af94fe9885b00",
+			"speedKmh": 33.082956184763994,
+			"stage": 2,
+			"surface": "soil",
+			"width": 1920
+		},
+		"stage2-largada": {
+			"assist": false,
+			"cup": false,
+			"detailed": true,
+			"elapsed": 0.0,
+			"encodeUs": 468521,
+			"file": "stage2-largada.png",
+			"gear": 1,
+			"grid": true,
+			"height": 1080,
+			"phase": "countdown",
+			"podium": false,
+			"position": 3,
+			"quality": "high",
+			"ridersInFrustum": [
+				84,
+				7
+			],
+			"round": 0,
+			"s": 0.0,
+			"sha256": "121f318bffba95ca66fdd40ad3885e2c7ebb84b0e56393639a6d6f117b129df2",
+			"speedKmh": 0.0,
+			"stage": 2,
+			"surface": "soil",
+			"width": 1920
+		},
+		"stage2-transicao": {
+			"assist": false,
+			"cup": false,
+			"detailed": true,
+			"elapsed": 0.0,
+			"encodeUs": 517560,
+			"file": "stage2-transicao.png",
+			"gear": 1,
+			"grid": true,
+			"height": 1080,
+			"phase": "countdown",
+			"podium": false,
+			"position": 3,
+			"quality": "high",
+			"ridersInFrustum": [
+				84,
+				7
+			],
+			"round": 0,
+			"s": 0.0,
+			"sha256": "25c6a3a919f6c5543c3c5524011d07ea625ea3bba1704b6c56e2b5e3c8f18e22",
+			"speedKmh": 0.0,
+			"stage": 2,
+			"surface": "soil",
+			"width": 1920
+		}
+	},
+	"snapshots": [],
+	"startedUtc": "2026-12-29T02:55:46",
+	"status": "passed",
+	"suite": "transitions",
+	"testProfile": false,
+	"timingEnabled": false,
+	"transitions": [
+		{
+			"action": "championship",
+			"samples": [
+				{
+					"a": 0.0,
+					"phase": "menu"
+				},
+				{
+					"a": 0.256,
+					"phase": "menu"
+				},
+				{
+					"a": 0.513,
+					"phase": "menu"
+				},
+				{
+					"a": 0.769,
+					"phase": "menu"
+				},
+				{
+					"a": 1.0,
+					"phase": "countdown"
+				},
+				{
+					"a": 1.0,
+					"phase": "countdown"
+				},
+				{
+					"a": 0.867,
+					"phase": "countdown"
+				},
+				{
+					"a": 0.733,
+					"phase": "countdown"
+				},
+				{
+					"a": 0.6,
+					"phase": "countdown"
+				},
+				{
+					"a": 0.467,
+					"phase": "countdown"
+				},
+				{
+					"a": 0.333,
+					"phase": "countdown"
+				},
+				{
+					"a": 0.2,
+					"phase": "countdown"
+				},
+				{
+					"a": 0.067,
+					"phase": "countdown"
+				},
+				{
+					"a": 0.0,
+					"phase": "countdown"
+				}
+			],
+			"stage": 0
+		},
+		{
+			"action": "stage2",
+			"samples": [
+				{
+					"a": 0.0,
+					"phase": "menu"
+				},
+				{
+					"a": 0.256,
+					"phase": "menu"
+				},
+				{
+					"a": 0.513,
+					"phase": "menu"
+				},
+				{
+					"a": 0.769,
+					"phase": "menu"
+				},
+				{
+					"a": 1.0,
+					"phase": "countdown"
+				},
+				{
+					"a": 1.0,
+					"phase": "countdown"
+				},
+				{
+					"a": 0.867,
+					"phase": "countdown"
+				},
+				{
+					"a": 0.733,
+					"phase": "countdown"
+				},
+				{
+					"a": 0.6,
+					"phase": "countdown"
+				},
+				{
+					"a": 0.467,
+					"phase": "countdown"
+				},
+				{
+					"a": 0.333,
+					"phase": "countdown"
+				},
+				{
+					"a": 0.2,
+					"phase": "countdown"
+				},
+				{
+					"a": 0.067,
+					"phase": "countdown"
+				},
+				{
+					"a": 0.0,
+					"phase": "countdown"
+				}
+			],
+			"stage": 2
+		}
+	],
+	"viewport": [
+		1920,
+		1080
+	]
+}

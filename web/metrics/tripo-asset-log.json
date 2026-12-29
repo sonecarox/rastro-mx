@@ -1,0 +1,2940 @@
+{
+  "service": "Tripo Studio MCP",
+  "endpoint": "https://msapi.tripo3d.ai/mcp",
+  "status": "completed",
+  "spentCredits": 755,
+  "calls": [
+    {
+      "key": "bike",
+      "stage": "upload",
+      "tool": "tripo_create_image_upload_grant",
+      "started": "2026-12-28T22:36:14.440Z",
+      "status": "ok",
+      "ended": "2026-12-28T22:36:15.123Z",
+      "elapsedMs": 683
+    },
+    {
+      "key": "bike",
+      "stage": "bike",
+      "tool": "tripo_image_to_model",
+      "started": "2026-12-28T22:36:17.268Z",
+      "status": "submit",
+      "taskId": "01a2becc-1afa-7c25-b835-978cc6d05f28",
+      "ended": "2026-12-28T22:36:18.377Z",
+      "elapsedMs": 1109
+    },
+    {
+      "key": "bike",
+      "stage": "bike",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:36:23.887Z",
+      "status": "submit",
+      "taskId": "01a2becc-1afa-7c25-b835-978cc6d05f28",
+      "ended": "2026-12-28T22:36:24.517Z",
+      "elapsedMs": 630
+    },
+    {
+      "key": "bike",
+      "stage": "bike",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:36:33.037Z",
+      "status": "submit",
+      "taskId": "01a2becc-1afa-7c25-b835-978cc6d05f28",
+      "ended": "2026-12-28T22:36:33.687Z",
+      "elapsedMs": 650
+    },
+    {
+      "key": "bike",
+      "stage": "bike",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:36:42.201Z",
+      "status": "submit",
+      "taskId": "01a2becc-1afa-7c25-b835-978cc6d05f28",
+      "ended": "2026-12-28T22:36:42.826Z",
+      "elapsedMs": 625
+    },
+    {
+      "key": "bike",
+      "stage": "bike",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:36:51.344Z",
+      "status": "submit",
+      "taskId": "01a2becc-1afa-7c25-b835-978cc6d05f28",
+      "ended": "2026-12-28T22:36:51.977Z",
+      "elapsedMs": 633
+    },
+    {
+      "key": "bike",
+      "stage": "bike",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:37:00.489Z",
+      "status": "submit",
+      "taskId": "01a2becc-1afa-7c25-b835-978cc6d05f28",
+      "ended": "2026-12-28T22:37:01.117Z",
+      "elapsedMs": 628
+    },
+    {
+      "key": "bike",
+      "stage": "bike",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:37:13.637Z",
+      "status": "submit",
+      "taskId": "01a2becc-1afa-7c25-b835-978cc6d05f28",
+      "ended": "2026-12-28T22:37:14.267Z",
+      "elapsedMs": 630
+    },
+    {
+      "key": "bike",
+      "stage": "bike",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:37:26.771Z",
+      "status": "submit",
+      "taskId": "01a2becc-1afa-7c25-b835-978cc6d05f28",
+      "ended": "2026-12-28T22:37:27.401Z",
+      "elapsedMs": 630
+    },
+    {
+      "key": "bike",
+      "stage": "bike",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:37:39.906Z",
+      "status": "success",
+      "taskId": "01a2becc-1afa-7c25-b835-978cc6d05f28",
+      "finishedByStudio": "2026-12-28T22:37:30.533Z",
+      "ended": "2026-12-28T22:37:40.540Z",
+      "elapsedMs": 634
+    },
+    {
+      "key": "bike",
+      "stage": "bike",
+      "tool": "tripo_get_model_asset",
+      "started": "2026-12-28T22:37:40.542Z",
+      "status": "ok",
+      "ended": "2026-12-28T22:37:41.185Z",
+      "elapsedMs": 643
+    },
+    {
+      "key": "bike",
+      "stage": "exportRaw",
+      "tool": "tripo_export_model",
+      "started": "2026-12-28T22:37:41.192Z",
+      "status": "submit",
+      "taskId": "01a2becd-62c0-7477-93a1-09acaa8ea318",
+      "ended": "2026-12-28T22:37:41.805Z",
+      "elapsedMs": 613
+    },
+    {
+      "key": "bike",
+      "stage": "exportRaw",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:37:47.318Z",
+      "status": "success",
+      "taskId": "01a2becd-62c0-7477-93a1-09acaa8ea318",
+      "finishedByStudio": "2026-12-28T22:37:46.416Z",
+      "ended": "2026-12-28T22:37:47.950Z",
+      "elapsedMs": 632
+    },
+    {
+      "key": "bike",
+      "stage": "exportRaw",
+      "tool": "tripo_get_model_export",
+      "started": "2026-12-28T22:37:47.954Z",
+      "status": "ok",
+      "ended": "2026-12-28T22:37:48.576Z",
+      "elapsedMs": 622
+    },
+    {
+      "key": "bike",
+      "stage": "segmentation",
+      "tool": "tripo_segment_model",
+      "started": "2026-12-28T22:38:40.988Z",
+      "status": "submit",
+      "taskId": "01a2bece-4df8-78e3-a1f2-e7846ad28f73",
+      "ended": "2026-12-28T22:38:41.973Z",
+      "elapsedMs": 985
+    },
+    {
+      "key": "bike",
+      "stage": "segmentation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:38:47.490Z",
+      "status": "submit",
+      "taskId": "01a2bece-4df8-78e3-a1f2-e7846ad28f73",
+      "ended": "2026-12-28T22:38:48.137Z",
+      "elapsedMs": 647
+    },
+    {
+      "key": "bike",
+      "stage": "segmentation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:38:56.660Z",
+      "status": "submit",
+      "taskId": "01a2bece-4df8-78e3-a1f2-e7846ad28f73",
+      "ended": "2026-12-28T22:38:57.315Z",
+      "elapsedMs": 655
+    },
+    {
+      "key": "bike",
+      "stage": "segmentation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:39:05.834Z",
+      "status": "submit",
+      "taskId": "01a2bece-4df8-78e3-a1f2-e7846ad28f73",
+      "ended": "2026-12-28T22:39:06.470Z",
+      "elapsedMs": 636
+    },
+    {
+      "key": "bike",
+      "stage": "segmentation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:39:14.982Z",
+      "status": "submit",
+      "taskId": "01a2bece-4df8-78e3-a1f2-e7846ad28f73",
+      "ended": "2026-12-28T22:39:15.620Z",
+      "elapsedMs": 638
+    },
+    {
+      "key": "bike",
+      "stage": "segmentation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:39:24.137Z",
+      "status": "submit",
+      "taskId": "01a2bece-4df8-78e3-a1f2-e7846ad28f73",
+      "ended": "2026-12-28T22:39:24.798Z",
+      "elapsedMs": 661
+    },
+    {
+      "key": "bike",
+      "stage": "segmentation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:39:37.323Z",
+      "status": "submit",
+      "taskId": "01a2bece-4df8-78e3-a1f2-e7846ad28f73",
+      "ended": "2026-12-28T22:39:37.958Z",
+      "elapsedMs": 635
+    },
+    {
+      "key": "bike",
+      "stage": "segmentation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:39:50.481Z",
+      "status": "submit",
+      "taskId": "01a2bece-4df8-78e3-a1f2-e7846ad28f73",
+      "ended": "2026-12-28T22:39:51.122Z",
+      "elapsedMs": 641
+    },
+    {
+      "key": "bike",
+      "stage": "segmentation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:40:03.630Z",
+      "status": "submit",
+      "taskId": "01a2bece-4df8-78e3-a1f2-e7846ad28f73",
+      "ended": "2026-12-28T22:40:04.291Z",
+      "elapsedMs": 661
+    },
+    {
+      "key": "bike",
+      "stage": "segmentation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:40:16.801Z",
+      "status": "submit",
+      "taskId": "01a2bece-4df8-78e3-a1f2-e7846ad28f73",
+      "ended": "2026-12-28T22:40:17.433Z",
+      "elapsedMs": 632
+    },
+    {
+      "key": "bike",
+      "stage": "segmentation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:40:29.938Z",
+      "status": "submit",
+      "taskId": "01a2bece-4df8-78e3-a1f2-e7846ad28f73",
+      "ended": "2026-12-28T22:40:30.835Z",
+      "elapsedMs": 897
+    },
+    {
+      "key": "bike",
+      "stage": "segmentation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:40:43.350Z",
+      "status": "submit",
+      "taskId": "01a2bece-4df8-78e3-a1f2-e7846ad28f73",
+      "ended": "2026-12-28T22:40:44.620Z",
+      "elapsedMs": 1270
+    },
+    {
+      "key": "bike",
+      "stage": "segmentation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:40:57.134Z",
+      "status": "success",
+      "taskId": "01a2bece-4df8-78e3-a1f2-e7846ad28f73",
+      "finishedByStudio": "2026-12-28T22:40:53.209Z",
+      "ended": "2026-12-28T22:40:57.798Z",
+      "elapsedMs": 664
+    },
+    {
+      "key": "bike",
+      "stage": "segmentation",
+      "tool": "tripo_get_model_asset",
+      "started": "2026-12-28T22:40:57.800Z",
+      "status": "ok",
+      "ended": "2026-12-28T22:40:58.425Z",
+      "elapsedMs": 625
+    },
+    {
+      "key": "bike",
+      "stage": "export",
+      "tool": "tripo_export_model",
+      "started": "2026-12-28T22:40:58.432Z",
+      "status": "submit",
+      "taskId": "01a2bed0-6533-782c-bb68-f06e4c6b4b07",
+      "ended": "2026-12-28T22:40:59.050Z",
+      "elapsedMs": 618
+    },
+    {
+      "key": "bike",
+      "stage": "export",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:41:04.568Z",
+      "status": "submit",
+      "taskId": "01a2bed0-6533-782c-bb68-f06e4c6b4b07",
+      "ended": "2026-12-28T22:41:05.195Z",
+      "elapsedMs": 627
+    },
+    {
+      "key": "bike",
+      "stage": "export",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:41:13.709Z",
+      "status": "success",
+      "taskId": "01a2bed0-6533-782c-bb68-f06e4c6b4b07",
+      "finishedByStudio": "2026-12-28T22:41:07.416Z",
+      "ended": "2026-12-28T22:41:14.346Z",
+      "elapsedMs": 637
+    },
+    {
+      "key": "bike",
+      "stage": "export",
+      "tool": "tripo_get_model_export",
+      "started": "2026-12-28T22:41:14.350Z",
+      "status": "ok",
+      "ended": "2026-12-28T22:41:14.977Z",
+      "elapsedMs": 627
+    },
+    {
+      "key": "glove",
+      "stage": "generation",
+      "tool": "tripo_text_to_model",
+      "started": "2026-12-28T22:41:48.504Z",
+      "status": "submit",
+      "taskId": "01a2bed1-2a6d-7112-9bab-f17d8e6ab3d8",
+      "ended": "2026-12-28T22:41:51.782Z",
+      "elapsedMs": 3278
+    },
+    {
+      "key": "glove",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:41:57.291Z",
+      "status": "submit",
+      "taskId": "01a2bed1-2a6d-7112-9bab-f17d8e6ab3d8",
+      "ended": "2026-12-28T22:41:57.932Z",
+      "elapsedMs": 641
+    },
+    {
+      "key": "glove",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:42:06.444Z",
+      "status": "submit",
+      "taskId": "01a2bed1-2a6d-7112-9bab-f17d8e6ab3d8",
+      "ended": "2026-12-28T22:42:07.132Z",
+      "elapsedMs": 688
+    },
+    {
+      "key": "glove",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:42:15.645Z",
+      "status": "submit",
+      "taskId": "01a2bed1-2a6d-7112-9bab-f17d8e6ab3d8",
+      "ended": "2026-12-28T22:42:16.321Z",
+      "elapsedMs": 676
+    },
+    {
+      "key": "glove",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:42:24.842Z",
+      "status": "submit",
+      "taskId": "01a2bed1-2a6d-7112-9bab-f17d8e6ab3d8",
+      "ended": "2026-12-28T22:42:25.518Z",
+      "elapsedMs": 676
+    },
+    {
+      "key": "glove",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:42:34.060Z",
+      "status": "submit",
+      "taskId": "01a2bed1-2a6d-7112-9bab-f17d8e6ab3d8",
+      "ended": "2026-12-28T22:42:34.701Z",
+      "elapsedMs": 641
+    },
+    {
+      "key": "glove",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:42:47.216Z",
+      "status": "submit",
+      "taskId": "01a2bed1-2a6d-7112-9bab-f17d8e6ab3d8",
+      "ended": "2026-12-28T22:42:47.840Z",
+      "elapsedMs": 624
+    },
+    {
+      "key": "glove",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:43:00.347Z",
+      "status": "submit",
+      "taskId": "01a2bed1-2a6d-7112-9bab-f17d8e6ab3d8",
+      "ended": "2026-12-28T22:43:00.983Z",
+      "elapsedMs": 636
+    },
+    {
+      "key": "glove",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:43:13.507Z",
+      "status": "success",
+      "taskId": "01a2bed1-2a6d-7112-9bab-f17d8e6ab3d8",
+      "finishedByStudio": "2026-12-28T22:43:07.963Z",
+      "ended": "2026-12-28T22:43:14.153Z",
+      "elapsedMs": 646
+    },
+    {
+      "key": "glove",
+      "stage": "generation",
+      "tool": "tripo_get_model_asset",
+      "started": "2026-12-28T22:43:14.156Z",
+      "status": "ok",
+      "ended": "2026-12-28T22:43:14.778Z",
+      "elapsedMs": 622
+    },
+    {
+      "key": "glove",
+      "stage": "exportRaw",
+      "tool": "tripo_export_model",
+      "started": "2026-12-28T22:43:14.786Z",
+      "status": "submit",
+      "taskId": "01a2bed2-79d3-7542-9aea-8d402400d051",
+      "ended": "2026-12-28T22:43:15.392Z",
+      "elapsedMs": 606
+    },
+    {
+      "key": "glove",
+      "stage": "exportRaw",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:43:20.911Z",
+      "status": "success",
+      "taskId": "01a2bed2-79d3-7542-9aea-8d402400d051",
+      "finishedByStudio": "2026-12-28T22:43:19.65Z",
+      "ended": "2026-12-28T22:43:21.547Z",
+      "elapsedMs": 636
+    },
+    {
+      "key": "glove",
+      "stage": "exportRaw",
+      "tool": "tripo_get_model_export",
+      "started": "2026-12-28T22:43:21.553Z",
+      "status": "ok",
+      "ended": "2026-12-28T22:43:22.179Z",
+      "elapsedMs": 626
+    },
+    {
+      "key": "glove",
+      "stage": "retopology",
+      "tool": "tripo_smart_low_poly_model",
+      "started": "2026-12-28T22:44:28.230Z",
+      "status": "submit",
+      "taskId": "01a2bed3-9a7d-7ba9-ad38-8fc3868ad1d2",
+      "ended": "2026-12-28T22:44:29.239Z",
+      "elapsedMs": 1009
+    },
+    {
+      "key": "glove",
+      "stage": "retopology",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:44:34.746Z",
+      "status": "submit",
+      "taskId": "01a2bed3-9a7d-7ba9-ad38-8fc3868ad1d2",
+      "ended": "2026-12-28T22:44:35.382Z",
+      "elapsedMs": 636
+    },
+    {
+      "key": "glove",
+      "stage": "retopology",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:44:43.894Z",
+      "status": "submit",
+      "taskId": "01a2bed3-9a7d-7ba9-ad38-8fc3868ad1d2",
+      "ended": "2026-12-28T22:44:44.539Z",
+      "elapsedMs": 645
+    },
+    {
+      "key": "glove",
+      "stage": "retopology",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:44:53.053Z",
+      "status": "submit",
+      "taskId": "01a2bed3-9a7d-7ba9-ad38-8fc3868ad1d2",
+      "ended": "2026-12-28T22:44:53.704Z",
+      "elapsedMs": 651
+    },
+    {
+      "key": "glove",
+      "stage": "retopology",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:45:02.221Z",
+      "status": "submit",
+      "taskId": "01a2bed3-9a7d-7ba9-ad38-8fc3868ad1d2",
+      "ended": "2026-12-28T22:45:02.858Z",
+      "elapsedMs": 637
+    },
+    {
+      "key": "glove",
+      "stage": "retopology",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:45:11.371Z",
+      "status": "submit",
+      "taskId": "01a2bed3-9a7d-7ba9-ad38-8fc3868ad1d2",
+      "ended": "2026-12-28T22:45:12.003Z",
+      "elapsedMs": 632
+    },
+    {
+      "key": "glove",
+      "stage": "retopology",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:45:24.518Z",
+      "status": "success",
+      "taskId": "01a2bed3-9a7d-7ba9-ad38-8fc3868ad1d2",
+      "finishedByStudio": "2026-12-28T22:45:20.775Z",
+      "ended": "2026-12-28T22:45:25.888Z",
+      "elapsedMs": 1370
+    },
+    {
+      "key": "glove",
+      "stage": "retopology",
+      "tool": "tripo_get_model_asset",
+      "started": "2026-12-28T22:45:25.893Z",
+      "status": "ok",
+      "ended": "2026-12-28T22:45:26.523Z",
+      "elapsedMs": 630
+    },
+    {
+      "key": "glove",
+      "stage": "export",
+      "tool": "tripo_export_model",
+      "started": "2026-12-28T22:45:26.543Z",
+      "status": "submit",
+      "taskId": "01a2bed4-7c7f-7d8b-af90-8fb795f72f9d",
+      "ended": "2026-12-28T22:45:27.137Z",
+      "elapsedMs": 594
+    },
+    {
+      "key": "glove",
+      "stage": "export",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:45:32.656Z",
+      "status": "success",
+      "taskId": "01a2bed4-7c7f-7d8b-af90-8fb795f72f9d",
+      "finishedByStudio": "2026-12-28T22:45:30.446Z",
+      "ended": "2026-12-28T22:45:33.298Z",
+      "elapsedMs": 642
+    },
+    {
+      "key": "glove",
+      "stage": "export",
+      "tool": "tripo_get_model_export",
+      "started": "2026-12-28T22:45:33.304Z",
+      "status": "ok",
+      "ended": "2026-12-28T22:45:33.937Z",
+      "elapsedMs": 633
+    },
+    {
+      "key": "pine",
+      "stage": "generation",
+      "tool": "tripo_text_to_model",
+      "started": "2026-12-28T22:45:50.692Z",
+      "status": "submit",
+      "taskId": "01a2bed4-dc71-70f3-a472-6cdba7bff540",
+      "ended": "2026-12-28T22:45:52.047Z",
+      "elapsedMs": 1355
+    },
+    {
+      "key": "pine",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:45:57.568Z",
+      "status": "submit",
+      "taskId": "01a2bed4-dc71-70f3-a472-6cdba7bff540",
+      "ended": "2026-12-28T22:45:58.188Z",
+      "elapsedMs": 620
+    },
+    {
+      "key": "pine",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:46:06.699Z",
+      "status": "submit",
+      "taskId": "01a2bed4-dc71-70f3-a472-6cdba7bff540",
+      "ended": "2026-12-28T22:46:07.324Z",
+      "elapsedMs": 625
+    },
+    {
+      "key": "pine",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:46:15.832Z",
+      "status": "submit",
+      "taskId": "01a2bed4-dc71-70f3-a472-6cdba7bff540",
+      "ended": "2026-12-28T22:46:16.464Z",
+      "elapsedMs": 632
+    },
+    {
+      "key": "pine",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:46:24.970Z",
+      "status": "submit",
+      "taskId": "01a2bed4-dc71-70f3-a472-6cdba7bff540",
+      "ended": "2026-12-28T22:46:25.665Z",
+      "elapsedMs": 695
+    },
+    {
+      "key": "pine",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:46:34.178Z",
+      "status": "submit",
+      "taskId": "01a2bed4-dc71-70f3-a472-6cdba7bff540",
+      "ended": "2026-12-28T22:46:36.065Z",
+      "elapsedMs": 1887
+    },
+    {
+      "key": "pine",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:46:48.571Z",
+      "status": "submit",
+      "taskId": "01a2bed4-dc71-70f3-a472-6cdba7bff540",
+      "ended": "2026-12-28T22:46:49.196Z",
+      "elapsedMs": 625
+    },
+    {
+      "key": "pine",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:47:01.714Z",
+      "status": "submit",
+      "taskId": "01a2bed4-dc71-70f3-a472-6cdba7bff540",
+      "ended": "2026-12-28T22:47:02.339Z",
+      "elapsedMs": 625
+    },
+    {
+      "key": "pine",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:47:14.850Z",
+      "status": "submit",
+      "taskId": "01a2bed4-dc71-70f3-a472-6cdba7bff540",
+      "ended": "2026-12-28T22:47:15.481Z",
+      "elapsedMs": 631
+    },
+    {
+      "key": "pine",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:47:27.993Z",
+      "status": "submit",
+      "taskId": "01a2bed4-dc71-70f3-a472-6cdba7bff540",
+      "ended": "2026-12-28T22:47:28.655Z",
+      "elapsedMs": 662
+    },
+    {
+      "key": "pine",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:47:41.163Z",
+      "status": "success",
+      "taskId": "01a2bed4-dc71-70f3-a472-6cdba7bff540",
+      "finishedByStudio": "2026-12-28T22:47:34.296Z",
+      "ended": "2026-12-28T22:47:41.785Z",
+      "elapsedMs": 622
+    },
+    {
+      "key": "pine",
+      "stage": "generation",
+      "tool": "tripo_get_model_asset",
+      "started": "2026-12-28T22:47:41.789Z",
+      "status": "ok",
+      "ended": "2026-12-28T22:47:42.414Z",
+      "elapsedMs": 625
+    },
+    {
+      "key": "pine",
+      "stage": "exportRaw",
+      "tool": "tripo_export_model",
+      "started": "2026-12-28T22:47:42.418Z",
+      "status": "submit",
+      "taskId": "01a2bed6-8f40-7e91-b4b7-f05b3f931bf7",
+      "ended": "2026-12-28T22:47:43.029Z",
+      "elapsedMs": 611
+    },
+    {
+      "key": "pine",
+      "stage": "exportRaw",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:47:48.545Z",
+      "status": "success",
+      "taskId": "01a2bed6-8f40-7e91-b4b7-f05b3f931bf7",
+      "finishedByStudio": "2026-12-28T22:47:48.617Z",
+      "ended": "2026-12-28T22:47:49.169Z",
+      "elapsedMs": 624
+    },
+    {
+      "key": "pine",
+      "stage": "exportRaw",
+      "tool": "tripo_get_model_export",
+      "started": "2026-12-28T22:47:49.171Z",
+      "status": "ok",
+      "ended": "2026-12-28T22:47:49.796Z",
+      "elapsedMs": 625
+    },
+    {
+      "key": "pine",
+      "stage": "retopology",
+      "tool": "tripo_smart_low_poly_model",
+      "started": "2026-12-28T22:47:50.922Z",
+      "status": "submit",
+      "taskId": "01a2bed6-b075-7a22-9120-6a5ad0409d73",
+      "ended": "2026-12-28T22:47:51.517Z",
+      "elapsedMs": 595
+    },
+    {
+      "key": "pine",
+      "stage": "retopology",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:47:57.034Z",
+      "status": "submit",
+      "taskId": "01a2bed6-b075-7a22-9120-6a5ad0409d73",
+      "ended": "2026-12-28T22:47:57.659Z",
+      "elapsedMs": 625
+    },
+    {
+      "key": "pine",
+      "stage": "retopology",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:48:06.191Z",
+      "status": "submit",
+      "taskId": "01a2bed6-b075-7a22-9120-6a5ad0409d73",
+      "ended": "2026-12-28T22:48:06.820Z",
+      "elapsedMs": 629
+    },
+    {
+      "key": "pine",
+      "stage": "retopology",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:48:15.332Z",
+      "status": "submit",
+      "taskId": "01a2bed6-b075-7a22-9120-6a5ad0409d73",
+      "ended": "2026-12-28T22:48:16.002Z",
+      "elapsedMs": 670
+    },
+    {
+      "key": "pine",
+      "stage": "retopology",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:48:24.517Z",
+      "status": "success",
+      "taskId": "01a2bed6-b075-7a22-9120-6a5ad0409d73",
+      "finishedByStudio": "2026-12-28T22:48:21.094Z",
+      "ended": "2026-12-28T22:48:25.140Z",
+      "elapsedMs": 623
+    },
+    {
+      "key": "pine",
+      "stage": "retopology",
+      "tool": "tripo_get_model_asset",
+      "started": "2026-12-28T22:48:25.145Z",
+      "status": "ok",
+      "ended": "2026-12-28T22:48:25.765Z",
+      "elapsedMs": 620
+    },
+    {
+      "key": "pine",
+      "stage": "export",
+      "tool": "tripo_export_model",
+      "started": "2026-12-28T22:48:25.769Z",
+      "status": "submit",
+      "taskId": "01a2bed7-3898-7d01-9284-dc5d5dcf8b74",
+      "ended": "2026-12-28T22:48:26.388Z",
+      "elapsedMs": 619
+    },
+    {
+      "key": "pine",
+      "stage": "export",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:48:31.896Z",
+      "status": "success",
+      "taskId": "01a2bed7-3898-7d01-9284-dc5d5dcf8b74",
+      "finishedByStudio": "2026-12-28T22:48:31.056Z",
+      "ended": "2026-12-28T22:48:32.530Z",
+      "elapsedMs": 634
+    },
+    {
+      "key": "pine",
+      "stage": "export",
+      "tool": "tripo_get_model_export",
+      "started": "2026-12-28T22:48:32.534Z",
+      "status": "ok",
+      "ended": "2026-12-28T22:48:33.176Z",
+      "elapsedMs": 642
+    },
+    {
+      "key": "fern",
+      "stage": "generation",
+      "tool": "tripo_text_to_model",
+      "started": "2026-12-28T22:48:33.566Z",
+      "status": "submit",
+      "taskId": "01a2bed7-5708-7a3e-be59-0795b44b3f8f",
+      "ended": "2026-12-28T22:48:34.236Z",
+      "elapsedMs": 670
+    },
+    {
+      "key": "fern",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:48:39.752Z",
+      "status": "submit",
+      "taskId": "01a2bed7-5708-7a3e-be59-0795b44b3f8f",
+      "ended": "2026-12-28T22:48:40.379Z",
+      "elapsedMs": 627
+    },
+    {
+      "key": "fern",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:48:48.890Z",
+      "status": "submit",
+      "taskId": "01a2bed7-5708-7a3e-be59-0795b44b3f8f",
+      "ended": "2026-12-28T22:48:49.519Z",
+      "elapsedMs": 629
+    },
+    {
+      "key": "fern",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:48:58.034Z",
+      "status": "submit",
+      "taskId": "01a2bed7-5708-7a3e-be59-0795b44b3f8f",
+      "ended": "2026-12-28T22:48:58.663Z",
+      "elapsedMs": 629
+    },
+    {
+      "key": "fern",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:49:07.181Z",
+      "status": "submit",
+      "taskId": "01a2bed7-5708-7a3e-be59-0795b44b3f8f",
+      "ended": "2026-12-28T22:49:07.811Z",
+      "elapsedMs": 630
+    },
+    {
+      "key": "fern",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:49:16.325Z",
+      "status": "submit",
+      "taskId": "01a2bed7-5708-7a3e-be59-0795b44b3f8f",
+      "ended": "2026-12-28T22:49:16.994Z",
+      "elapsedMs": 669
+    },
+    {
+      "key": "fern",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:49:29.512Z",
+      "status": "submit",
+      "taskId": "01a2bed7-5708-7a3e-be59-0795b44b3f8f",
+      "ended": "2026-12-28T22:49:30.184Z",
+      "elapsedMs": 672
+    },
+    {
+      "key": "fern",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:49:42.694Z",
+      "status": "submit",
+      "taskId": "01a2bed7-5708-7a3e-be59-0795b44b3f8f",
+      "ended": "2026-12-28T22:49:43.371Z",
+      "elapsedMs": 677
+    },
+    {
+      "key": "fern",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:49:55.881Z",
+      "status": "submit",
+      "taskId": "01a2bed7-5708-7a3e-be59-0795b44b3f8f",
+      "ended": "2026-12-28T22:49:56.510Z",
+      "elapsedMs": 629
+    },
+    {
+      "key": "fern",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:50:09.027Z",
+      "status": "success",
+      "taskId": "01a2bed7-5708-7a3e-be59-0795b44b3f8f",
+      "finishedByStudio": "2026-12-28T22:49:59.574Z",
+      "ended": "2026-12-28T22:50:09.663Z",
+      "elapsedMs": 636
+    },
+    {
+      "key": "fern",
+      "stage": "generation",
+      "tool": "tripo_get_model_asset",
+      "started": "2026-12-28T22:50:09.670Z",
+      "status": "ok",
+      "ended": "2026-12-28T22:50:10.301Z",
+      "elapsedMs": 631
+    },
+    {
+      "key": "fern",
+      "stage": "exportRaw",
+      "tool": "tripo_export_model",
+      "started": "2026-12-28T22:50:10.312Z",
+      "status": "submit",
+      "taskId": "01a2bed8-d0f4-7941-9f13-fc2ff66fb8d1",
+      "ended": "2026-12-28T22:50:10.916Z",
+      "elapsedMs": 604
+    },
+    {
+      "key": "fern",
+      "stage": "exportRaw",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:50:16.440Z",
+      "status": "success",
+      "taskId": "01a2bed8-d0f4-7941-9f13-fc2ff66fb8d1",
+      "finishedByStudio": "2026-12-28T22:50:15.358Z",
+      "ended": "2026-12-28T22:50:17.086Z",
+      "elapsedMs": 646
+    },
+    {
+      "key": "fern",
+      "stage": "exportRaw",
+      "tool": "tripo_get_model_export",
+      "started": "2026-12-28T22:50:17.090Z",
+      "status": "ok",
+      "ended": "2026-12-28T22:50:17.738Z",
+      "elapsedMs": 648
+    },
+    {
+      "key": "fern",
+      "stage": "retopology",
+      "tool": "tripo_smart_low_poly_model",
+      "started": "2026-12-28T22:50:18.763Z",
+      "status": "submit",
+      "taskId": "01a2bed8-f1f8-7e21-b172-ac697d00b8fe",
+      "ended": "2026-12-28T22:50:19.363Z",
+      "elapsedMs": 600
+    },
+    {
+      "key": "fern",
+      "stage": "retopology",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:50:24.962Z",
+      "status": "submit",
+      "taskId": "01a2bed8-f1f8-7e21-b172-ac697d00b8fe",
+      "ended": "2026-12-28T22:50:25.609Z",
+      "elapsedMs": 647
+    },
+    {
+      "key": "fern",
+      "stage": "retopology",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:50:34.126Z",
+      "status": "submit",
+      "taskId": "01a2bed8-f1f8-7e21-b172-ac697d00b8fe",
+      "ended": "2026-12-28T22:50:34.788Z",
+      "elapsedMs": 662
+    },
+    {
+      "key": "fern",
+      "stage": "retopology",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:50:43.296Z",
+      "status": "success",
+      "taskId": "01a2bed8-f1f8-7e21-b172-ac697d00b8fe",
+      "finishedByStudio": "2026-12-28T22:50:41.172Z",
+      "ended": "2026-12-28T22:50:43.928Z",
+      "elapsedMs": 632
+    },
+    {
+      "key": "fern",
+      "stage": "retopology",
+      "tool": "tripo_get_model_asset",
+      "started": "2026-12-28T22:50:43.941Z",
+      "status": "ok",
+      "ended": "2026-12-28T22:50:44.577Z",
+      "elapsedMs": 636
+    },
+    {
+      "key": "fern",
+      "stage": "export",
+      "tool": "tripo_export_model",
+      "started": "2026-12-28T22:50:44.591Z",
+      "status": "submit",
+      "taskId": "01a2bed9-56dc-737e-959a-61f2a0b8065f",
+      "ended": "2026-12-28T22:50:45.179Z",
+      "elapsedMs": 588
+    },
+    {
+      "key": "fern",
+      "stage": "export",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:50:50.692Z",
+      "status": "success",
+      "taskId": "01a2bed9-56dc-737e-959a-61f2a0b8065f",
+      "finishedByStudio": "2026-12-28T22:50:48.907Z",
+      "ended": "2026-12-28T22:50:51.345Z",
+      "elapsedMs": 653
+    },
+    {
+      "key": "fern",
+      "stage": "export",
+      "tool": "tripo_get_model_export",
+      "started": "2026-12-28T22:50:51.348Z",
+      "status": "ok",
+      "ended": "2026-12-28T22:50:51.977Z",
+      "elapsedMs": 629
+    },
+    {
+      "key": "rock",
+      "stage": "generation",
+      "tool": "tripo_text_to_model",
+      "started": "2026-12-28T22:52:21.460Z",
+      "status": "submit",
+      "taskId": "01a2beda-d2f7-7e66-9257-ddac47919c66",
+      "ended": "2026-12-28T22:52:22.560Z",
+      "elapsedMs": 1100
+    },
+    {
+      "key": "rock",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:52:28.067Z",
+      "status": "submit",
+      "taskId": "01a2beda-d2f7-7e66-9257-ddac47919c66",
+      "ended": "2026-12-28T22:52:28.693Z",
+      "elapsedMs": 626
+    },
+    {
+      "key": "rock",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:52:37.217Z",
+      "status": "submit",
+      "taskId": "01a2beda-d2f7-7e66-9257-ddac47919c66",
+      "ended": "2026-12-28T22:52:37.844Z",
+      "elapsedMs": 627
+    },
+    {
+      "key": "rock",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:52:46.360Z",
+      "status": "submit",
+      "taskId": "01a2beda-d2f7-7e66-9257-ddac47919c66",
+      "ended": "2026-12-28T22:52:46.986Z",
+      "elapsedMs": 626
+    },
+    {
+      "key": "rock",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:52:55.501Z",
+      "status": "submit",
+      "taskId": "01a2beda-d2f7-7e66-9257-ddac47919c66",
+      "ended": "2026-12-28T22:52:56.132Z",
+      "elapsedMs": 631
+    },
+    {
+      "key": "rock",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:53:04.635Z",
+      "status": "submit",
+      "taskId": "01a2beda-d2f7-7e66-9257-ddac47919c66",
+      "ended": "2026-12-28T22:53:05.254Z",
+      "elapsedMs": 619
+    },
+    {
+      "key": "rock",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:53:17.757Z",
+      "status": "submit",
+      "taskId": "01a2beda-d2f7-7e66-9257-ddac47919c66",
+      "ended": "2026-12-28T22:53:18.396Z",
+      "elapsedMs": 639
+    },
+    {
+      "key": "rock",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:53:30.910Z",
+      "status": "submit",
+      "taskId": "01a2beda-d2f7-7e66-9257-ddac47919c66",
+      "ended": "2026-12-28T22:53:31.541Z",
+      "elapsedMs": 631
+    },
+    {
+      "key": "rock",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:53:44.047Z",
+      "status": "success",
+      "taskId": "01a2beda-d2f7-7e66-9257-ddac47919c66",
+      "finishedByStudio": "2026-12-28T22:53:45.142Z",
+      "ended": "2026-12-28T22:53:46.064Z",
+      "elapsedMs": 2017
+    },
+    {
+      "key": "rock",
+      "stage": "generation",
+      "tool": "tripo_get_model_asset",
+      "started": "2026-12-28T22:53:46.071Z",
+      "status": "ok",
+      "ended": "2026-12-28T22:53:46.703Z",
+      "elapsedMs": 632
+    },
+    {
+      "key": "rock",
+      "stage": "exportRaw",
+      "tool": "tripo_export_model",
+      "started": "2026-12-28T22:53:46.714Z",
+      "status": "submit",
+      "taskId": "01a2bedc-1e4a-73d2-b057-6a9f40b4582f",
+      "ended": "2026-12-28T22:53:47.332Z",
+      "elapsedMs": 618
+    },
+    {
+      "key": "rock",
+      "stage": "exportRaw",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:53:52.853Z",
+      "status": "submit",
+      "taskId": "01a2bedc-1e4a-73d2-b057-6a9f40b4582f",
+      "ended": "2026-12-28T22:53:53.490Z",
+      "elapsedMs": 637
+    },
+    {
+      "key": "rock",
+      "stage": "exportRaw",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:54:01.998Z",
+      "status": "success",
+      "taskId": "01a2bedc-1e4a-73d2-b057-6a9f40b4582f",
+      "finishedByStudio": "2026-12-28T22:53:53.813Z",
+      "ended": "2026-12-28T22:54:02.616Z",
+      "elapsedMs": 618
+    },
+    {
+      "key": "rock",
+      "stage": "exportRaw",
+      "tool": "tripo_get_model_export",
+      "started": "2026-12-28T22:54:02.619Z",
+      "status": "ok",
+      "ended": "2026-12-28T22:54:03.244Z",
+      "elapsedMs": 625
+    },
+    {
+      "key": "rock",
+      "stage": "retopology",
+      "tool": "tripo_smart_low_poly_model",
+      "started": "2026-12-28T22:54:03.855Z",
+      "status": "submit",
+      "taskId": "01a2bedc-6137-709f-a73b-55c7287b7c5a",
+      "ended": "2026-12-28T22:54:04.379Z",
+      "elapsedMs": 524
+    },
+    {
+      "key": "rock",
+      "stage": "retopology",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:54:09.885Z",
+      "status": "submit",
+      "taskId": "01a2bedc-6137-709f-a73b-55c7287b7c5a",
+      "ended": "2026-12-28T22:54:10.511Z",
+      "elapsedMs": 626
+    },
+    {
+      "key": "rock",
+      "stage": "retopology",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:54:19.168Z",
+      "status": "success",
+      "taskId": "01a2bedc-6137-709f-a73b-55c7287b7c5a",
+      "finishedByStudio": "2026-12-28T22:54:18.825Z",
+      "ended": "2026-12-28T22:54:19.789Z",
+      "elapsedMs": 621
+    },
+    {
+      "key": "rock",
+      "stage": "retopology",
+      "tool": "tripo_get_model_asset",
+      "started": "2026-12-28T22:54:19.792Z",
+      "status": "ok",
+      "ended": "2026-12-28T22:54:20.412Z",
+      "elapsedMs": 620
+    },
+    {
+      "key": "rock",
+      "stage": "export",
+      "tool": "tripo_export_model",
+      "started": "2026-12-28T22:54:20.417Z",
+      "status": "submit",
+      "taskId": "01a2bedc-a1e8-730b-8b2b-a260bd5431f8",
+      "ended": "2026-12-28T22:54:21.027Z",
+      "elapsedMs": 610
+    },
+    {
+      "key": "rock",
+      "stage": "export",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:54:26.538Z",
+      "status": "success",
+      "taskId": "01a2bedc-a1e8-730b-8b2b-a260bd5431f8",
+      "finishedByStudio": "2026-12-28T22:54:25.154Z",
+      "ended": "2026-12-28T22:54:27.166Z",
+      "elapsedMs": 628
+    },
+    {
+      "key": "rock",
+      "stage": "export",
+      "tool": "tripo_get_model_export",
+      "started": "2026-12-28T22:54:27.171Z",
+      "status": "ok",
+      "ended": "2026-12-28T22:54:27.794Z",
+      "elapsedMs": 623
+    },
+    {
+      "key": "log",
+      "stage": "generation",
+      "tool": "tripo_text_to_model",
+      "started": "2026-12-28T22:54:28.370Z",
+      "status": "submit",
+      "taskId": "01a2bedc-c0f9-7ca3-b4bb-ff14f4dc371a",
+      "ended": "2026-12-28T22:54:29.023Z",
+      "elapsedMs": 653
+    },
+    {
+      "key": "log",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:54:34.531Z",
+      "status": "submit",
+      "taskId": "01a2bedc-c0f9-7ca3-b4bb-ff14f4dc371a",
+      "ended": "2026-12-28T22:54:35.154Z",
+      "elapsedMs": 623
+    },
+    {
+      "key": "log",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:56:13.933Z",
+      "status": "success",
+      "taskId": "01a2bedc-c0f9-7ca3-b4bb-ff14f4dc371a",
+      "finishedByStudio": "2026-12-28T22:55:28.676Z",
+      "ended": "2026-12-28T22:56:14.561Z",
+      "elapsedMs": 628
+    },
+    {
+      "key": "log",
+      "stage": "generation",
+      "tool": "tripo_get_model_asset",
+      "started": "2026-12-28T22:56:14.565Z",
+      "status": "ok",
+      "ended": "2026-12-28T22:56:15.190Z",
+      "elapsedMs": 625
+    },
+    {
+      "key": "log",
+      "stage": "exportRaw",
+      "tool": "tripo_export_model",
+      "started": "2026-12-28T22:56:15.196Z",
+      "status": "submit",
+      "taskId": "01a2bede-6243-71cf-a789-b5a24c172932",
+      "ended": "2026-12-28T22:56:15.829Z",
+      "elapsedMs": 633
+    },
+    {
+      "key": "log",
+      "stage": "exportRaw",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:56:21.342Z",
+      "status": "submit",
+      "taskId": "01a2bede-6243-71cf-a789-b5a24c172932",
+      "ended": "2026-12-28T22:56:21.978Z",
+      "elapsedMs": 636
+    },
+    {
+      "key": "log",
+      "stage": "exportRaw",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:56:30.492Z",
+      "status": "submit",
+      "taskId": "01a2bede-6243-71cf-a789-b5a24c172932",
+      "ended": "2026-12-28T22:56:31.110Z",
+      "elapsedMs": 618
+    },
+    {
+      "key": "log",
+      "stage": "exportRaw",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:56:39.622Z",
+      "status": "success",
+      "taskId": "01a2bede-6243-71cf-a789-b5a24c172932",
+      "finishedByStudio": "2026-12-28T22:56:30.909Z",
+      "ended": "2026-12-28T22:56:40.248Z",
+      "elapsedMs": 626
+    },
+    {
+      "key": "log",
+      "stage": "exportRaw",
+      "tool": "tripo_get_model_export",
+      "started": "2026-12-28T22:56:40.250Z",
+      "status": "ok",
+      "ended": "2026-12-28T22:56:40.873Z",
+      "elapsedMs": 623
+    },
+    {
+      "key": "log",
+      "stage": "retopology",
+      "tool": "tripo_smart_low_poly_model",
+      "started": "2026-12-28T22:56:41.586Z",
+      "status": "submit",
+      "taskId": "01a2bede-c95a-74bb-80bc-85d12ea46e3f",
+      "ended": "2026-12-28T22:56:42.187Z",
+      "elapsedMs": 601
+    },
+    {
+      "key": "log",
+      "stage": "retopology",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:56:47.707Z",
+      "status": "submit",
+      "taskId": "01a2bede-c95a-74bb-80bc-85d12ea46e3f",
+      "ended": "2026-12-28T22:56:48.340Z",
+      "elapsedMs": 633
+    },
+    {
+      "key": "log",
+      "stage": "retopology",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:56:56.856Z",
+      "status": "submit",
+      "taskId": "01a2bede-c95a-74bb-80bc-85d12ea46e3f",
+      "ended": "2026-12-28T22:56:57.489Z",
+      "elapsedMs": 633
+    },
+    {
+      "key": "log",
+      "stage": "retopology",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:57:06.004Z",
+      "status": "submit",
+      "taskId": "01a2bede-c95a-74bb-80bc-85d12ea46e3f",
+      "ended": "2026-12-28T22:57:06.629Z",
+      "elapsedMs": 625
+    },
+    {
+      "key": "log",
+      "stage": "retopology",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:57:15.134Z",
+      "status": "submit",
+      "taskId": "01a2bede-c95a-74bb-80bc-85d12ea46e3f",
+      "ended": "2026-12-28T22:57:15.757Z",
+      "elapsedMs": 623
+    },
+    {
+      "key": "log",
+      "stage": "retopology",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:57:24.273Z",
+      "status": "success",
+      "taskId": "01a2bede-c95a-74bb-80bc-85d12ea46e3f",
+      "finishedByStudio": "2026-12-28T22:57:20.698Z",
+      "ended": "2026-12-28T22:57:24.897Z",
+      "elapsedMs": 624
+    },
+    {
+      "key": "log",
+      "stage": "retopology",
+      "tool": "tripo_get_model_asset",
+      "started": "2026-12-28T22:57:24.902Z",
+      "status": "ok",
+      "ended": "2026-12-28T22:57:25.524Z",
+      "elapsedMs": 622
+    },
+    {
+      "key": "log",
+      "stage": "export",
+      "tool": "tripo_export_model",
+      "started": "2026-12-28T22:57:25.528Z",
+      "status": "submit",
+      "taskId": "01a2bedf-74fe-71c0-b751-d73feccfe6f4",
+      "ended": "2026-12-28T22:57:26.126Z",
+      "elapsedMs": 598
+    },
+    {
+      "key": "log",
+      "stage": "export",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:57:31.638Z",
+      "status": "success",
+      "taskId": "01a2bedf-74fe-71c0-b751-d73feccfe6f4",
+      "finishedByStudio": "2026-12-28T22:57:29.204Z",
+      "ended": "2026-12-28T22:57:32.260Z",
+      "elapsedMs": 622
+    },
+    {
+      "key": "log",
+      "stage": "export",
+      "tool": "tripo_get_model_export",
+      "started": "2026-12-28T22:57:32.264Z",
+      "status": "ok",
+      "ended": "2026-12-28T22:57:32.892Z",
+      "elapsedMs": 628
+    },
+    {
+      "key": "gate",
+      "stage": "generation",
+      "tool": "tripo_text_to_model",
+      "started": "2026-12-28T22:58:04.088Z",
+      "status": "submit",
+      "taskId": "01a2bee0-0d3d-74a1-8832-569438177964",
+      "ended": "2026-12-28T22:58:05.177Z",
+      "elapsedMs": 1089
+    },
+    {
+      "key": "gate",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:58:10.689Z",
+      "status": "submit",
+      "taskId": "01a2bee0-0d3d-74a1-8832-569438177964",
+      "ended": "2026-12-28T22:58:11.312Z",
+      "elapsedMs": 623
+    },
+    {
+      "key": "gate",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:58:19.825Z",
+      "status": "submit",
+      "taskId": "01a2bee0-0d3d-74a1-8832-569438177964",
+      "ended": "2026-12-28T22:58:20.447Z",
+      "elapsedMs": 622
+    },
+    {
+      "key": "gate",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:58:28.955Z",
+      "status": "submit",
+      "taskId": "01a2bee0-0d3d-74a1-8832-569438177964",
+      "ended": "2026-12-28T22:58:29.577Z",
+      "elapsedMs": 622
+    },
+    {
+      "key": "gate",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:58:38.092Z",
+      "status": "submit",
+      "taskId": "01a2bee0-0d3d-74a1-8832-569438177964",
+      "ended": "2026-12-28T22:58:38.720Z",
+      "elapsedMs": 628
+    },
+    {
+      "key": "gate",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:58:47.232Z",
+      "status": "submit",
+      "taskId": "01a2bee0-0d3d-74a1-8832-569438177964",
+      "ended": "2026-12-28T22:58:47.883Z",
+      "elapsedMs": 651
+    },
+    {
+      "key": "gate",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:59:00.400Z",
+      "status": "submit",
+      "taskId": "01a2bee0-0d3d-74a1-8832-569438177964",
+      "ended": "2026-12-28T22:59:01.035Z",
+      "elapsedMs": 635
+    },
+    {
+      "key": "gate",
+      "stage": "generation",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:59:13.543Z",
+      "status": "success",
+      "taskId": "01a2bee0-0d3d-74a1-8832-569438177964",
+      "finishedByStudio": "2026-12-28T22:59:10.876Z",
+      "ended": "2026-12-28T22:59:14.216Z",
+      "elapsedMs": 673
+    },
+    {
+      "key": "gate",
+      "stage": "generation",
+      "tool": "tripo_get_model_asset",
+      "started": "2026-12-28T22:59:14.221Z",
+      "status": "ok",
+      "ended": "2026-12-28T22:59:14.849Z",
+      "elapsedMs": 628
+    },
+    {
+      "key": "gate",
+      "stage": "exportRaw",
+      "tool": "tripo_export_model",
+      "started": "2026-12-28T22:59:14.872Z",
+      "status": "submit",
+      "taskId": "01a2bee1-202f-7d23-81ae-04a4ad56b39b",
+      "ended": "2026-12-28T22:59:15.654Z",
+      "elapsedMs": 782
+    },
+    {
+      "key": "gate",
+      "stage": "exportRaw",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:59:21.161Z",
+      "status": "success",
+      "taskId": "01a2bee1-202f-7d23-81ae-04a4ad56b39b",
+      "finishedByStudio": "2026-12-28T22:59:19.781Z",
+      "ended": "2026-12-28T22:59:32.605Z",
+      "elapsedMs": 11444
+    },
+    {
+      "key": "gate",
+      "stage": "exportRaw",
+      "tool": "tripo_get_model_export",
+      "started": "2026-12-28T22:59:32.610Z",
+      "status": "ok",
+      "ended": "2026-12-28T22:59:33.252Z",
+      "elapsedMs": 642
+    },
+    {
+      "key": "gate",
+      "stage": "retopology",
+      "tool": "tripo_smart_low_poly_model",
+      "started": "2026-12-28T22:59:34.008Z",
+      "status": "submit",
+      "taskId": "01a2bee1-6adc-7e37-beca-a9a4a469ed37",
+      "ended": "2026-12-28T22:59:34.533Z",
+      "elapsedMs": 525
+    },
+    {
+      "key": "gate",
+      "stage": "retopology",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:59:40.045Z",
+      "status": "submit",
+      "taskId": "01a2bee1-6adc-7e37-beca-a9a4a469ed37",
+      "ended": "2026-12-28T22:59:40.675Z",
+      "elapsedMs": 630
+    },
+    {
+      "key": "gate",
+      "stage": "retopology",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:59:49.192Z",
+      "status": "submit",
+      "taskId": "01a2bee1-6adc-7e37-beca-a9a4a469ed37",
+      "ended": "2026-12-28T22:59:49.816Z",
+      "elapsedMs": 624
+    },
+    {
+      "key": "gate",
+      "stage": "retopology",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T22:59:58.328Z",
+      "status": "submit",
+      "taskId": "01a2bee1-6adc-7e37-beca-a9a4a469ed37",
+      "ended": "2026-12-28T22:59:58.957Z",
+      "elapsedMs": 629
+    },
+    {
+      "key": "gate",
+      "stage": "retopology",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T23:00:07.465Z",
+      "status": "submit",
+      "taskId": "01a2bee1-6adc-7e37-beca-a9a4a469ed37",
+      "ended": "2026-12-28T23:00:08.274Z",
+      "elapsedMs": 809
+    },
+    {
+      "key": "gate",
+      "stage": "retopology",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T23:00:16.787Z",
+      "status": "submit",
+      "taskId": "01a2bee1-6adc-7e37-beca-a9a4a469ed37",
+      "ended": "2026-12-28T23:00:17.411Z",
+      "elapsedMs": 624
+    },
+    {
+      "key": "gate",
+      "stage": "retopology",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T23:00:29.918Z",
+      "status": "submit",
+      "taskId": "01a2bee1-6adc-7e37-beca-a9a4a469ed37",
+      "ended": "2026-12-28T23:00:30.547Z",
+      "elapsedMs": 629
+    },
+    {
+      "key": "gate",
+      "stage": "retopology",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T23:00:43.053Z",
+      "status": "submit",
+      "taskId": "01a2bee1-6adc-7e37-beca-a9a4a469ed37",
+      "ended": "2026-12-28T23:00:43.767Z",
+      "elapsedMs": 714
+    },
+    {
+      "key": "gate",
+      "stage": "retopology",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T23:00:56.278Z",
+      "status": "submit",
+      "taskId": "01a2bee1-6adc-7e37-beca-a9a4a469ed37",
+      "ended": "2026-12-28T23:00:56.900Z",
+      "elapsedMs": 622
+    },
+    {
+      "key": "gate",
+      "stage": "retopology",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T23:01:09.409Z",
+      "status": "submit",
+      "taskId": "01a2bee1-6adc-7e37-beca-a9a4a469ed37",
+      "ended": "2026-12-28T23:01:10.040Z",
+      "elapsedMs": 631
+    },
+    {
+      "key": "gate",
+      "stage": "retopology",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T23:01:22.559Z",
+      "status": "success",
+      "taskId": "01a2bee1-6adc-7e37-beca-a9a4a469ed37",
+      "finishedByStudio": "2026-12-28T23:01:15.586Z",
+      "ended": "2026-12-28T23:01:23.184Z",
+      "elapsedMs": 625
+    },
+    {
+      "key": "gate",
+      "stage": "retopology",
+      "tool": "tripo_get_model_asset",
+      "started": "2026-12-28T23:01:23.189Z",
+      "status": "ok",
+      "ended": "2026-12-28T23:01:23.818Z",
+      "elapsedMs": 629
+    },
+    {
+      "key": "gate",
+      "stage": "export",
+      "tool": "tripo_export_model",
+      "started": "2026-12-28T23:01:23.824Z",
+      "status": "submit",
+      "taskId": "01a2bee3-17d2-731b-94b2-da5a7774cc2c",
+      "ended": "2026-12-28T23:01:24.571Z",
+      "elapsedMs": 747
+    },
+    {
+      "key": "gate",
+      "stage": "export",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T23:01:30.076Z",
+      "status": "submit",
+      "taskId": "01a2bee3-17d2-731b-94b2-da5a7774cc2c",
+      "ended": "2026-12-28T23:01:30.697Z",
+      "elapsedMs": 621
+    },
+    {
+      "key": "gate",
+      "stage": "export",
+      "tool": "tripo_get_model_task",
+      "started": "2026-12-28T23:01:39.210Z",
+      "status": "success",
+      "taskId": "01a2bee3-17d2-731b-94b2-da5a7774cc2c",
+      "finishedByStudio": "2026-12-28T23:01:30.235Z",
+      "ended": "2026-12-28T23:01:41.110Z",
+      "elapsedMs": 1900
+    },
+    {
+      "key": "gate",
+      "stage": "export",
+      "tool": "tripo_get_model_export",
+      "started": "2026-12-28T23:01:41.114Z",
+      "status": "ok",
+      "ended": "2026-12-28T23:01:41.328Z",
+      "elapsedMs": 214
+    }
+  ],
+  "assets": [
+    {
+      "key": "bike",
+      "prompt": "One original unbranded 250cc four-stroke motocross dirt bike. Dominant vermilion-orange plastics, slim black ribbed saddle, ivory angular side number plates and a matching white front race number plate, bold black 27 on all three plates. Black and white tapered racing stripes on the swept radiator shrouds, black handlebars with orange pad, gold inverted front forks with ivory guards. Exposed brushed aluminum twin-spar frame, detailed single cylinder engine, burnt titanium curved header pipe and high-mounted silver silencer on the right, rear coil-over shock, chain drive, ventilated disc brakes, black spoked rims with silver spokes, aggressive black knobby tires, long curved orange front fender. Light dry trail mud speckles low on the tires and frame. Real-world 2.17 m length and 1.48 m wheelbase. Front wheel straight. No rider, stand, brand lettering or background objects.",
+      "source": "image",
+      "model": "Nexus-v2.0-20260801",
+      "stages": [
+        {
+          "stage": "bike",
+          "tool": "tripo_image_to_model",
+          "started": "2026-12-28T22:36:17.266Z",
+          "status": "success",
+          "maximum": 115,
+          "actualCredits": 115,
+          "parameters": {
+            "family": "smart_mesh",
+            "model_version": "Nexus-v2.0-20260801",
+            "quad": true,
+            "face_limit": 25000,
+            "texture": true,
+            "pbr": true,
+            "texture_quality": "standard",
+            "delight": true
+          },
+          "inputFrom": "asset.reference",
+          "task_id": "01a2becc-1afa-7c25-b835-978cc6d05f28",
+          "model_family": "smart_mesh",
+          "model_version": "Nexus-v2.0-20260801",
+          "task_type": "image_to_model",
+          "create_time": "2026-12-28T22:36:17.714Z",
+          "finish_time": "2026-12-28T22:37:30.533Z",
+          "modelId": "01a2becd-3a26-7b87-b5c1-d908306486df",
+          "durationMs": 72819,
+          "observedEnd": "2026-12-28T22:37:40.541Z",
+          "wallMs": 83275,
+          "assetVersion": "Nexus-v2.0-20260801",
+          "assetChecked": true,
+          "history": {
+            "source": "Tripo Studio · Histórico de Uso",
+            "verifiedUtc": "2026-12-28T22:38:40.984Z",
+            "status": "Realizado",
+            "debits": [
+              100,
+              10,
+              5
+            ]
+          }
+        },
+        {
+          "stage": "exportRaw",
+          "tool": "tripo_export_model",
+          "started": "2026-12-28T22:37:41.190Z",
+          "status": "success",
+          "maximum": 0,
+          "actualCredits": 0,
+          "parameters": {
+            "source_model_id": "01a2becd-3a26-7b87-b5c1-d908306486df",
+            "format": "glb",
+            "texture_size": 2048,
+            "name": "rastro-mx-bike-base"
+          },
+          "task_id": "01a2becd-62c0-7477-93a1-09acaa8ea318",
+          "model_family": "smart_mesh",
+          "model_version": "default",
+          "task_type": "export_model",
+          "create_time": "2026-12-28T22:37:40.994Z",
+          "finish_time": "2026-12-28T22:37:46.416Z",
+          "export_id": "01a2becd-7831-7163-9b72-45ffdd388e3c",
+          "durationMs": 5422,
+          "observedEnd": "2026-12-28T22:37:47.952Z",
+          "wallMs": 6762,
+          "geometry": {
+            "bytes": 6858444,
+            "sha256": "cc5e6f67c11acbe44d6b1ace57cc0c72434494838db8ed5d1c040b62a74b9730",
+            "triangles": 57683,
+            "uniqueMeshTriangles": 57683,
+            "nodes": 1,
+            "meshes": 1,
+            "materials": 1,
+            "textures": 3,
+            "extensions": [
+              "KHR_mesh_quantization",
+              "EXT_meshopt_compression"
+            ]
+          }
+        },
+        {
+          "stage": "segmentation",
+          "tool": "tripo_segment_model",
+          "started": "2026-12-28T22:38:40.987Z",
+          "status": "success",
+          "maximum": 40,
+          "actualCredits": 40,
+          "parameters": {
+            "source_model_id": "01a2becd-3a26-7b87-b5c1-d908306486df",
+            "segmentation_granularity": "detailed"
+          },
+          "task_id": "01a2bece-4df8-78e3-a1f2-e7846ad28f73",
+          "model_family": "smart_mesh",
+          "model_version": "v2.0-20260430",
+          "task_type": "segment_model",
+          "create_time": "2026-12-28T22:38:41.246Z",
+          "finish_time": "2026-12-28T22:40:53.209Z",
+          "modelId": "01a2bed0-51da-70d9-ae16-8917acab0d98",
+          "durationMs": 131963,
+          "observedEnd": "2026-12-28T22:40:57.799Z",
+          "wallMs": 136812,
+          "assetVersion": "Nexus-v2.0-20260801",
+          "assetChecked": true,
+          "history": {
+            "source": "Tripo Studio · Histórico de Uso",
+            "verifiedUtc": "2026-12-28T22:41:48.499Z",
+            "status": "Realizado",
+            "debits": [
+              25,
+              15
+            ]
+          }
+        },
+        {
+          "stage": "export",
+          "tool": "tripo_export_model",
+          "started": "2026-12-28T22:40:58.429Z",
+          "status": "success",
+          "maximum": 0,
+          "actualCredits": 0,
+          "parameters": {
+            "source_model_id": "01a2bed0-51da-70d9-ae16-8917acab0d98",
+            "format": "glb",
+            "texture_size": 2048,
+            "name": "rastro-mx-bike"
+          },
+          "task_id": "01a2bed0-6533-782c-bb68-f06e4c6b4b07",
+          "model_family": "smart_mesh",
+          "model_version": "default",
+          "task_type": "export_model",
+          "create_time": "2026-12-28T22:40:58.242Z",
+          "finish_time": "2026-12-28T22:41:07.416Z",
+          "export_id": "01a2bed0-8958-7efb-bc22-4dbef2593559",
+          "durationMs": 9174,
+          "observedEnd": "2026-12-28T22:41:14.348Z",
+          "wallMs": 15919,
+          "geometry": {
+            "bytes": 4072804,
+            "sha256": "8a791d006cbcbd95cba23ad062daf7c05cce32f9aab9f69ebb8783857494b56c",
+            "triangles": 57669,
+            "uniqueMeshTriangles": 57669,
+            "nodes": 138,
+            "meshes": 138,
+            "materials": 138,
+            "textures": 414,
+            "extensions": [
+              "KHR_mesh_quantization",
+              "EXT_meshopt_compression"
+            ]
+          }
+        }
+      ],
+      "credits": 155,
+      "ready": true,
+      "reference": "comparison/reference.png",
+      "referenceSHA256": "54887129e9f3571ce90cf6b9ba30a50606a3737bc13075c1f5d0b20ffd6a484d",
+      "promptSHA256": "a851b077647f9fa1be2e0fb1b2dc30ab45ad7c2764260d252fffb869d1b82982",
+      "inputNote": "The exact shared PNG was uploaded. The Studio image_to_model schema accepts an image only. The written brief documents its creation and the independent control.",
+      "uploadBytes": 2622229,
+      "rawTriangles": 57683,
+      "rawBytes": 6858444,
+      "rawSHA256": "cc5e6f67c11acbe44d6b1ace57cc0c72434494838db8ed5d1c040b62a74b9730",
+      "path": "public/assets/tripo/bike.glb",
+      "triangles": 57669,
+      "bytes": 4072804,
+      "sha256": "8a791d006cbcbd95cba23ad062daf7c05cce32f9aab9f69ebb8783857494b56c",
+      "elapsedMs": 204782,
+      "elapsedDefinition": "Sum of server finish_time minus create_time for generation and processing. Both GLB exports have separate entries and are excluded.",
+      "notes": "A moto de jogo usa o GLB segmentado do P2. O MCP aceitou a imagem original. A operação por imagem não aceita um segundo campo com a descrição. A versão nativa usou também o texto."
+    },
+    {
+      "key": "glove",
+      "prompt": "A single anatomical right hand wearing a professional black and bright vermilion orange motocross racing glove with an attached section of armored forearm sleeve. Natural tight grip posture around an invisible cylindrical handlebar. Clearly curled fingers, knuckle guards, rubber ribs, technical nylon weave, light mud and ivory diagonal stripes, no logo, no text. Isolated glove and forearm only.",
+      "source": "text",
+      "model": "v3.5-20261108",
+      "stages": [
+        {
+          "stage": "generation",
+          "tool": "tripo_text_to_model",
+          "started": "2026-12-28T22:41:48.502Z",
+          "status": "success",
+          "maximum": 50,
+          "actualCredits": 45,
+          "parameters": {
+            "family": "hd",
+            "model_version": "v3.5-20261108",
+            "geometry_quality": "standard",
+            "quad": false,
+            "face_limit": 160000,
+            "texture": true,
+            "pbr": true,
+            "texture_quality": "standard",
+            "delight": true
+          },
+          "promptFrom": "asset.prompt",
+          "task_id": "01a2bed1-2a6d-7112-9bab-f17d8e6ab3d8",
+          "model_family": "hd",
+          "model_version": "v3.5-20261108",
+          "task_type": "text_to_model",
+          "create_time": "2026-12-28T22:41:48.904Z",
+          "finish_time": "2026-12-28T22:43:07.963Z",
+          "modelId": "01a2bed2-603c-70d5-8581-79b33b865e6e",
+          "durationMs": 79059,
+          "observedEnd": "2026-12-28T22:43:14.155Z",
+          "wallMs": 85653,
+          "assetVersion": "v3.5-20261108",
+          "assetChecked": true,
+          "history": {
+            "source": "Tripo Studio · Histórico de Uso",
+            "verifiedUtc": "2026-12-28T22:44:28.212Z",
+            "status": "Realizado",
+            "debits": [
+              30,
+              10,
+              5
+            ]
+          }
+        },
+        {
+          "stage": "exportRaw",
+          "tool": "tripo_export_model",
+          "started": "2026-12-28T22:43:14.783Z",
+          "status": "success",
+          "maximum": 0,
+          "actualCredits": 0,
+          "parameters": {
+            "source_model_id": "01a2bed2-603c-70d5-8581-79b33b865e6e",
+            "format": "glb",
+            "texture_size": 2048,
+            "name": "rastro-mx-glove-base"
+          },
+          "task_id": "01a2bed2-79d3-7542-9aea-8d402400d051",
+          "model_family": "hd",
+          "model_version": "default",
+          "task_type": "export_model",
+          "create_time": "2026-12-28T22:43:14.581Z",
+          "finish_time": "2026-12-28T22:43:19.65Z",
+          "export_id": "01a2bed2-8de3-79d5-a9d2-d4619c1f5ce7",
+          "durationMs": 5069,
+          "observedEnd": "2026-12-28T22:43:21.549Z",
+          "wallMs": 6766,
+          "geometry": {
+            "bytes": 3026524,
+            "sha256": "ca1ade7f2d2d8670f659e808c4d7a8cccc163ec95f7dc0b9dd42500060b8be38",
+            "triangles": 153262,
+            "uniqueMeshTriangles": 153262,
+            "nodes": 1,
+            "meshes": 1,
+            "materials": 1,
+            "textures": 3,
+            "extensions": [
+              "KHR_mesh_quantization",
+              "EXT_meshopt_compression"
+            ]
+          }
+        },
+        {
+          "stage": "retopology",
+          "tool": "tripo_smart_low_poly_model",
+          "started": "2026-12-28T22:44:28.227Z",
+          "status": "success",
+          "maximum": 55,
+          "actualCredits": 55,
+          "parameters": {
+            "source_model_id": "01a2bed2-603c-70d5-8581-79b33b865e6e",
+            "model_version": "P-v4.0-20261209",
+            "face_limit": 7800,
+            "quad": false,
+            "smart_uv": true,
+            "do_bake": true
+          },
+          "task_id": "01a2bed3-9a7d-7ba9-ad38-8fc3868ad1d2",
+          "model_family": "hd",
+          "model_version": "P-v4.0-20261209",
+          "task_type": "remesh_model",
+          "create_time": "2026-12-28T22:44:28.557Z",
+          "finish_time": "2026-12-28T22:45:20.775Z",
+          "modelId": "01a2bed4-6708-704c-8c9a-a40b7e245960",
+          "durationMs": 52218,
+          "observedEnd": "2026-12-28T22:45:25.891Z",
+          "wallMs": 57664,
+          "assetVersion": "v3.5-20261108",
+          "assetChecked": true,
+          "history": {
+            "source": "Tripo Studio · Histórico de Uso",
+            "verifiedUtc": "2026-12-28T22:45:50.684Z",
+            "status": "Realizado",
+            "debits": [
+              5,
+              30,
+              20
+            ]
+          }
+        },
+        {
+          "stage": "export",
+          "tool": "tripo_export_model",
+          "started": "2026-12-28T22:45:26.541Z",
+          "status": "success",
+          "maximum": 0,
+          "actualCredits": 0,
+          "parameters": {
+            "source_model_id": "01a2bed4-6708-704c-8c9a-a40b7e245960",
+            "format": "glb",
+            "texture_size": 2048,
+            "name": "rastro-mx-glove"
+          },
+          "task_id": "01a2bed4-7c7f-7d8b-af90-8fb795f72f9d",
+          "model_family": "hd",
+          "model_version": "default",
+          "task_type": "export_model",
+          "create_time": "2026-12-28T22:45:26.334Z",
+          "finish_time": "2026-12-28T22:45:30.446Z",
+          "export_id": "01a2bed4-8ccf-713a-959b-0c8557b52c19",
+          "durationMs": 4112,
+          "observedEnd": "2026-12-28T22:45:33.300Z",
+          "wallMs": 6759,
+          "geometry": {
+            "bytes": 1733704,
+            "sha256": "868f09307def57e745cfc6549f382095a152594839df28190048fd88126cf3d1",
+            "triangles": 10223,
+            "uniqueMeshTriangles": 10223,
+            "nodes": 1,
+            "meshes": 1,
+            "materials": 1,
+            "textures": 3,
+            "extensions": [
+              "KHR_mesh_quantization",
+              "EXT_meshopt_compression"
+            ]
+          }
+        }
+      ],
+      "credits": 100,
+      "ready": true,
+      "rawTriangles": 153262,
+      "rawBytes": 3026524,
+      "rawSHA256": "ca1ade7f2d2d8670f659e808c4d7a8cccc163ec95f7dc0b9dd42500060b8be38",
+      "path": "public/assets/tripo/glove.glb",
+      "triangles": 10223,
+      "bytes": 1733704,
+      "sha256": "868f09307def57e745cfc6549f382095a152594839df28190048fd88126cf3d1",
+      "elapsedMs": 131277,
+      "elapsedDefinition": "Sum of server finish_time minus create_time for generation and processing. Both GLB exports have separate entries and are excluded.",
+      "notes": "H3.5 por texto, PBR 2K, retopologia P2 e Smart UV no Studio."
+    },
+    {
+      "key": "pine",
+      "prompt": "One mature majestic mountain Scots pine, around sixteen meters tall, strong vertical tapered trunk, dark wet umber scaly bark, naturally irregular open layered evergreen branches with dark olive needles and silver sage tips. Realistic rainy alpine racing game vegetation, fine airy silhouette, fewer branches on the lower trunk. No ground, soil, scenery or accessories.",
+      "source": "text",
+      "model": "v3.5-20261108",
+      "stages": [
+        {
+          "stage": "generation",
+          "tool": "tripo_text_to_model",
+          "started": "2026-12-28T22:45:50.690Z",
+          "status": "success",
+          "maximum": 50,
+          "actualCredits": 45,
+          "parameters": {
+            "family": "hd",
+            "model_version": "v3.5-20261108",
+            "geometry_quality": "standard",
+            "quad": false,
+            "face_limit": 100000,
+            "texture": true,
+            "pbr": true,
+            "texture_quality": "standard",
+            "delight": true
+          },
+          "promptFrom": "asset.prompt",
+          "task_id": "01a2bed4-dc71-70f3-a472-6cdba7bff540",
+          "model_family": "hd",
+          "model_version": "v3.5-20261108",
+          "task_type": "text_to_model",
+          "create_time": "2026-12-28T22:45:51.105Z",
+          "finish_time": "2026-12-28T22:47:34.296Z",
+          "modelId": "01a2bed6-7099-7747-b49a-2d5d0dae4acb",
+          "durationMs": 103191,
+          "observedEnd": "2026-12-28T22:47:41.787Z",
+          "wallMs": 111097,
+          "assetVersion": "v3.5-20261108",
+          "assetChecked": true,
+          "history": {
+            "source": "Tripo Studio · Histórico de Uso",
+            "verifiedUtc": "2026-12-28T22:52:21.446Z",
+            "status": "Realizado",
+            "debits": [
+              30,
+              10,
+              5
+            ]
+          }
+        },
+        {
+          "stage": "exportRaw",
+          "tool": "tripo_export_model",
+          "started": "2026-12-28T22:47:42.417Z",
+          "status": "success",
+          "maximum": 0,
+          "actualCredits": 0,
+          "parameters": {
+            "source_model_id": "01a2bed6-7099-7747-b49a-2d5d0dae4acb",
+            "format": "glb",
+            "texture_size": 2048,
+            "name": "rastro-mx-pine-base"
+          },
+          "task_id": "01a2bed6-8f40-7e91-b4b7-f05b3f931bf7",
+          "model_family": "hd",
+          "model_version": "default",
+          "task_type": "export_model",
+          "create_time": "2026-12-28T22:47:42.218Z",
+          "finish_time": "2026-12-28T22:47:48.617Z",
+          "export_id": "01a2bed6-a88a-7dc8-9ee0-68ad22fa60f9",
+          "durationMs": 6399,
+          "observedEnd": "2026-12-28T22:47:49.170Z",
+          "wallMs": 6753,
+          "geometry": {
+            "bytes": 3395080,
+            "sha256": "33d4db17270db5bce942dd21efbee69e31e3889b99cdee2d97aa4b87ae141188",
+            "triangles": 96448,
+            "uniqueMeshTriangles": 96448,
+            "nodes": 1,
+            "meshes": 1,
+            "materials": 1,
+            "textures": 3,
+            "extensions": [
+              "KHR_mesh_quantization",
+              "EXT_meshopt_compression"
+            ]
+          }
+        },
+        {
+          "stage": "retopology",
+          "tool": "tripo_smart_low_poly_model",
+          "started": "2026-12-28T22:47:50.921Z",
+          "status": "success",
+          "maximum": 55,
+          "actualCredits": 55,
+          "parameters": {
+            "source_model_id": "01a2bed6-7099-7747-b49a-2d5d0dae4acb",
+            "model_version": "P-v4.0-20261209",
+            "face_limit": 2200,
+            "quad": false,
+            "smart_uv": true,
+            "do_bake": true
+          },
+          "task_id": "01a2bed6-b075-7a22-9120-6a5ad0409d73",
+          "model_family": "hd",
+          "model_version": "P-v4.0-20261209",
+          "task_type": "remesh_model",
+          "create_time": "2026-12-28T22:47:50.799Z",
+          "finish_time": "2026-12-28T22:48:21.094Z",
+          "modelId": "01a2bed7-2767-704a-b77d-e5446b7466d8",
+          "durationMs": 30295,
+          "observedEnd": "2026-12-28T22:48:25.143Z",
+          "wallMs": 34222,
+          "assetVersion": "v3.5-20261108",
+          "assetChecked": true,
+          "history": {
+            "source": "Tripo Studio · Histórico de Uso",
+            "verifiedUtc": "2026-12-28T22:52:21.447Z",
+            "status": "Realizado",
+            "debits": [
+              5,
+              30,
+              20
+            ]
+          }
+        },
+        {
+          "stage": "export",
+          "tool": "tripo_export_model",
+          "started": "2026-12-28T22:48:25.768Z",
+          "status": "success",
+          "maximum": 0,
+          "actualCredits": 0,
+          "parameters": {
+            "source_model_id": "01a2bed7-2767-704a-b77d-e5446b7466d8",
+            "format": "glb",
+            "texture_size": 2048,
+            "name": "rastro-mx-pine"
+          },
+          "task_id": "01a2bed7-3898-7d01-9284-dc5d5dcf8b74",
+          "model_family": "hd",
+          "model_version": "default",
+          "task_type": "export_model",
+          "create_time": "2026-12-28T22:48:25.573Z",
+          "finish_time": "2026-12-28T22:48:31.056Z",
+          "export_id": "01a2bed7-4e51-7783-b634-891ff8b53260",
+          "durationMs": 5483,
+          "observedEnd": "2026-12-28T22:48:32.532Z",
+          "wallMs": 6764,
+          "geometry": {
+            "bytes": 2170308,
+            "sha256": "d956b34b5384329ebc134040002c11e3f0dfa14c2c888a2cfb53f600e8e10fd9",
+            "triangles": 1557,
+            "uniqueMeshTriangles": 1557,
+            "nodes": 1,
+            "meshes": 1,
+            "materials": 1,
+            "textures": 3,
+            "extensions": [
+              "KHR_mesh_quantization",
+              "EXT_meshopt_compression"
+            ]
+          }
+        }
+      ],
+      "credits": 100,
+      "ready": true,
+      "rawTriangles": 96448,
+      "rawBytes": 3395080,
+      "rawSHA256": "33d4db17270db5bce942dd21efbee69e31e3889b99cdee2d97aa4b87ae141188",
+      "path": "public/assets/tripo/pine.glb",
+      "triangles": 1557,
+      "bytes": 2170308,
+      "sha256": "d956b34b5384329ebc134040002c11e3f0dfa14c2c888a2cfb53f600e8e10fd9",
+      "elapsedMs": 133486,
+      "elapsedDefinition": "Sum of server finish_time minus create_time for generation and processing. Both GLB exports have separate entries and are excluded.",
+      "notes": "H3.5 por texto, PBR 2K, retopologia P2 e Smart UV no Studio."
+    },
+    {
+      "key": "fern",
+      "prompt": "One dense broad green wood fern clump with natural pinnate leaves curving radially outwards, lush humid mountain climate, finely serrated leaflets, olive and light moss green tips, photorealistic. No soil, pot or ground.",
+      "source": "text",
+      "model": "v3.5-20261108",
+      "stages": [
+        {
+          "stage": "generation",
+          "tool": "tripo_text_to_model",
+          "started": "2026-12-28T22:48:33.565Z",
+          "status": "success",
+          "maximum": 50,
+          "actualCredits": 45,
+          "parameters": {
+            "family": "hd",
+            "model_version": "v3.5-20261108",
+            "geometry_quality": "standard",
+            "quad": false,
+            "face_limit": 100000,
+            "texture": true,
+            "pbr": true,
+            "texture_quality": "standard",
+            "delight": true
+          },
+          "promptFrom": "asset.prompt",
+          "task_id": "01a2bed7-5708-7a3e-be59-0795b44b3f8f",
+          "model_family": "hd",
+          "model_version": "v3.5-20261108",
+          "task_type": "text_to_model",
+          "create_time": "2026-12-28T22:48:33.564Z",
+          "finish_time": "2026-12-28T22:49:59.574Z",
+          "modelId": "01a2bed8-a817-7a27-a1c1-bb3a3c9881d7",
+          "durationMs": 86010,
+          "observedEnd": "2026-12-28T22:50:09.665Z",
+          "wallMs": 96100,
+          "assetVersion": "v3.5-20261108",
+          "assetChecked": true,
+          "history": {
+            "source": "Tripo Studio · Histórico de Uso",
+            "verifiedUtc": "2026-12-28T22:52:21.449Z",
+            "status": "Realizado",
+            "debits": [
+              30,
+              10,
+              5
+            ]
+          }
+        },
+        {
+          "stage": "exportRaw",
+          "tool": "tripo_export_model",
+          "started": "2026-12-28T22:50:10.310Z",
+          "status": "success",
+          "maximum": 0,
+          "actualCredits": 0,
+          "parameters": {
+            "source_model_id": "01a2bed8-a817-7a27-a1c1-bb3a3c9881d7",
+            "format": "glb",
+            "texture_size": 2048,
+            "name": "rastro-mx-fern-base"
+          },
+          "task_id": "01a2bed8-d0f4-7941-9f13-fc2ff66fb8d1",
+          "model_family": "hd",
+          "model_version": "default",
+          "task_type": "export_model",
+          "create_time": "2026-12-28T22:50:10.101Z",
+          "finish_time": "2026-12-28T22:50:15.358Z",
+          "export_id": "01a2bed8-e5bf-7dc2-a640-be935101a23b",
+          "durationMs": 5257,
+          "observedEnd": "2026-12-28T22:50:17.089Z",
+          "wallMs": 6779,
+          "geometry": {
+            "bytes": 3388660,
+            "sha256": "d7d790e8e05723480e4021751275628beb8b0f2dedea5f1c971b57c9d3ea8428",
+            "triangles": 99646,
+            "uniqueMeshTriangles": 99646,
+            "nodes": 1,
+            "meshes": 1,
+            "materials": 1,
+            "textures": 3,
+            "extensions": [
+              "KHR_mesh_quantization",
+              "EXT_meshopt_compression"
+            ]
+          }
+        },
+        {
+          "stage": "retopology",
+          "tool": "tripo_smart_low_poly_model",
+          "started": "2026-12-28T22:50:18.761Z",
+          "status": "success",
+          "maximum": 55,
+          "actualCredits": 55,
+          "parameters": {
+            "source_model_id": "01a2bed8-a817-7a27-a1c1-bb3a3c9881d7",
+            "model_version": "P-v4.0-20261209",
+            "face_limit": 1200,
+            "quad": false,
+            "smart_uv": true,
+            "do_bake": true
+          },
+          "task_id": "01a2bed8-f1f8-7e21-b172-ac697d00b8fe",
+          "model_family": "hd",
+          "model_version": "P-v4.0-20261209",
+          "task_type": "remesh_model",
+          "create_time": "2026-12-28T22:50:18.629Z",
+          "finish_time": "2026-12-28T22:50:41.172Z",
+          "modelId": "01a2bed9-4a95-762b-b32a-f79e922792c1",
+          "durationMs": 22543,
+          "observedEnd": "2026-12-28T22:50:43.932Z",
+          "wallMs": 25171,
+          "assetVersion": "v3.5-20261108",
+          "assetChecked": true,
+          "history": {
+            "source": "Tripo Studio · Histórico de Uso",
+            "verifiedUtc": "2026-12-28T22:52:21.450Z",
+            "status": "Realizado",
+            "debits": [
+              5,
+              30,
+              20
+            ]
+          }
+        },
+        {
+          "stage": "export",
+          "tool": "tripo_export_model",
+          "started": "2026-12-28T22:50:44.587Z",
+          "status": "success",
+          "maximum": 0,
+          "actualCredits": 0,
+          "parameters": {
+            "source_model_id": "01a2bed9-4a95-762b-b32a-f79e922792c1",
+            "format": "glb",
+            "texture_size": 2048,
+            "name": "rastro-mx-fern"
+          },
+          "task_id": "01a2bed9-56dc-737e-959a-61f2a0b8065f",
+          "model_family": "hd",
+          "model_version": "default",
+          "task_type": "export_model",
+          "create_time": "2026-12-28T22:50:44.372Z",
+          "finish_time": "2026-12-28T22:50:48.907Z",
+          "export_id": "01a2bed9-68cc-7d6c-a734-cad4c2279d1a",
+          "durationMs": 4535,
+          "observedEnd": "2026-12-28T22:50:51.346Z",
+          "wallMs": 6759,
+          "geometry": {
+            "bytes": 2412828,
+            "sha256": "beba3805ba9b6853723b0c9fc8774ae4a1f15ceef3e339d2e42d34cb2f2a3872",
+            "triangles": 1067,
+            "uniqueMeshTriangles": 1067,
+            "nodes": 1,
+            "meshes": 1,
+            "materials": 1,
+            "textures": 3,
+            "extensions": [
+              "KHR_mesh_quantization",
+              "EXT_meshopt_compression"
+            ]
+          }
+        }
+      ],
+      "credits": 100,
+      "ready": true,
+      "rawTriangles": 99646,
+      "rawBytes": 3388660,
+      "rawSHA256": "d7d790e8e05723480e4021751275628beb8b0f2dedea5f1c971b57c9d3ea8428",
+      "path": "public/assets/tripo/fern.glb",
+      "triangles": 1067,
+      "bytes": 2412828,
+      "sha256": "beba3805ba9b6853723b0c9fc8774ae4a1f15ceef3e339d2e42d34cb2f2a3872",
+      "elapsedMs": 108553,
+      "elapsedDefinition": "Sum of server finish_time minus create_time for generation and processing. Both GLB exports have separate entries and are excluded.",
+      "notes": "H3.5 por texto, PBR 2K, retopologia P2 e Smart UV no Studio."
+    },
+    {
+      "key": "rock",
+      "prompt": "One squat irregular boulder of chipped grey mountain granite with several patches of lush olive moss and tiny scales of yellow lichen along the upper side, rough wet stone, natural weathered ridges, realistic game prop.",
+      "source": "text",
+      "model": "v3.5-20261108",
+      "stages": [
+        {
+          "stage": "generation",
+          "tool": "tripo_text_to_model",
+          "started": "2026-12-28T22:52:21.458Z",
+          "status": "success",
+          "maximum": 50,
+          "actualCredits": 45,
+          "parameters": {
+            "family": "hd",
+            "model_version": "v3.5-20261108",
+            "geometry_quality": "standard",
+            "quad": false,
+            "face_limit": 100000,
+            "texture": true,
+            "pbr": true,
+            "texture_quality": "standard",
+            "delight": true
+          },
+          "promptFrom": "asset.prompt",
+          "task_id": "01a2beda-d2f7-7e66-9257-ddac47919c66",
+          "model_family": "hd",
+          "model_version": "v3.5-20261108",
+          "task_type": "text_to_model",
+          "create_time": "2026-12-28T22:52:21.888Z",
+          "finish_time": "2026-12-28T22:53:45.142Z",
+          "modelId": "01a2bedc-1937-75a8-a17f-9acd1e17432e",
+          "durationMs": 83254,
+          "observedEnd": "2026-12-28T22:53:46.068Z",
+          "wallMs": 84610,
+          "assetVersion": "v3.5-20261108",
+          "assetChecked": true,
+          "history": {
+            "source": "Tripo Studio · Histórico de Uso",
+            "verifiedUtc": "2026-12-28T22:58:04.069Z",
+            "status": "Realizado",
+            "debits": [
+              30,
+              10,
+              5
+            ]
+          }
+        },
+        {
+          "stage": "exportRaw",
+          "tool": "tripo_export_model",
+          "started": "2026-12-28T22:53:46.708Z",
+          "status": "success",
+          "maximum": 0,
+          "actualCredits": 0,
+          "parameters": {
+            "source_model_id": "01a2bedc-1937-75a8-a17f-9acd1e17432e",
+            "format": "glb",
+            "texture_size": 2048,
+            "name": "rastro-mx-rock-base"
+          },
+          "task_id": "01a2bedc-1e4a-73d2-b057-6a9f40b4582f",
+          "model_family": "hd",
+          "model_version": "default",
+          "task_type": "export_model",
+          "create_time": "2026-12-28T22:53:46.514Z",
+          "finish_time": "2026-12-28T22:53:53.813Z",
+          "export_id": "01a2bedc-3b16-7231-b63f-27cf44588ba3",
+          "durationMs": 7299,
+          "observedEnd": "2026-12-28T22:54:02.618Z",
+          "wallMs": 15910,
+          "geometry": {
+            "bytes": 3303552,
+            "sha256": "1efa2fd124ab472da82dc9eeef207c5d5a7addb139e158760a6dc7d4f893a152",
+            "triangles": 99512,
+            "uniqueMeshTriangles": 99512,
+            "nodes": 1,
+            "meshes": 1,
+            "materials": 1,
+            "textures": 3,
+            "extensions": [
+              "KHR_mesh_quantization",
+              "EXT_meshopt_compression"
+            ]
+          }
+        },
+        {
+          "stage": "retopology",
+          "tool": "tripo_smart_low_poly_model",
+          "started": "2026-12-28T22:54:03.854Z",
+          "status": "success",
+          "maximum": 55,
+          "actualCredits": 55,
+          "parameters": {
+            "source_model_id": "01a2bedc-1937-75a8-a17f-9acd1e17432e",
+            "model_version": "P-v4.0-20261209",
+            "face_limit": 1600,
+            "quad": false,
+            "smart_uv": true,
+            "do_bake": true
+          },
+          "task_id": "01a2bedc-6137-709f-a73b-55c7287b7c5a",
+          "model_family": "hd",
+          "model_version": "P-v4.0-20261209",
+          "task_type": "remesh_model",
+          "create_time": "2026-12-28T22:54:03.71Z",
+          "finish_time": "2026-12-28T22:54:18.825Z",
+          "modelId": "01a2bedc-9cca-738b-9ffe-b2f2daba1763",
+          "durationMs": 15115,
+          "observedEnd": "2026-12-28T22:54:19.790Z",
+          "wallMs": 15936,
+          "assetVersion": "v3.5-20261108",
+          "assetChecked": true,
+          "history": {
+            "source": "Tripo Studio · Histórico de Uso",
+            "verifiedUtc": "2026-12-28T22:58:04.071Z",
+            "status": "Realizado",
+            "debits": [
+              5,
+              30,
+              20
+            ]
+          }
+        },
+        {
+          "stage": "export",
+          "tool": "tripo_export_model",
+          "started": "2026-12-28T22:54:20.416Z",
+          "status": "success",
+          "maximum": 0,
+          "actualCredits": 0,
+          "parameters": {
+            "source_model_id": "01a2bedc-9cca-738b-9ffe-b2f2daba1763",
+            "format": "glb",
+            "texture_size": 2048,
+            "name": "rastro-mx-rock"
+          },
+          "task_id": "01a2bedc-a1e8-730b-8b2b-a260bd5431f8",
+          "model_family": "hd",
+          "model_version": "default",
+          "task_type": "export_model",
+          "create_time": "2026-12-28T22:54:20.208Z",
+          "finish_time": "2026-12-28T22:54:25.154Z",
+          "export_id": "01a2bedc-b583-7bc1-bdc2-197d57b36bfd",
+          "durationMs": 4946,
+          "observedEnd": "2026-12-28T22:54:27.169Z",
+          "wallMs": 6753,
+          "geometry": {
+            "bytes": 2140796,
+            "sha256": "c8a134278f63b0aa843648e4ddf3c719acd0ebd2c6363fbc0e2256629af40801",
+            "triangles": 2498,
+            "uniqueMeshTriangles": 2498,
+            "nodes": 1,
+            "meshes": 1,
+            "materials": 1,
+            "textures": 3,
+            "extensions": [
+              "KHR_mesh_quantization",
+              "EXT_meshopt_compression"
+            ]
+          }
+        }
+      ],
+      "credits": 100,
+      "ready": true,
+      "rawTriangles": 99512,
+      "rawBytes": 3303552,
+      "rawSHA256": "1efa2fd124ab472da82dc9eeef207c5d5a7addb139e158760a6dc7d4f893a152",
+      "path": "public/assets/tripo/rock.glb",
+      "triangles": 2498,
+      "bytes": 2140796,
+      "sha256": "c8a134278f63b0aa843648e4ddf3c719acd0ebd2c6363fbc0e2256629af40801",
+      "elapsedMs": 98369,
+      "elapsedDefinition": "Sum of server finish_time minus create_time for generation and processing. Both GLB exports have separate entries and are excluded.",
+      "notes": "H3.5 por texto, PBR 2K, retopologia P2 e Smart UV no Studio."
+    },
+    {
+      "key": "log",
+      "prompt": "One fallen pine log, approximately 3.4m long, cut ends with pale rings and splinters, irregular brown bark partly covered in olive moss, two broken branch stubs. Horizontal orientation on X, no support or ground, realistic.",
+      "source": "text",
+      "model": "v3.5-20261108",
+      "stages": [
+        {
+          "stage": "generation",
+          "tool": "tripo_text_to_model",
+          "started": "2026-12-28T22:54:28.369Z",
+          "status": "success",
+          "maximum": 50,
+          "actualCredits": 45,
+          "parameters": {
+            "family": "hd",
+            "model_version": "v3.5-20261108",
+            "geometry_quality": "standard",
+            "quad": false,
+            "face_limit": 100000,
+            "texture": true,
+            "pbr": true,
+            "texture_quality": "standard",
+            "delight": true
+          },
+          "promptFrom": "asset.prompt",
+          "task_id": "01a2bedc-c0f9-7ca3-b4bb-ff14f4dc371a",
+          "model_family": "hd",
+          "model_version": "v3.5-20261108",
+          "task_type": "text_to_model",
+          "create_time": "2026-12-28T22:54:28.343Z",
+          "finish_time": "2026-12-28T22:55:28.676Z",
+          "modelId": "01a2bedd-ada5-7759-b9a1-e2aabe54ee49",
+          "durationMs": 60333,
+          "observedEnd": "2026-12-28T22:56:14.563Z",
+          "wallMs": 106194,
+          "assetVersion": "v3.5-20261108",
+          "assetChecked": true,
+          "history": {
+            "source": "Tripo Studio · Histórico de Uso",
+            "verifiedUtc": "2026-12-28T22:58:04.072Z",
+            "status": "Realizado",
+            "debits": [
+              30,
+              10,
+              5
+            ]
+          }
+        },
+        {
+          "stage": "exportRaw",
+          "tool": "tripo_export_model",
+          "started": "2026-12-28T22:56:15.195Z",
+          "status": "success",
+          "maximum": 0,
+          "actualCredits": 0,
+          "parameters": {
+            "source_model_id": "01a2bedd-ada5-7759-b9a1-e2aabe54ee49",
+            "format": "glb",
+            "texture_size": 2048,
+            "name": "rastro-mx-log-base"
+          },
+          "task_id": "01a2bede-6243-71cf-a789-b5a24c172932",
+          "model_family": "hd",
+          "model_version": "default",
+          "task_type": "export_model",
+          "create_time": "2026-12-28T22:56:15.007Z",
+          "finish_time": "2026-12-28T22:56:30.909Z",
+          "export_id": "01a2bede-a0be-7652-8882-7a4672616883",
+          "durationMs": 15902,
+          "observedEnd": "2026-12-28T22:56:40.249Z",
+          "wallMs": 25054,
+          "geometry": {
+            "bytes": 2996836,
+            "sha256": "4f07d5aad7e5199d99cdb13d91a803d6c7ebefb6872f900607fe862fc4365bdc",
+            "triangles": 97746,
+            "uniqueMeshTriangles": 97746,
+            "nodes": 1,
+            "meshes": 1,
+            "materials": 1,
+            "textures": 3,
+            "extensions": [
+              "KHR_mesh_quantization",
+              "EXT_meshopt_compression"
+            ]
+          }
+        },
+        {
+          "stage": "retopology",
+          "tool": "tripo_smart_low_poly_model",
+          "started": "2026-12-28T22:56:41.584Z",
+          "status": "success",
+          "maximum": 55,
+          "actualCredits": 55,
+          "parameters": {
+            "source_model_id": "01a2bedd-ada5-7759-b9a1-e2aabe54ee49",
+            "model_version": "P-v4.0-20261209",
+            "face_limit": 2200,
+            "quad": false,
+            "smart_uv": true,
+            "do_bake": true
+          },
+          "task_id": "01a2bede-c95a-74bb-80bc-85d12ea46e3f",
+          "model_family": "hd",
+          "model_version": "P-v4.0-20261209",
+          "task_type": "remesh_model",
+          "create_time": "2026-12-28T22:56:41.461Z",
+          "finish_time": "2026-12-28T22:57:20.698Z",
+          "modelId": "01a2bedf-633b-715f-b08e-4a937aa77cb2",
+          "durationMs": 39237,
+          "observedEnd": "2026-12-28T22:57:24.899Z",
+          "wallMs": 43315,
+          "assetVersion": "v3.5-20261108",
+          "assetChecked": true,
+          "history": {
+            "source": "Tripo Studio · Histórico de Uso",
+            "verifiedUtc": "2026-12-28T22:58:04.075Z",
+            "status": "Realizado",
+            "debits": [
+              5,
+              30,
+              20
+            ]
+          }
+        },
+        {
+          "stage": "export",
+          "tool": "tripo_export_model",
+          "started": "2026-12-28T22:57:25.526Z",
+          "status": "success",
+          "maximum": 0,
+          "actualCredits": 0,
+          "parameters": {
+            "source_model_id": "01a2bedf-633b-715f-b08e-4a937aa77cb2",
+            "format": "glb",
+            "texture_size": 2048,
+            "name": "rastro-mx-log"
+          },
+          "task_id": "01a2bedf-74fe-71c0-b751-d73feccfe6f4",
+          "model_family": "hd",
+          "model_version": "default",
+          "task_type": "export_model",
+          "create_time": "2026-12-28T22:57:25.307Z",
+          "finish_time": "2026-12-28T22:57:29.204Z",
+          "export_id": "01a2bedf-8474-7e60-8096-3c9d5d479619",
+          "durationMs": 3897,
+          "observedEnd": "2026-12-28T22:57:32.263Z",
+          "wallMs": 6737,
+          "geometry": {
+            "bytes": 1830612,
+            "sha256": "76d8f8387918f2c46470d75f7474011a0960b59bc9782f5590c3b23c8fbf24d5",
+            "triangles": 3273,
+            "uniqueMeshTriangles": 3273,
+            "nodes": 1,
+            "meshes": 1,
+            "materials": 1,
+            "textures": 3,
+            "extensions": [
+              "KHR_mesh_quantization",
+              "EXT_meshopt_compression"
+            ]
+          }
+        }
+      ],
+      "credits": 100,
+      "ready": true,
+      "rawTriangles": 97746,
+      "rawBytes": 2996836,
+      "rawSHA256": "4f07d5aad7e5199d99cdb13d91a803d6c7ebefb6872f900607fe862fc4365bdc",
+      "path": "public/assets/tripo/log.glb",
+      "triangles": 3273,
+      "bytes": 1830612,
+      "sha256": "76d8f8387918f2c46470d75f7474011a0960b59bc9782f5590c3b23c8fbf24d5",
+      "elapsedMs": 99570,
+      "elapsedDefinition": "Sum of server finish_time minus create_time for generation and processing. Both GLB exports have separate entries and are excluded.",
+      "notes": "H3.5 por texto, PBR 2K, retopologia P2 e Smart UV no Studio."
+    },
+    {
+      "key": "gate",
+      "prompt": "A single modular wide arch over a professional forest motocross race checkpoint. Horizontal straight rectangular black and vermilion orange crossbar, two vertical black inflatable padded supports with ivory diagonal stripes and orange lower pads. A clear unobstructed rectangular opening more than twice as wide as tall. Black and ivory checkered accents, realistic waterproof vinyl material. Unbranded, no text or objects in opening.",
+      "source": "text",
+      "model": "v3.5-20261108",
+      "stages": [
+        {
+          "stage": "generation",
+          "tool": "tripo_text_to_model",
+          "started": "2026-12-28T22:58:04.085Z",
+          "status": "success",
+          "maximum": 50,
+          "actualCredits": 45,
+          "parameters": {
+            "family": "hd",
+            "model_version": "v3.5-20261108",
+            "geometry_quality": "standard",
+            "quad": false,
+            "face_limit": 100000,
+            "texture": true,
+            "pbr": true,
+            "texture_quality": "standard",
+            "delight": true
+          },
+          "promptFrom": "asset.prompt",
+          "task_id": "01a2bee0-0d3d-74a1-8832-569438177964",
+          "model_family": "hd",
+          "model_version": "v3.5-20261108",
+          "task_type": "text_to_model",
+          "create_time": "2026-12-28T22:58:04.497Z",
+          "finish_time": "2026-12-28T22:59:10.876Z",
+          "modelId": "01a2bee1-119d-7a86-b37f-7afe7e73ef93",
+          "durationMs": 66379,
+          "observedEnd": "2026-12-28T22:59:14.219Z",
+          "wallMs": 70134,
+          "assetVersion": "v3.5-20261108",
+          "assetChecked": true,
+          "history": {
+            "source": "Tripo Studio · Histórico de Uso",
+            "verifiedUtc": "2026-12-28T23:02:03.416Z",
+            "status": "Realizado",
+            "debits": [
+              30,
+              10,
+              5
+            ]
+          }
+        },
+        {
+          "stage": "exportRaw",
+          "tool": "tripo_export_model",
+          "started": "2026-12-28T22:59:14.870Z",
+          "status": "success",
+          "maximum": 0,
+          "actualCredits": 0,
+          "parameters": {
+            "source_model_id": "01a2bee1-119d-7a86-b37f-7afe7e73ef93",
+            "format": "glb",
+            "texture_size": 2048,
+            "name": "rastro-mx-gate-base"
+          },
+          "task_id": "01a2bee1-202f-7d23-81ae-04a4ad56b39b",
+          "model_family": "hd",
+          "model_version": "default",
+          "task_type": "export_model",
+          "create_time": "2026-12-28T22:59:14.667Z",
+          "finish_time": "2026-12-28T22:59:19.781Z",
+          "export_id": "01a2bee1-3465-7d19-bc3c-d694cf6a9f65",
+          "durationMs": 5114,
+          "observedEnd": "2026-12-28T22:59:32.607Z",
+          "wallMs": 17737,
+          "geometry": {
+            "bytes": 1740884,
+            "sha256": "4cbe0023652f1c1da37b994ee6030a96dd90607cab74728cb82deafcb665fe08",
+            "triangles": 99792,
+            "uniqueMeshTriangles": 99792,
+            "nodes": 1,
+            "meshes": 1,
+            "materials": 1,
+            "textures": 3,
+            "extensions": [
+              "KHR_mesh_quantization",
+              "EXT_meshopt_compression"
+            ]
+          }
+        },
+        {
+          "stage": "retopology",
+          "tool": "tripo_smart_low_poly_model",
+          "started": "2026-12-28T22:59:34.007Z",
+          "status": "success",
+          "maximum": 55,
+          "actualCredits": 55,
+          "parameters": {
+            "source_model_id": "01a2bee1-119d-7a86-b37f-7afe7e73ef93",
+            "model_version": "P-v4.0-20261209",
+            "face_limit": 4500,
+            "quad": false,
+            "smart_uv": true,
+            "do_bake": true
+          },
+          "task_id": "01a2bee1-6adc-7e37-beca-a9a4a469ed37",
+          "model_family": "hd",
+          "model_version": "P-v4.0-20261209",
+          "task_type": "remesh_model",
+          "create_time": "2026-12-28T22:59:33.852Z",
+          "finish_time": "2026-12-28T23:01:15.586Z",
+          "modelId": "01a2bee2-f8c2-7cda-a8a1-6d7922ff6aab",
+          "durationMs": 101734,
+          "observedEnd": "2026-12-28T23:01:23.187Z",
+          "wallMs": 109180,
+          "assetVersion": "v3.5-20261108",
+          "assetChecked": true,
+          "history": {
+            "source": "Tripo Studio · Histórico de Uso",
+            "verifiedUtc": "2026-12-28T23:02:03.418Z",
+            "status": "Realizado",
+            "debits": [
+              5,
+              30,
+              20
+            ]
+          }
+        },
+        {
+          "stage": "export",
+          "tool": "tripo_export_model",
+          "started": "2026-12-28T23:01:23.822Z",
+          "status": "success",
+          "maximum": 0,
+          "actualCredits": 0,
+          "parameters": {
+            "source_model_id": "01a2bee2-f8c2-7cda-a8a1-6d7922ff6aab",
+            "format": "glb",
+            "texture_size": 2048,
+            "name": "rastro-mx-gate"
+          },
+          "task_id": "01a2bee3-17d2-731b-94b2-da5a7774cc2c",
+          "model_family": "hd",
+          "model_version": "default",
+          "task_type": "export_model",
+          "create_time": "2026-12-28T23:01:23.603Z",
+          "finish_time": "2026-12-28T23:01:30.235Z",
+          "export_id": "01a2bee3-31fc-7d70-9ccf-ac23206412c3",
+          "durationMs": 6632,
+          "observedEnd": "2026-12-28T23:01:41.112Z",
+          "wallMs": 17290,
+          "geometry": {
+            "bytes": 1307172,
+            "sha256": "fbf2a712b1939663494ae3f957e99c69aca4db2655fd7c7d2cbf7461ca396f0a",
+            "triangles": 6920,
+            "uniqueMeshTriangles": 6920,
+            "nodes": 1,
+            "meshes": 1,
+            "materials": 1,
+            "textures": 3,
+            "extensions": [
+              "KHR_mesh_quantization",
+              "EXT_meshopt_compression"
+            ]
+          }
+        }
+      ],
+      "credits": 100,
+      "ready": true,
+      "rawTriangles": 99792,
+      "rawBytes": 1740884,
+      "rawSHA256": "4cbe0023652f1c1da37b994ee6030a96dd90607cab74728cb82deafcb665fe08",
+      "path": "public/assets/tripo/gate.glb",
+      "triangles": 6920,
+      "bytes": 1307172,
+      "sha256": "fbf2a712b1939663494ae3f957e99c69aca4db2655fd7c7d2cbf7461ca396f0a",
+      "elapsedMs": 168113,
+      "elapsedDefinition": "Sum of server finish_time minus create_time for generation and processing. Both GLB exports have separate entries and are excluded.",
+      "notes": "H3.5 por texto, PBR 2K, retopologia P2 e Smart UV no Studio."
+    }
+  ]
+}

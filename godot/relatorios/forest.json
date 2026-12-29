@@ -1,0 +1,153 @@
+{
+  "assets": {
+    "tripo_fern": {
+      "checked_vertices": 973104,
+      "encroachments": 0,
+      "hidden": 0,
+      "highest_base_m": -0.0714998245239258,
+      "min_road_margin_m": 0.310558050870895,
+      "objects": 776,
+      "suspended": 0,
+      "total_vertices": 973104
+    },
+    "tripo_gate": {
+      "checked_vertices": 57936,
+      "encroachments": 0,
+      "hidden": 0,
+      "highest_base_m": -0.396168231964111,
+      "min_road_margin_m": 0.589434027671814,
+      "objects": 12,
+      "suspended": 0,
+      "total_vertices": 57936
+    },
+    "tripo_log": {
+      "checked_vertices": 424168,
+      "encroachments": 0,
+      "hidden": 0,
+      "highest_base_m": -0.0847557783126831,
+      "min_road_margin_m": 1.25607585906982,
+      "objects": 148,
+      "suspended": 0,
+      "total_vertices": 424168
+    },
+    "tripo_pine": {
+      "checked_vertices": 604200,
+      "encroachments": 0,
+      "hidden": 0,
+      "highest_base_m": -0.322412967681885,
+      "min_road_margin_m": 4.80015993118286,
+      "objects": 300,
+      "suspended": 0,
+      "total_vertices": 604200
+    },
+    "tripo_rock": {
+      "checked_vertices": 760198,
+      "encroachments": 0,
+      "hidden": 0,
+      "highest_base_m": -0.132639408111572,
+      "min_road_margin_m": 1.48156952857971,
+      "objects": 298,
+      "suspended": 0,
+      "total_vertices": 760198
+    }
+  },
+  "engine": "4.7.2-stable (official)",
+  "gates": [
+    {
+      "center_7m_height_m": 6.98556041717529,
+      "checkpoint_m": 0.0,
+      "columns": 29,
+      "min_height_m": 6.85889291763306,
+      "rays": 609
+    },
+    {
+      "center_7m_height_m": 4.77876043319702,
+      "checkpoint_m": 166.0,
+      "columns": 29,
+      "min_height_m": 4.7746376991272,
+      "rays": 609
+    },
+    {
+      "center_7m_height_m": 4.84799575805664,
+      "checkpoint_m": 328.0,
+      "columns": 29,
+      "min_height_m": 4.83722496032715,
+      "rays": 609
+    },
+    {
+      "center_7m_height_m": 5.47769355773926,
+      "checkpoint_m": 492.0,
+      "columns": 29,
+      "min_height_m": 4.89723014831543,
+      "rays": 609
+    },
+    {
+      "center_7m_height_m": 6.82714653015137,
+      "checkpoint_m": 655.0,
+      "columns": 29,
+      "min_height_m": 6.80113935470581,
+      "rays": 609
+    },
+    {
+      "center_7m_height_m": 4.87687587738037,
+      "checkpoint_m": 832.0,
+      "columns": 29,
+      "min_height_m": 4.78758716583252,
+      "rays": 609
+    },
+    {
+      "center_7m_height_m": 5.22195863723755,
+      "checkpoint_m": 1000.0,
+      "columns": 29,
+      "min_height_m": 4.78383636474609,
+      "rays": 609
+    },
+    {
+      "center_7m_height_m": 4.87304496765137,
+      "checkpoint_m": 1172.0,
+      "columns": 29,
+      "min_height_m": 4.84848022460938,
+      "rays": 609
+    },
+    {
+      "center_7m_height_m": 4.86578559875488,
+      "checkpoint_m": 1326.0,
+      "columns": 29,
+      "min_height_m": 4.83293342590332,
+      "rays": 609
+    },
+    {
+      "center_7m_height_m": 5.29787635803223,
+      "checkpoint_m": 1502.0,
+      "columns": 29,
+      "min_height_m": 4.78345108032227,
+      "rays": 609
+    },
+    {
+      "center_7m_height_m": 5.73817873001099,
+      "checkpoint_m": 1666.0,
+      "columns": 29,
+      "min_height_m": 4.89321327209473,
+      "rays": 609
+    },
+    {
+      "center_7m_height_m": 4.90201854705811,
+      "checkpoint_m": 1846.0,
+      "columns": 29,
+      "min_height_m": 4.78274869918823,
+      "rays": 609
+    }
+  ],
+  "method": "Static vertices of each placed GLB projected onto the Godot terrain triangles. Negative highest base means the lowest vertex is beneath the surface. Both arch supports tested independently. Road clearance sampled from 0.19 m to 2.25 m above the road, increased to 6.5 m near jumps. Overhead clearance tested with 29 lateral columns of 21 vertical rays, every 15 cm over 3 m. Discrete checks only, not continuous collision detection.",
+  "supplemental": {
+    "checkered_tiles": 40,
+    "flags": 60,
+    "frond_encroachments": 0,
+    "frond_margin_m": 0.19237308204174,
+    "frond_samples": 441478,
+    "min_ribbon_height_m": 0.0386495590209961,
+    "native_pines": 1316,
+    "ribbon_segments": 2400,
+    "young_firs": 506
+  }
+}

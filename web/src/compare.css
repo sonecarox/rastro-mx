@@ -1,0 +1,150 @@
+.lab {
+  --muted:#b6bcba;
+  --mono:600 clamp(10px,.79vw,14px)/1.32 "IBM Plex Mono",monospace;
+  --display:italic 900 clamp(29px,2.6vw,54px)/1 "Barlow Condensed",Impact,sans-serif;
+  --rule:1px solid #faf7ef32;
+  --space:clamp(18px,3.2vw,72px);
+  background:linear-gradient(121deg,#0d1316f9,#161c1def),url('/textures/gravel_road_Diffuse.jpg') center/790px;
+  position:fixed;inset:0;z-index:5;
+  color:var(--ink);overflow:auto;
+  font:500 clamp(14px,.97vw,18px)/1.3 Barlow,sans-serif;
+  display:flex;flex-flow:column;
+  -webkit-font-smoothing:antialiased;
+}
+.lab button,.lab a{
+  color:inherit;text-decoration:none;
+  display:inline-flex;align-items:center;justify-content:center;gap:.6em;
+  cursor:pointer;border:0;padding:0;background:none;
+}
+.lab button{
+  height:clamp(38px,5.4vh,58px);padding:0 1.1em;border:var(--rule);
+  background:#faf6e909;font-weight:700;border-radius:3px;
+  transition:background .16s,color .16s,border .16s;
+}
+.lab a:hover {color:var(--signal)}
+.lab button[aria-pressed=true],.lab button:hover,.lab button:focus-visible {color:var(--ink);background:#faf6e91d;border-color:#fffff9aa}
+.lab button:active {transform:translate(1px,1px)}
+.lab [data-action=orbit]{background:var(--signal);color:#12171a;border-color:var(--signal);min-width:9em}
+.lab [data-action=orbit]:hover,.lab [data-action=orbit]:focus-visible {background:#ff8754;color:#161c1d}
+.lab [data-action=wire][aria-pressed=true] {border-color:var(--signal);color:#ff8b5d}
+.lab-top,.lab-head,.lab-foot,.lab-bytes,.lab-controls,.lab-dialog-title,.lab-top>div,.lab-controls>div,.lab-head p,.lab-id{
+  display:flex;align-items:center;justify-content:space-between
+}
+.lab-top{
+  padding:clamp(12px,2vh,24px) var(--space);border-bottom:var(--rule);position:relative;
+}
+.lab-top>div{gap:clamp(14px,1.6vw,37px)}
+.lab-top img{width:clamp(135px,10vw,220px)}
+.lab-top>span{display:flex;position:absolute;left:50%;transform:translateX(-50%);align-items:center;gap:1em;text-transform:uppercase;font:var(--mono);letter-spacing:.12em;color:#c6cdca}
+.lab-top i,.lab-id span:before{
+  display:inline-block;width:1.55em;height:.82em;transform:skew(-16deg);
+  background:linear-gradient(90deg,var(--signal) 0 42%,transparent 42% 51%,var(--signal) 51% 76%,transparent 76% 85%,var(--signal) 85% 100%);
+}
+.lab-top button{height:clamp(34px,4.7vh,48px)}
+.lab-top .lab-tools{gap:clamp(8px,.85vw,18px)}
+.lab [data-action=audio]{padding:0;aspect-ratio:1}
+.lab [data-action=audio][aria-pressed=true]:not(:hover){border:var(--rule);background:#faf6e909}
+.lab [data-action=audio][aria-pressed=false]+.lab-music{opacity:.65}
+.lab-tools .rm-icon{width:20px;height:20px;flex:none}
+.lab-music{display:flex;align-items:center;gap:.65em}
+.lab-music input{width:clamp(70px,6vw,130px)}
+.lab-music span{min-width:4ch;text-align:right;color:#ff8754;font:var(--mono)}
+.lab-music .rm-icon{width:17px;height:17px}
+.lab [data-action=back]{padding-left:0;background:none;border:0}
+.lab [data-action=back]:hover{color:#ff8957}
+.lab-main{width:100%;max-width:2440px;margin:auto;display:flex;flex-direction:column;padding:clamp(16px,2.6vh,44px) var(--space)}
+.lab-head {margin-bottom:clamp(18px,2.9vh,45px);align-items:baseline}
+.lab-head h1,.lab h2 {font:var(--display);margin:0;text-transform:uppercase}
+.lab-head h1{font-size:clamp(46px,min(5.6vw,8.25vh),130px);line-height:.98;letter-spacing:-.026em}
+.lab h1 em{color:var(--signal)}
+.lab-head p{gap:.55em;margin:0;color:var(--muted);font:var(--mono);letter-spacing:.06em;text-transform:uppercase}
+.lab-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.4vw,32px)}
+.lab-col {min-width:0;display:flex;flex-direction:column;border-top:2px solid #ffeedd69}
+.lab-col:nth-child(2){border-color:var(--signal)}
+.lab-col h2 {font-size:clamp(23px,min(2.28vw,4vh),53px);overflow-wrap:anywhere}
+.lab-col h2 small{margin-left:1em;font:var(--mono);color:var(--muted);text-transform:none;vertical-align:middle;letter-spacing:-.04em;white-space:nowrap}
+.lab dialog table{table-layout:fixed;overflow-wrap:anywhere}
+.lab dialog table td{font-size:.94em}
+.lab-id {font:var(--mono);text-transform:uppercase;color:var(--muted);letter-spacing:.108em;padding-block:clamp(7px,1.35vh,19px) .32em}
+.lab-id span:before {content:"";margin-right:.6em;width:1.44em}
+.lab-id svg{width:1.36em;height:1.36em}
+.lab-figs{display:grid;grid-template-columns:.84fr 1.16fr 1fr;min-height:3em;gap:.42em;margin:clamp(13px,2vh,27px) 0 clamp(12px,1.97vh,24px)}
+.lab-figs>div{padding-left:1vw;border-left:var(--rule);display:flex;flex-flow:column;gap:.18em;justify-content:center}
+.lab-figs>div:first-child{padding-left:0;border-left:0}
+.lab-figs b {font:600 clamp(14px,min(1.28vw,2.55vh),31px)/1.25 'IBM Plex Mono',monospace;letter-spacing:-.052em;white-space:nowrap}
+.lab-figs span {font:var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.07em}
+.lab-source {grid-template-columns:1.2fr 1fr}
+.lab-source b{font:700 clamp(14px,min(1.24vw,2.55vh),32px)/1.25 Barlow,sans-serif;letter-spacing:0}
+.lab-view{
+  width:100%;height:clamp(210px,min(22.7vw,40vh),610px);position:relative;
+  background:#ccc9c2;cursor:grab;touch-action:none;overflow:hidden;
+}
+.lab-view:active {cursor:grabbing}
+.lab-view:focus-visible{outline:2px solid var(--signal);outline-offset:3px}
+.lab-ref {cursor:default;background:#c8bfb8;display:grid;place-items:center;touch-action:auto}
+.lab-ref img {display:block;width:100%;height:100%;object-fit:contain;position:absolute}
+.lab-view.is-empty{background:repeating-linear-gradient(-45deg,#fff1dc04 0 2px,transparent 2px 9px),linear-gradient(145deg,#21272a,#191d20);border:var(--rule);display:grid;place-items:center}
+.lab-absent{display:grid;justify-items:center;gap:.7em;padding:0 min(7%,38px);text-align:center;color:var(--muted)}
+.lab-absent strong{color:var(--ink);font:var(--display);font-size:clamp(23px,1.95vw,48px);text-transform:uppercase}
+.lab-absent span {max-width:28ch}
+.lab-absent svg{width:2em;height:2em;color:var(--signal)}
+.lab-canvas{position:fixed;inset:0;width:100%;height:100%;z-index:2;display:block;pointer-events:none}
+.lab-bytes{padding-block:clamp(10px,1.53vh,21px);border-bottom:var(--rule);font:var(--mono);color:var(--muted);text-transform:uppercase}
+.lab-bytes b,.lab-bytes a{font-weight:600;color:var(--ink)}
+.lab-controls{justify-content:center;gap:clamp(14px,2.2vw,48px);margin:clamp(18px,3.15vh,42px) 0}
+.lab-controls>div {gap:.6em}
+.lab-controls output{font:var(--mono);min-width:4.5em;text-align:center}
+.lab-controls>div:last-child button {padding:0;aspect-ratio:1}
+.lab-foot{color:var(--muted);font-size:clamp(12px,.9vw,18px);gap:1em}
+.lab dialog{border:var(--rule);background:linear-gradient(115deg,#111819f8,#171d20f7),url('/textures/gravel_road_Diffuse.jpg') center/740px;color:var(--ink);padding:clamp(18px,2vw,32px);width:min(91vw,960px);max-height:92vh;font-size:clamp(14px,1.01vw,16px)}
+.lab dialog::backdrop{backdrop-filter:blur(9px);background:#03080acc}
+.lab dialog table{width:100%;border-collapse:collapse;margin:1.4em 0;text-align:left}
+.lab dialog th,.lab dialog td{padding:.7em .8em .7em 0;border-top:var(--rule);vertical-align:top}
+.lab dialog td,.lab dialog p{color:#c7cfcc}
+.lab dialog a {color:#ff9165}
+@media (max-height:810px) and (min-width:841px){
+  .lab-main{padding-block:14px}
+  .lab-head {margin-bottom:16px}
+  .lab-top {padding-block:11px}
+  .lab-controls {margin-block:16px}
+  .lab-view{height:clamp(190px,min(21.2vw,37vh),350px)}
+}
+@media (max-width:1000px){
+  .lab-top>span {display:none}
+  .lab-figs b {font-size:13px}
+  .lab-source b {font-size:14px}
+  .lab-figs span{letter-spacing:0}
+}
+@media (max-width:1200px){
+  .lab-top>span{display:none}
+}
+@media (max-width:620px){
+  .lab-music span,.lab-music .rm-icon{display:none}
+  .lab-top button{padding-inline:.48em}
+  .lab-music input{width:clamp(52px,17vw,90px)}
+}
+@media (max-width:410px){
+  .lab-top>div:first-child{gap:7px}
+  .lab-top>div:first-child img{width:clamp(62px,28vw,112px)}
+}
+@media (max-width:840px){
+  .lab {--space:5vw}
+  .lab-top img {width:120px}
+  .lab-top button span,.lab-head p,.lab-foot span+span {display:none}
+  .lab-grid {grid-template-columns:1fr;gap:24px}
+  .lab-figs b {font-size:18px}
+  .lab-figs span {font-size:11px}
+  .lab-figs>div {padding-left:12px}
+  .lab-col h2 {font-size:30px}
+  .lab-view{height:58vw}
+  .lab-controls {justify-content:space-between;position:sticky;z-index:4;bottom:0;padding:11px 0;background:#111719;box-shadow:0 0 0 8px #111719;gap:8px}
+  .lab-controls>div{gap:6px}
+  .lab-controls button {padding:0 10px}
+  .lab-controls button span {display:none}
+  .lab [data-action=orbit]{min-width:42px}
+  .lab-foot{padding-bottom:15px}
+  .lab-top{padding-block:10px}
+  .lab-main{padding-block:22px}
+  .lab dialog{font-size:13px}
+  .lab dialog table{font-size:11px}
+}

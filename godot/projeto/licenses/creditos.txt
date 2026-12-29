@@ -1,0 +1,122 @@
+RASTRO MX  /  COPA RASTRO
+Edição 2.1.0 para Godot 4.7.2
+Créditos e condições dos componentes • 29/12/2026
+
+Motor e ferramentas
+
+O jogo usa Godot Engine sob a licença MIT. O texto completo está em
+Godot-MIT.txt. Os avisos dos componentes distribuídos com o motor estão
+em Godot-Third-Party.txt.
+https://godotengine.org/license/
+
+Esta edição traz a física do veículo em GDScript, com contatos analíticos
+dos pneus, sobre a pista da edição web e três circuitos novos. A fonte original e as ferramentas
+de conversão usam Three.js 0.188.0 e meshoptimizer. Os respectivos avisos
+MIT estão em three-MIT.txt e meshoptimizer-MIT.txt. A versão web também
+usa Rapier 3D 0.21.0. A licença está em rapier-Apache-2.0.txt.
+
+Barlow, Barlow Condensed e IBM Plex Mono vêm dos pacotes Fontsource 6.0.1.
+As fontes passaram de WOFF2 para TrueType para uso no Godot. Os direitos
+estão sob a SIL Open Font License 1.1, em barlow-OFL.txt,
+barlow-condensed-OFL.txt e ibm-plex-mono-OFL.txt.
+
+Solo, casca de pinheiro, rocha e iluminação
+
+As texturas e os panoramas HDR da Poly Haven usam CC0 1.0.
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+https://polyhaven.com/a/brown_mud_03
+https://polyhaven.com/a/brown_mud_rocks_01
+https://polyhaven.com/a/forest_ground_04
+https://polyhaven.com/a/gravel_road
+https://polyhaven.com/a/kloofendal_overcast_puresky
+https://polyhaven.com/a/misty_pines
+https://polyhaven.com/a/mossy_rock
+https://polyhaven.com/a/muddy_tracks
+https://polyhaven.com/a/pine_bark
+
+O arquivo data/texture-sources.json do projeto registra as origens e os
+hashes dos arquivos baixados para a edição web. No HDRI de pinheiros, a
+cópia do Godot omite dois campos de metadados ignorados pelo importador.
+As folhas adicionais, a sinalização e os grafismos vêm do próprio jogo.
+
+A Copa usa mais 24 mapas de cor, normais e propriedades de superfície de
+11 conjuntos CC0 da Poly Haven. O manifesto data/textures-copa.json reúne
+os arquivos, endereços, resoluções de origem e hashes SHA-256.
+https://polyhaven.com/a/coast_sand_02
+https://polyhaven.com/a/dirt
+https://polyhaven.com/a/dry_ground_rocks
+https://polyhaven.com/a/gravelly_sand
+https://polyhaven.com/a/palm_tree_bark
+https://polyhaven.com/a/quarry_wall
+https://polyhaven.com/a/red_dirt_mud_01
+https://polyhaven.com/a/red_laterite_soil_stones
+https://polyhaven.com/a/red_mud_stones
+https://polyhaven.com/a/sand_02
+https://polyhaven.com/a/withered_grass
+
+Os cinco pilotos rivais, a premiação, a arena e os elementos de paisagem
+adicionais são componentes originais deste projeto. As motos do pelotão
+reaproveitam a geometria e os materiais da moto de corrida.
+
+Modelos de IA e comparação
+
+A referência original da moto 27 foi criada com OpenAI ImageGen.
+https://openai.com/policies/terms-of-use/
+A moto de controle foi construída por código em Three.js. Astra 6.3 é o
+rótulo adotado na comparação. A sessão não confirmou a variante exata do
+modelo de linguagem. O tempo para construir e exportar o controle não
+inclui o tempo de desenvolvimento do código.
+
+A moto de corrida, luva, pinheiro, samambaia, rocha, tronco e arco foram
+gerados no Tripo 3D Studio por meio do MCP oficial na criação do projeto.
+Foram utilizados 755 créditos no total, sendo 155 na moto e 100 por
+modelo restante. A edição Godot reutiliza esses sete arquivos. Para a
+importação, as malhas foram descompactadas e suas normais convertidas
+para números de ponto flutuante. A oficina permite salvar a imagem, o
+texto e os dois GLBs originais da comparação. O registro do Studio inclui
+versões, etapas, identificadores das gerações, hashes e créditos.
+
+https://www.tripo3d.ai/terms
+Termos do Tripo atualizados em 13/11/2026, seções 3.2, 3.7, 5.2 e 5.4.
+O titular pode distribuir e explorar comercialmente o conteúdo gerado,
+observadas as leis, as condições do serviço e os direitos de terceiros.
+A seção 5.2.1 prevê uso público amplo das saídas gratuitas. A seção 5.2.2
+preserva os direitos do titular sobre o conteúdo pago. A publicação
+voluntária de conteúdo pago segue também a seção 5.2.3. Termos específicos
+de programas promocionais podem prevalecer. Preserve os identificadores de IA.
+Este aviso não atribui exclusividade às gerações nem concede uma nova
+licença de redistribuição independente aos visitantes.
+
+Áudio
+
+A faixa instrumental Serra da Neblina foi criada com ElevenLabs Music v2.5
+via Higgsfield. A edição para o jogo tem 68 compassos. A mesma faixa
+acompanha o menu, a Oficina, as quatro provas e os vídeos da Copa.
+
+Os 27 efeitos da versão 2.1 vêm de 37 sons do acervo do titular criados
+com ElevenLabs Sound Effects v3. O som da moto foi montado com recortes
+de tração, ar e impactos. As camadas acompanham a rotação, o acelerador
+e as trocas de marcha. A edição inclui os cinco motores espaciais dos
+rivais, os pisos, a suspensão, a chuva, o vento, a arrebentação, a torcida,
+os sinais da prova e os cliques dos menus. Todos os arquivos de reprodução
+local estão em PCM de 16 bits a 48 kHz.
+
+As origens, os identificadores disponíveis e os hashes dos arquivos estão
+em data/sound-assets.json no projeto. A edição e a mixagem foram feitas
+localmente. Não houve novas gerações nem consumo de créditos para a 2.1.
+Historicamente o Higgsfield cobrou 17,44 créditos pela música e 29,40 pelos
+13 efeitos da versão anterior. Esses 13 arquivos foram substituídos.
+
+ElevenLabs
+https://elevenlabs.io/sound-effects
+https://elevenlabs.io/terms-of-use
+Os direitos de uso das gerações seguem as condições e os planos do titular.
+Confirme os direitos de exploração comercial das fontes antes de publicar.
+
+Termos do Higgsfield de 16/12/2026, seções 4.4 e 8
+https://higgsfield.ai/terms-of-use-agreement
+O Higgsfield não reivindica a titularidade das saídas nem restringe seu
+uso comercial. A plataforma não garante exclusividade. Também se aplicam
+as políticas de uso dos fornecedores de cada modelo. Este aviso não
+concede licença independente para redistribuir músicas ou efeitos avulsos.

@@ -1,0 +1,31 @@
+[gd_resource type="AudioBusLayout" format=3 uid="uid://c42u046ksdxd4"]
+
+[sub_resource type="AudioEffectHardLimiter" id="Limiter"]
+resource_name = "Proteção de pico"
+ceiling_db = -1.0
+release = 0.12
+
+[sub_resource type="AudioEffectCompressor" id="Compressor"]
+resource_name = "Dinâmica dos efeitos"
+threshold = -13.0
+ratio = 5.0
+attack_us = 3000.0
+release_ms = 120.0
+
+[resource]
+bus/0/effect/0/effect = SubResource("Limiter")
+bus/0/effect/0/enabled = true
+bus/1/name = &"Music"
+bus/1/solo = false
+bus/1/mute = false
+bus/1/bypass_fx = false
+bus/1/volume_db = 0.0
+bus/1/send = &"Master"
+bus/2/name = &"Effects"
+bus/2/solo = false
+bus/2/mute = false
+bus/2/bypass_fx = false
+bus/2/volume_db = 0.0
+bus/2/send = &"Master"
+bus/2/effect/0/effect = SubResource("Compressor")
+bus/2/effect/0/enabled = true

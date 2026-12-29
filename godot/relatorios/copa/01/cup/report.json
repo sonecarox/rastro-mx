@@ -1,0 +1,3749 @@
+{
+	"audio": "Dummy",
+	"checks": [
+		{
+			"name": "Simulação a 120 Hz",
+			"ok": true
+		},
+		{
+			"name": "Perfil de teste isolado",
+			"ok": true
+		},
+		{
+			"name": "Cena inicial disponível",
+			"ok": true
+		},
+		{
+			"name": "Carregamento da cena",
+			"ok": true
+		},
+		{
+			"name": "Ambiente de testes",
+			"ok": true
+		},
+		{
+			"name": "Caminho de teste exclusivo",
+			"ok": true
+		},
+		{
+			"name": "Dados da Copa disponíveis",
+			"ok": true
+		},
+		{
+			"name": "Quatro recordes independentes",
+			"ok": true
+		},
+		{
+			"name": "Câmera principal ativa",
+			"ok": true
+		},
+		{
+			"name": "Modelos completos disponíveis",
+			"ok": true
+		},
+		{
+			"name": "Trilha em reprodução no driver de teste",
+			"ok": true
+		},
+		{
+			"name": "Freio manual por padrão",
+			"ok": true
+		},
+		{
+			"name": "Entrar em countdown",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Pista e extensão da etapa",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Modalidade solicitada",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Relógio, postos e parciais zerados",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Recorde da pista selecionada",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Reiniciar preserva o histórico",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Pelotão na cena da corrida",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Cinco pilotos com capacete e rodas montados em posição",
+			"ok": true
+		},
+		{
+			"name": "B ativa os blocos",
+			"ok": true
+		},
+		{
+			"name": "Y restaura o modo Combo",
+			"ok": true
+		},
+		{
+			"name": "Contagem bloqueia a aceleração",
+			"ok": true
+		},
+		{
+			"name": "Entrar em running",
+			"ok": true
+		},
+		{
+			"name": "F habilita a assistência e mostra o aviso durante a prova",
+			"ok": true
+		},
+		{
+			"name": "LB devolve o freio ao piloto",
+			"ok": true
+		},
+		{
+			"name": "Teclado acelera na Copa",
+			"ok": true
+		},
+		{
+			"name": "Seta esquerda esterça",
+			"ok": true
+		},
+		{
+			"name": "Tecla D esterça",
+			"ok": true
+		},
+		{
+			"name": "Tecla S freia",
+			"ok": true
+		},
+		{
+			"name": "Entrar em paused",
+			"ok": true
+		},
+		{
+			"name": "Pausa congela relógio, piloto e rivais",
+			"ok": true
+		},
+		{
+			"name": "Entrar em running",
+			"ok": true
+		},
+		{
+			"name": "X retorna ao posto sem apagar o tempo",
+			"ok": true
+		},
+		{
+			"name": "Entrar em countdown",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Pista e extensão da etapa",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Modalidade solicitada",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Relógio, postos e parciais zerados",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Recorde da pista selecionada",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Reiniciar preserva o histórico",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Pelotão na cena da corrida",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Cinco pilotos com capacete e rodas montados em posição",
+			"ok": true
+		},
+		{
+			"name": "Entrar em countdown",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Pista e extensão da etapa",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Modalidade solicitada",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Relógio, postos e parciais zerados",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Recorde da pista selecionada",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Reiniciar preserva o histórico",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Pelotão na cena da corrida",
+			"ok": true
+		},
+		{
+			"name": "Largada 1 · Cinco pilotos com capacete e rodas montados em posição",
+			"ok": true
+		},
+		{
+			"name": "copa-1 · Contagem 3, 2 e 1",
+			"ok": true
+		},
+		{
+			"name": "copa-1 · Largada autorizada",
+			"ok": true
+		},
+		{
+			"name": "copa-1 · Chegada sem queda no percurso automático",
+			"ok": true
+		},
+		{
+			"name": "copa-1 · Estado e numeração consistentes ",
+			"ok": true
+		},
+		{
+			"name": "copa-1 · Prova completa com tempo positivo",
+			"ok": true
+		},
+		{
+			"name": "copa-1 · Todos os postos em sequência",
+			"ok": true
+		},
+		{
+			"name": "copa-1 · Doze setores somam o tempo da prova",
+			"ok": true
+		},
+		{
+			"name": "copa-1 · Cinco marchas e inclinação para ambos os lados",
+			"ok": true
+		},
+		{
+			"name": "copa-1 · Suspensão, salto e aterrissagem",
+			"ok": true
+		},
+		{
+			"name": "copa-1 · Terra e cascalho percorridos",
+			"ok": true
+		},
+		{
+			"name": "copa-1 · Chão úmido e água na primeira prova",
+			"ok": true
+		},
+		{
+			"name": "copa-1 · Cinco adversários identificados e em movimento",
+			"ok": true
+		},
+		{
+			"name": "copa-1 · Posição na pista confere com as ultrapassagens",
+			"ok": true
+		},
+		{
+			"name": "copa-1 · Centros das motos separados em pelo menos 0,5 m na pista",
+			"ok": true
+		},
+		{
+			"name": "copa-1 · Resultado da prova ordenado e nomes conferidos",
+			"ok": true
+		},
+		{
+			"name": "copa-1 · Telemetria registrada",
+			"ok": true
+		},
+		{
+			"name": "copa-1 · Apenas o recorde da pista atual pode melhorar",
+			"ok": true
+		},
+		{
+			"name": "copa-1 · Aviso de recorde coerente",
+			"ok": true
+		},
+		{
+			"name": "copa-1 · Etapas confirmadas uma única vez",
+			"ok": true
+		},
+		{
+			"name": "copa-1 · Seis pilotos distintos em cada prova",
+			"ok": true
+		},
+		{
+			"name": "copa-1 · Identidades e números estáveis",
+			"ok": true
+		},
+		{
+			"name": "copa-1 · Tempos de prova válidos e ordenados",
+			"ok": true
+		},
+		{
+			"name": "copa-1 · Pontos de cada posição",
+			"ok": true
+		},
+		{
+			"name": "copa-1 · Tempo e posição do piloto 27 coincidem com a chegada",
+			"ok": true
+		},
+		{
+			"name": "copa-1 · Geral confere com a soma de pontos, vitórias e tempos",
+			"ok": true
+		},
+		{
+			"name": "copa-1 · Desempates por vitórias, tempo e identificação",
+			"ok": true
+		},
+		{
+			"name": "copa-1 · Conservação de 95 pontos e uma vitória por prova",
+			"ok": true
+		},
+		{
+			"name": "copa-1 · Premiação exclusiva da última etapa",
+			"ok": true
+		},
+		{
+			"name": "Chegada definitiva bloqueia uma segunda pontuação",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · menu",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · menu",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · settings",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · settings",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · assist",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · assist",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · close",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · close",
+			"ok": true
+		},
+		{
+			"name": "Assistência habilitada no painel antes da gravação",
+			"ok": true
+		},
+		{
+			"name": "Perfil descartável gravado em disco",
+			"ok": true
+		},
+		{
+			"name": "Assistência gravada no arquivo de teste",
+			"ok": true
+		},
+		{
+			"name": "Cena inicial disponível",
+			"ok": true
+		},
+		{
+			"name": "Carregamento da cena",
+			"ok": true
+		},
+		{
+			"name": "Ambiente de testes",
+			"ok": true
+		},
+		{
+			"name": "Caminho de teste exclusivo",
+			"ok": true
+		},
+		{
+			"name": "Dados da Copa disponíveis",
+			"ok": true
+		},
+		{
+			"name": "Quatro recordes independentes",
+			"ok": true
+		},
+		{
+			"name": "Câmera principal ativa",
+			"ok": true
+		},
+		{
+			"name": "Modelos completos disponíveis",
+			"ok": true
+		},
+		{
+			"name": "Trilha em reprodução no driver de teste",
+			"ok": true
+		},
+		{
+			"name": "Retomar conserva o modo de frenagem",
+			"ok": true
+		},
+		{
+			"name": "Retomar conserva a Copa e seus resultados",
+			"ok": true
+		},
+		{
+			"name": "retomar-primeira · Etapas confirmadas uma única vez",
+			"ok": true
+		},
+		{
+			"name": "retomar-primeira · Seis pilotos distintos em cada prova",
+			"ok": true
+		},
+		{
+			"name": "retomar-primeira · Identidades e números estáveis",
+			"ok": true
+		},
+		{
+			"name": "retomar-primeira · Tempos de prova válidos e ordenados",
+			"ok": true
+		},
+		{
+			"name": "retomar-primeira · Pontos de cada posição",
+			"ok": true
+		},
+		{
+			"name": "retomar-primeira · Tempo e posição do piloto 27 coincidem com a chegada",
+			"ok": true
+		},
+		{
+			"name": "retomar-primeira · Geral confere com a soma de pontos, vitórias e tempos",
+			"ok": true
+		},
+		{
+			"name": "retomar-primeira · Desempates por vitórias, tempo e identificação",
+			"ok": true
+		},
+		{
+			"name": "retomar-primeira · Conservação de 95 pontos e uma vitória por prova",
+			"ok": true
+		},
+		{
+			"name": "Retomar conserva cada recorde",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · settings",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · settings",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · assist",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · assist",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · close",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · close",
+			"ok": true
+		},
+		{
+			"name": "Voltar ao modo manual conserva o campeonato",
+			"ok": true
+		},
+		{
+			"name": "Entrar em countdown",
+			"ok": true
+		},
+		{
+			"name": "Largada 2 · Pista e extensão da etapa",
+			"ok": true
+		},
+		{
+			"name": "Largada 2 · Modalidade solicitada",
+			"ok": true
+		},
+		{
+			"name": "Largada 2 · Relógio, postos e parciais zerados",
+			"ok": true
+		},
+		{
+			"name": "Largada 2 · Recorde da pista selecionada",
+			"ok": true
+		},
+		{
+			"name": "Largada 2 · Reiniciar preserva o histórico",
+			"ok": true
+		},
+		{
+			"name": "Largada 2 · Pelotão na cena da corrida",
+			"ok": true
+		},
+		{
+			"name": "Largada 2 · Cinco pilotos com capacete e rodas montados em posição",
+			"ok": true
+		},
+		{
+			"name": "copa-2 · Contagem 3, 2 e 1",
+			"ok": true
+		},
+		{
+			"name": "copa-2 · Largada autorizada",
+			"ok": true
+		},
+		{
+			"name": "copa-2 · Chegada sem queda no percurso automático",
+			"ok": true
+		},
+		{
+			"name": "copa-2 · Estado e numeração consistentes ",
+			"ok": true
+		},
+		{
+			"name": "copa-2 · Prova completa com tempo positivo",
+			"ok": true
+		},
+		{
+			"name": "copa-2 · Todos os postos em sequência",
+			"ok": true
+		},
+		{
+			"name": "copa-2 · Doze setores somam o tempo da prova",
+			"ok": true
+		},
+		{
+			"name": "copa-2 · Cinco marchas e inclinação para ambos os lados",
+			"ok": true
+		},
+		{
+			"name": "copa-2 · Suspensão, salto e aterrissagem",
+			"ok": true
+		},
+		{
+			"name": "copa-2 · Terra e cascalho percorridos",
+			"ok": true
+		},
+		{
+			"name": "copa-2 · Cinco adversários identificados e em movimento",
+			"ok": true
+		},
+		{
+			"name": "copa-2 · Posição na pista confere com as ultrapassagens",
+			"ok": true
+		},
+		{
+			"name": "copa-2 · Centros das motos separados em pelo menos 0,5 m na pista",
+			"ok": true
+		},
+		{
+			"name": "copa-2 · Resultado da prova ordenado e nomes conferidos",
+			"ok": true
+		},
+		{
+			"name": "copa-2 · Telemetria registrada",
+			"ok": true
+		},
+		{
+			"name": "copa-2 · Apenas o recorde da pista atual pode melhorar",
+			"ok": true
+		},
+		{
+			"name": "copa-2 · Aviso de recorde coerente",
+			"ok": true
+		},
+		{
+			"name": "copa-2 · Etapas anteriores preservadas",
+			"ok": true
+		},
+		{
+			"name": "copa-2 · Etapas confirmadas uma única vez",
+			"ok": true
+		},
+		{
+			"name": "copa-2 · Seis pilotos distintos em cada prova",
+			"ok": true
+		},
+		{
+			"name": "copa-2 · Identidades e números estáveis",
+			"ok": true
+		},
+		{
+			"name": "copa-2 · Tempos de prova válidos e ordenados",
+			"ok": true
+		},
+		{
+			"name": "copa-2 · Pontos de cada posição",
+			"ok": true
+		},
+		{
+			"name": "copa-2 · Tempo e posição do piloto 27 coincidem com a chegada",
+			"ok": true
+		},
+		{
+			"name": "copa-2 · Geral confere com a soma de pontos, vitórias e tempos",
+			"ok": true
+		},
+		{
+			"name": "copa-2 · Desempates por vitórias, tempo e identificação",
+			"ok": true
+		},
+		{
+			"name": "copa-2 · Conservação de 95 pontos e uma vitória por prova",
+			"ok": true
+		},
+		{
+			"name": "copa-2 · Premiação exclusiva da última etapa",
+			"ok": true
+		},
+		{
+			"name": "Chegada definitiva bloqueia uma segunda pontuação",
+			"ok": true
+		},
+		{
+			"name": "Entrar em countdown",
+			"ok": true
+		},
+		{
+			"name": "Largada 3 · Pista e extensão da etapa",
+			"ok": true
+		},
+		{
+			"name": "Largada 3 · Modalidade solicitada",
+			"ok": true
+		},
+		{
+			"name": "Largada 3 · Relógio, postos e parciais zerados",
+			"ok": true
+		},
+		{
+			"name": "Largada 3 · Recorde da pista selecionada",
+			"ok": true
+		},
+		{
+			"name": "Largada 3 · Reiniciar preserva o histórico",
+			"ok": true
+		},
+		{
+			"name": "Largada 3 · Pelotão na cena da corrida",
+			"ok": true
+		},
+		{
+			"name": "Largada 3 · Cinco pilotos com capacete e rodas montados em posição",
+			"ok": true
+		},
+		{
+			"name": "copa-3 · Contagem 3, 2 e 1",
+			"ok": true
+		},
+		{
+			"name": "copa-3 · Largada autorizada",
+			"ok": true
+		},
+		{
+			"name": "copa-3 · Chegada sem queda no percurso automático",
+			"ok": true
+		},
+		{
+			"name": "copa-3 · Estado e numeração consistentes ",
+			"ok": true
+		},
+		{
+			"name": "copa-3 · Prova completa com tempo positivo",
+			"ok": true
+		},
+		{
+			"name": "copa-3 · Todos os postos em sequência",
+			"ok": true
+		},
+		{
+			"name": "copa-3 · Doze setores somam o tempo da prova",
+			"ok": true
+		},
+		{
+			"name": "copa-3 · Cinco marchas e inclinação para ambos os lados",
+			"ok": true
+		},
+		{
+			"name": "copa-3 · Suspensão, salto e aterrissagem",
+			"ok": true
+		},
+		{
+			"name": "copa-3 · Terra e cascalho percorridos",
+			"ok": true
+		},
+		{
+			"name": "copa-3 · Cinco adversários identificados e em movimento",
+			"ok": true
+		},
+		{
+			"name": "copa-3 · Posição na pista confere com as ultrapassagens",
+			"ok": true
+		},
+		{
+			"name": "copa-3 · Centros das motos separados em pelo menos 0,5 m na pista",
+			"ok": true
+		},
+		{
+			"name": "copa-3 · Resultado da prova ordenado e nomes conferidos",
+			"ok": true
+		},
+		{
+			"name": "copa-3 · Telemetria registrada",
+			"ok": true
+		},
+		{
+			"name": "copa-3 · Apenas o recorde da pista atual pode melhorar",
+			"ok": true
+		},
+		{
+			"name": "copa-3 · Aviso de recorde coerente",
+			"ok": true
+		},
+		{
+			"name": "copa-3 · Etapas anteriores preservadas",
+			"ok": true
+		},
+		{
+			"name": "copa-3 · Etapas confirmadas uma única vez",
+			"ok": true
+		},
+		{
+			"name": "copa-3 · Seis pilotos distintos em cada prova",
+			"ok": true
+		},
+		{
+			"name": "copa-3 · Identidades e números estáveis",
+			"ok": true
+		},
+		{
+			"name": "copa-3 · Tempos de prova válidos e ordenados",
+			"ok": true
+		},
+		{
+			"name": "copa-3 · Pontos de cada posição",
+			"ok": true
+		},
+		{
+			"name": "copa-3 · Tempo e posição do piloto 27 coincidem com a chegada",
+			"ok": true
+		},
+		{
+			"name": "copa-3 · Geral confere com a soma de pontos, vitórias e tempos",
+			"ok": true
+		},
+		{
+			"name": "copa-3 · Desempates por vitórias, tempo e identificação",
+			"ok": true
+		},
+		{
+			"name": "copa-3 · Conservação de 95 pontos e uma vitória por prova",
+			"ok": true
+		},
+		{
+			"name": "copa-3 · Premiação exclusiva da última etapa",
+			"ok": true
+		},
+		{
+			"name": "Chegada definitiva bloqueia uma segunda pontuação",
+			"ok": true
+		},
+		{
+			"name": "Entrar em countdown",
+			"ok": true
+		},
+		{
+			"name": "Largada 4 · Pista e extensão da etapa",
+			"ok": true
+		},
+		{
+			"name": "Largada 4 · Modalidade solicitada",
+			"ok": true
+		},
+		{
+			"name": "Largada 4 · Relógio, postos e parciais zerados",
+			"ok": true
+		},
+		{
+			"name": "Largada 4 · Recorde da pista selecionada",
+			"ok": true
+		},
+		{
+			"name": "Largada 4 · Reiniciar preserva o histórico",
+			"ok": true
+		},
+		{
+			"name": "Largada 4 · Pelotão na cena da corrida",
+			"ok": true
+		},
+		{
+			"name": "Largada 4 · Cinco pilotos com capacete e rodas montados em posição",
+			"ok": true
+		},
+		{
+			"name": "copa-4 · Contagem 3, 2 e 1",
+			"ok": true
+		},
+		{
+			"name": "copa-4 · Largada autorizada",
+			"ok": true
+		},
+		{
+			"name": "copa-4 · Chegada sem queda no percurso automático",
+			"ok": true
+		},
+		{
+			"name": "copa-4 · Estado e numeração consistentes ",
+			"ok": true
+		},
+		{
+			"name": "copa-4 · Prova completa com tempo positivo",
+			"ok": true
+		},
+		{
+			"name": "copa-4 · Todos os postos em sequência",
+			"ok": true
+		},
+		{
+			"name": "copa-4 · Doze setores somam o tempo da prova",
+			"ok": true
+		},
+		{
+			"name": "copa-4 · Cinco marchas e inclinação para ambos os lados",
+			"ok": true
+		},
+		{
+			"name": "copa-4 · Suspensão, salto e aterrissagem",
+			"ok": true
+		},
+		{
+			"name": "copa-4 · Terra e cascalho percorridos",
+			"ok": true
+		},
+		{
+			"name": "copa-4 · Cinco adversários identificados e em movimento",
+			"ok": true
+		},
+		{
+			"name": "copa-4 · Posição na pista confere com as ultrapassagens",
+			"ok": true
+		},
+		{
+			"name": "copa-4 · Centros das motos separados em pelo menos 0,5 m na pista",
+			"ok": true
+		},
+		{
+			"name": "copa-4 · Resultado da prova ordenado e nomes conferidos",
+			"ok": true
+		},
+		{
+			"name": "copa-4 · Telemetria registrada",
+			"ok": true
+		},
+		{
+			"name": "copa-4 · Apenas o recorde da pista atual pode melhorar",
+			"ok": true
+		},
+		{
+			"name": "copa-4 · Aviso de recorde coerente",
+			"ok": true
+		},
+		{
+			"name": "copa-4 · Etapas anteriores preservadas",
+			"ok": true
+		},
+		{
+			"name": "copa-4 · Etapas confirmadas uma única vez",
+			"ok": true
+		},
+		{
+			"name": "copa-4 · Seis pilotos distintos em cada prova",
+			"ok": true
+		},
+		{
+			"name": "copa-4 · Identidades e números estáveis",
+			"ok": true
+		},
+		{
+			"name": "copa-4 · Tempos de prova válidos e ordenados",
+			"ok": true
+		},
+		{
+			"name": "copa-4 · Pontos de cada posição",
+			"ok": true
+		},
+		{
+			"name": "copa-4 · Tempo e posição do piloto 27 coincidem com a chegada",
+			"ok": true
+		},
+		{
+			"name": "copa-4 · Geral confere com a soma de pontos, vitórias e tempos",
+			"ok": true
+		},
+		{
+			"name": "copa-4 · Desempates por vitórias, tempo e identificação",
+			"ok": true
+		},
+		{
+			"name": "copa-4 · Conservação de 95 pontos e uma vitória por prova",
+			"ok": true
+		},
+		{
+			"name": "copa-4 · Premiação exclusiva da última etapa",
+			"ok": true
+		},
+		{
+			"name": "Pódio visível substitui as motos",
+			"ok": true
+		},
+		{
+			"name": "Degrau e piloto da posição 1",
+			"ok": true
+		},
+		{
+			"name": "Cor do piloto classificado em 1º",
+			"ok": true
+		},
+		{
+			"name": "Degrau e piloto da posição 2",
+			"ok": true
+		},
+		{
+			"name": "Cor do piloto classificado em 2º",
+			"ok": true
+		},
+		{
+			"name": "Degrau e piloto da posição 3",
+			"ok": true
+		},
+		{
+			"name": "Cor do piloto classificado em 3º",
+			"ok": true
+		},
+		{
+			"name": "Troféu nas mãos do vencedor",
+			"ok": true
+		},
+		{
+			"name": "Vencedor levanta o troféu",
+			"ok": true
+		},
+		{
+			"name": "Três premiados no enquadramento",
+			"ok": true
+		},
+		{
+			"name": "Chegada definitiva bloqueia uma segunda pontuação",
+			"ok": true
+		},
+		{
+			"name": "Entrar em menu",
+			"ok": true
+		},
+		{
+			"name": "Perfil descartável gravado em disco",
+			"ok": true
+		},
+		{
+			"name": "Assistência gravada no arquivo de teste",
+			"ok": true
+		},
+		{
+			"name": "Cena inicial disponível",
+			"ok": true
+		},
+		{
+			"name": "Carregamento da cena",
+			"ok": true
+		},
+		{
+			"name": "Ambiente de testes",
+			"ok": true
+		},
+		{
+			"name": "Caminho de teste exclusivo",
+			"ok": true
+		},
+		{
+			"name": "Dados da Copa disponíveis",
+			"ok": true
+		},
+		{
+			"name": "Quatro recordes independentes",
+			"ok": true
+		},
+		{
+			"name": "Câmera principal ativa",
+			"ok": true
+		},
+		{
+			"name": "Modelos completos disponíveis",
+			"ok": true
+		},
+		{
+			"name": "Trilha em reprodução no driver de teste",
+			"ok": true
+		},
+		{
+			"name": "Retomar conserva o modo de frenagem",
+			"ok": true
+		},
+		{
+			"name": "Retomar conserva a Copa e seus resultados",
+			"ok": true
+		},
+		{
+			"name": "retomar-final · Etapas confirmadas uma única vez",
+			"ok": true
+		},
+		{
+			"name": "retomar-final · Seis pilotos distintos em cada prova",
+			"ok": true
+		},
+		{
+			"name": "retomar-final · Identidades e números estáveis",
+			"ok": true
+		},
+		{
+			"name": "retomar-final · Tempos de prova válidos e ordenados",
+			"ok": true
+		},
+		{
+			"name": "retomar-final · Pontos de cada posição",
+			"ok": true
+		},
+		{
+			"name": "retomar-final · Tempo e posição do piloto 27 coincidem com a chegada",
+			"ok": true
+		},
+		{
+			"name": "retomar-final · Geral confere com a soma de pontos, vitórias e tempos",
+			"ok": true
+		},
+		{
+			"name": "retomar-final · Desempates por vitórias, tempo e identificação",
+			"ok": true
+		},
+		{
+			"name": "retomar-final · Conservação de 95 pontos e uma vitória por prova",
+			"ok": true
+		},
+		{
+			"name": "Retomar conserva cada recorde",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · cup",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · cup",
+			"ok": true
+		},
+		{
+			"name": "Campeonato encerrado · Botões visíveis, navegáveis e sem sobreposição dos centros",
+			"ok": true
+		},
+		{
+			"name": "Copa completa não oferece quinta largada",
+			"ok": true
+		},
+		{
+			"name": "Ver pódio recebe o foco na Copa encerrada",
+			"ok": true
+		},
+		{
+			"name": "Entrar em finish",
+			"ok": true
+		},
+		{
+			"name": "Premiação reaberta na Arena",
+			"ok": true
+		},
+		{
+			"name": "Pódio conserva pontos e recordes",
+			"ok": true
+		},
+		{
+			"name": "Tempo e posição da etapa final reaparecem sem novo recorde",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · stage_result",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · stage_result",
+			"ok": true
+		},
+		{
+			"name": "Ordem da corrida da Arena restaurada",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · back",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · back",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · standings",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · standings",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · back",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · back",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · next",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · next",
+			"ok": true
+		},
+		{
+			"name": "Entrar em menu",
+			"ok": true
+		},
+		{
+			"name": "Rever a cerimônia não altera a Copa",
+			"ok": true
+		},
+		{
+			"name": "Quatro etapas encerradas com quatro recordes",
+			"ok": true
+		},
+		{
+			"name": "Perfil descartável liberado",
+			"ok": true
+		}
+	],
+	"display": "headless",
+	"endedUtc": "2026-12-29T02:59:41",
+	"engine": "4.7.2-stable (official)",
+	"failed": 0,
+	"interactions": [
+		{
+			"command": "championship",
+			"from": "menu",
+			"value": null
+		},
+		{
+			"from": "countdown",
+			"gamepad": 3
+		},
+		{
+			"from": "running",
+			"gamepad": 9
+		},
+		{
+			"from": "running",
+			"gamepad": 6
+		},
+		{
+			"from": "running",
+			"gamepad": 2
+		},
+		{
+			"command": "restart",
+			"from": "finish",
+			"value": null
+		},
+		{
+			"from": "finish",
+			"mouse": "menu"
+		},
+		{
+			"from": "menu",
+			"mouse": "settings"
+		},
+		{
+			"from": "menu",
+			"mouse": "assist"
+		},
+		{
+			"from": "menu",
+			"mouse": "close"
+		},
+		{
+			"from": "menu",
+			"mouse": "settings"
+		},
+		{
+			"from": "menu",
+			"mouse": "assist"
+		},
+		{
+			"from": "menu",
+			"mouse": "close"
+		},
+		{
+			"command": "championship",
+			"from": "menu",
+			"value": null
+		},
+		{
+			"command": "restart",
+			"from": "finish",
+			"value": null
+		},
+		{
+			"command": "next",
+			"from": "finish",
+			"value": null
+		},
+		{
+			"command": "restart",
+			"from": "finish",
+			"value": null
+		},
+		{
+			"command": "next",
+			"from": "finish",
+			"value": null
+		},
+		{
+			"command": "restart",
+			"from": "finish",
+			"value": null
+		},
+		{
+			"command": "next",
+			"from": "finish",
+			"value": null
+		},
+		{
+			"from": "menu",
+			"mouse": "cup"
+		},
+		{
+			"from": "finish",
+			"mouse": "stage_result"
+		},
+		{
+			"from": "finish",
+			"mouse": "back"
+		},
+		{
+			"from": "finish",
+			"mouse": "standings"
+		},
+		{
+			"from": "finish",
+			"mouse": "back"
+		},
+		{
+			"from": "finish",
+			"mouse": "next"
+		}
+	],
+	"physicsHz": 120,
+	"podium": {
+		"liftM": 0.7831039428710938,
+		"topThree": [
+			{
+				"id": 0,
+				"name": "Você",
+				"points": 100
+			},
+			{
+				"id": 3,
+				"name": "Theo Cruz",
+				"points": 62
+			},
+			{
+				"id": 1,
+				"name": "Bia Lopes",
+				"points": 58
+			}
+		]
+	},
+	"races": [
+		{
+			"activePeak": 5,
+			"airborneEpisodes": 14,
+			"airborneRivalSamples": 674,
+			"analog": {
+				"brake": true,
+				"gas": true,
+				"steer": true
+			},
+			"best": 109.59137422102012,
+			"championship": true,
+			"checkpoints": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11
+			],
+			"closestRivalPairM": 1.4576712846755981,
+			"computedTable": [
+				{
+					"id": 0,
+					"name": "Você",
+					"number": 27,
+					"points": 25,
+					"time": 109.59137422102012,
+					"wins": 1
+				},
+				{
+					"id": 1,
+					"name": "Bia Lopes",
+					"number": 12,
+					"points": 20,
+					"time": 131.74929580245484,
+					"wins": 0
+				},
+				{
+					"id": 3,
+					"name": "Theo Cruz",
+					"number": 7,
+					"points": 16,
+					"time": 134.95994005093402,
+					"wins": 0
+				},
+				{
+					"id": 2,
+					"name": "Davi Nunes",
+					"number": 84,
+					"points": 13,
+					"time": 137.87062712206628,
+					"wins": 0
+				},
+				{
+					"id": 4,
+					"name": "Luna Reis",
+					"number": 39,
+					"points": 11,
+					"time": 139.5703908063236,
+					"wins": 0
+				},
+				{
+					"id": 5,
+					"name": "Caio Lima",
+					"number": 61,
+					"points": 10,
+					"time": 145.02854189887347,
+					"wins": 0
+				}
+			],
+			"elapsed": 109.59137422102012,
+			"frameChecks": 2192,
+			"gears": [
+				1,
+				2,
+				3,
+				4,
+				5
+			],
+			"grid": true,
+			"id": "copa-1",
+			"leanDegrees": [
+				-41.61693086019001,
+				41.3325805516438
+			],
+			"lengthM": 2000.0,
+			"maxCameraStepDegrees": 2.6703199255502246,
+			"maxImpact": 0.9200444146293233,
+			"maxOffsetM": 2.327408674734357,
+			"maxStrokeDifferenceM": 0.1949828436466959,
+			"nearestOpponentM": 1.7318484783172607,
+			"newBest": true,
+			"overlapSamples": 0,
+			"peakSpeedKmh": 102.04886462039644,
+			"position": 1,
+			"positions": [
+				3,
+				2,
+				1
+			],
+			"rankComparisons": 2115,
+			"rankMismatches": 0,
+			"records": [
+				109.59137422102012,
+				-1.0,
+				-1.0,
+				-1.0
+			],
+			"results": [
+				{
+					"color": "(1.0, 0.3765, 0.1059, 1.0)",
+					"id": 0,
+					"name": "Você",
+					"number": 27,
+					"points": 25,
+					"time": 109.59137422102012
+				},
+				{
+					"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+					"id": 1,
+					"name": "Bia Lopes",
+					"number": 12,
+					"points": 20,
+					"time": 131.74929580245484
+				},
+				{
+					"color": "(0.8314, 0.2863, 0.298, 1.0)",
+					"id": 3,
+					"name": "Theo Cruz",
+					"number": 7,
+					"points": 16,
+					"time": 134.95994005093402
+				},
+				{
+					"color": "(1.0, 0.8157, 0.2784, 1.0)",
+					"id": 2,
+					"name": "Davi Nunes",
+					"number": 84,
+					"points": 13,
+					"time": 137.87062712206628
+				},
+				{
+					"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+					"id": 4,
+					"name": "Luna Reis",
+					"number": 39,
+					"points": 11,
+					"time": 139.5703908063236
+				},
+				{
+					"color": "(0.6431, 0.8392, 0.302, 1.0)",
+					"id": 5,
+					"name": "Caio Lima",
+					"number": 61,
+					"points": 10,
+					"time": 145.02854189887347
+				}
+			],
+			"roster": [
+				{
+					"activeSamples": 2192,
+					"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+					"maxS": 1615.4490008821906,
+					"maxSpeed": 23.798728919183738,
+					"minS": 3.55,
+					"name": "Bia Lopes",
+					"number": 12
+				},
+				{
+					"activeSamples": 2192,
+					"color": "(1.0, 0.8157, 0.2784, 1.0)",
+					"maxS": 1547.406982126597,
+					"maxSpeed": 21.276311043514923,
+					"minS": 3.1,
+					"name": "Davi Nunes",
+					"number": 84
+				},
+				{
+					"activeSamples": 2192,
+					"color": "(0.8314, 0.2863, 0.298, 1.0)",
+					"maxS": 1574.8788678805115,
+					"maxSpeed": 23.1989895565333,
+					"minS": -0.54,
+					"name": "Theo Cruz",
+					"number": 7
+				},
+				{
+					"activeSamples": 2192,
+					"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+					"maxS": 1531.2250159951038,
+					"maxSpeed": 21.61260389506252,
+					"minS": -1.17,
+					"name": "Luna Reis",
+					"number": 39
+				},
+				{
+					"activeSamples": 2192,
+					"color": "(0.6431, 0.8392, 0.302, 1.0)",
+					"maxS": 1470.1001917152996,
+					"maxSpeed": 19.94098975693776,
+					"minS": -3.63,
+					"name": "Caio Lima",
+					"number": 61
+				}
+			],
+			"samples": 216,
+			"sha256": "5c54ac5ac501644207d1ec0acaf07b7e14b4b415c81c4317b2be518a50ed1ddc",
+			"splits": [
+				9.895812599000061,
+				9.391882162122288,
+				9.211608348806855,
+				9.565304060965754,
+				9.960341867880054,
+				8.76964482336055,
+				8.546558477151883,
+				9.143034180106511,
+				10.177770560505621,
+				8.845469912352087,
+				9.04152669116769,
+				7.042420537600762
+			],
+			"stage": 0,
+			"surfaces": [
+				"soil",
+				"mud",
+				"gravel",
+				"water"
+			],
+			"trace": "copa-1.json"
+		},
+		{
+			"activePeak": 5,
+			"airborneEpisodes": 14,
+			"airborneRivalSamples": 734,
+			"analog": {
+				"brake": true,
+				"gas": true,
+				"steer": true
+			},
+			"best": 94.70546161354396,
+			"championship": true,
+			"checkpoints": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11
+			],
+			"closestRivalPairM": 1.2791333198547363,
+			"computedTable": [
+				{
+					"id": 0,
+					"name": "Você",
+					"number": 27,
+					"points": 50,
+					"time": 204.2968358345641,
+					"wins": 2
+				},
+				{
+					"id": 2,
+					"name": "Davi Nunes",
+					"number": 84,
+					"points": 33,
+					"time": 251.88868258313647,
+					"wins": 0
+				},
+				{
+					"id": 1,
+					"name": "Bia Lopes",
+					"number": 12,
+					"points": 31,
+					"time": 257.5927228010026,
+					"wins": 0
+				},
+				{
+					"id": 3,
+					"name": "Theo Cruz",
+					"number": 7,
+					"points": 29,
+					"time": 258.07819554901954,
+					"wins": 0
+				},
+				{
+					"id": 4,
+					"name": "Luna Reis",
+					"number": 39,
+					"points": 27,
+					"time": 258.66736322968404,
+					"wins": 0
+				},
+				{
+					"id": 5,
+					"name": "Caio Lima",
+					"number": 61,
+					"points": 20,
+					"time": 271.29829642604113,
+					"wins": 0
+				}
+			],
+			"elapsed": 94.70546161354396,
+			"frameChecks": 1895,
+			"gears": [
+				1,
+				2,
+				3,
+				4,
+				5
+			],
+			"grid": true,
+			"id": "copa-2",
+			"leanDegrees": [
+				-34.87089904305984,
+				38.31853243726032
+			],
+			"lengthM": 1800.0,
+			"maxCameraStepDegrees": 2.2203825718078334,
+			"maxImpact": 1.0,
+			"maxOffsetM": 1.5585431171399764,
+			"maxStrokeDifferenceM": 0.2692391935640731,
+			"nearestOpponentM": 1.7780977487564087,
+			"newBest": true,
+			"overlapSamples": 0,
+			"peakSpeedKmh": 101.49238277907091,
+			"position": 1,
+			"positions": [
+				3,
+				2,
+				1
+			],
+			"rankComparisons": 1829,
+			"rankMismatches": 0,
+			"records": [
+				109.59137422102012,
+				94.70546161354396,
+				-1.0,
+				-1.0
+			],
+			"results": [
+				{
+					"color": "(1.0, 0.3765, 0.1059, 1.0)",
+					"id": 0,
+					"name": "Você",
+					"number": 27,
+					"points": 25,
+					"time": 94.70546161354396
+				},
+				{
+					"color": "(1.0, 0.8157, 0.2784, 1.0)",
+					"id": 2,
+					"name": "Davi Nunes",
+					"number": 84,
+					"points": 20,
+					"time": 114.0180554610702
+				},
+				{
+					"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+					"id": 4,
+					"name": "Luna Reis",
+					"number": 39,
+					"points": 16,
+					"time": 119.09697242336047
+				},
+				{
+					"color": "(0.8314, 0.2863, 0.298, 1.0)",
+					"id": 3,
+					"name": "Theo Cruz",
+					"number": 7,
+					"points": 13,
+					"time": 123.11825549808553
+				},
+				{
+					"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+					"id": 1,
+					"name": "Bia Lopes",
+					"number": 12,
+					"points": 11,
+					"time": 125.84342699854774
+				},
+				{
+					"color": "(0.6431, 0.8392, 0.302, 1.0)",
+					"id": 5,
+					"name": "Caio Lima",
+					"number": 61,
+					"points": 10,
+					"time": 126.26975452716768
+				}
+			],
+			"roster": [
+				{
+					"activeSamples": 1895,
+					"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+					"maxS": 1355.3878423838723,
+					"maxSpeed": 21.983131432853366,
+					"minS": -0.54,
+					"name": "Bia Lopes",
+					"number": 12
+				},
+				{
+					"activeSamples": 1895,
+					"color": "(1.0, 0.8157, 0.2784, 1.0)",
+					"maxS": 1477.3944212246254,
+					"maxSpeed": 22.660100068412287,
+					"minS": -1.17,
+					"name": "Davi Nunes",
+					"number": 84
+				},
+				{
+					"activeSamples": 1895,
+					"color": "(0.8314, 0.2863, 0.298, 1.0)",
+					"maxS": 1381.4844537640308,
+					"maxSpeed": 20.206485266933765,
+					"minS": -3.63,
+					"name": "Theo Cruz",
+					"number": 7
+				},
+				{
+					"activeSamples": 1895,
+					"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+					"maxS": 1428.9564900089194,
+					"maxSpeed": 22.693408466693157,
+					"minS": 3.55,
+					"name": "Luna Reis",
+					"number": 39
+				},
+				{
+					"activeSamples": 1895,
+					"color": "(0.6431, 0.8392, 0.302, 1.0)",
+					"maxS": 1358.328860603531,
+					"maxSpeed": 20.862066958532576,
+					"minS": 3.1,
+					"name": "Caio Lima",
+					"number": 61
+				}
+			],
+			"samples": 186,
+			"sha256": "a447f44877f3b104b36de54452c7282b4931216f1a5b6abae3581c7cd689cc9b",
+			"splits": [
+				8.453205484228056,
+				6.180940013519123,
+				8.612324802955007,
+				5.951796577197154,
+				7.09629703367251,
+				7.748720303519988,
+				6.085767945496677,
+				6.881892390815118,
+				9.335983584988703,
+				9.134382447433978,
+				9.602747554675204,
+				9.621403475042442
+			],
+			"stage": 1,
+			"surfaces": [
+				"soil",
+				"gravel"
+			],
+			"trace": "copa-2.json"
+		},
+		{
+			"activePeak": 5,
+			"airborneEpisodes": 14,
+			"airborneRivalSamples": 809,
+			"analog": {
+				"brake": true,
+				"gas": true,
+				"steer": true
+			},
+			"best": 94.32558206525881,
+			"championship": true,
+			"checkpoints": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11
+			],
+			"closestRivalPairM": 1.5066665410995483,
+			"computedTable": [
+				{
+					"id": 0,
+					"name": "Você",
+					"number": 27,
+					"points": 75,
+					"time": 298.6224178998229,
+					"wins": 3
+				},
+				{
+					"id": 3,
+					"name": "Theo Cruz",
+					"number": 7,
+					"points": 49,
+					"time": 371.1046835773635,
+					"wins": 0
+				},
+				{
+					"id": 2,
+					"name": "Davi Nunes",
+					"number": 84,
+					"points": 46,
+					"time": 370.7675658814629,
+					"wins": 0
+				},
+				{
+					"id": 1,
+					"name": "Bia Lopes",
+					"number": 12,
+					"points": 42,
+					"time": 377.7303644840011,
+					"wins": 0
+				},
+				{
+					"id": 4,
+					"name": "Luna Reis",
+					"number": 39,
+					"points": 37,
+					"time": 382.0360341975356,
+					"wins": 0
+				},
+				{
+					"id": 5,
+					"name": "Caio Lima",
+					"number": 61,
+					"points": 36,
+					"time": 386.45123238294616,
+					"wins": 0
+				}
+			],
+			"elapsed": 94.32558206525881,
+			"frameChecks": 1887,
+			"gears": [
+				1,
+				2,
+				3,
+				4,
+				5
+			],
+			"grid": true,
+			"id": "copa-3",
+			"leanDegrees": [
+				-36.86887172922886,
+				37.195937878901766
+			],
+			"lengthM": 2200.0,
+			"maxCameraStepDegrees": 2.194586529376113,
+			"maxImpact": 0.954231264326768,
+			"maxOffsetM": 1.2265155345440506,
+			"maxStrokeDifferenceM": 0.25476776755346947,
+			"nearestOpponentM": 1.7156530618667603,
+			"newBest": true,
+			"overlapSamples": 0,
+			"peakSpeedKmh": 104.94946043814922,
+			"position": 1,
+			"positions": [
+				3,
+				2,
+				1
+			],
+			"rankComparisons": 1822,
+			"rankMismatches": 0,
+			"records": [
+				109.59137422102012,
+				94.70546161354396,
+				94.32558206525881,
+				-1.0
+			],
+			"results": [
+				{
+					"color": "(1.0, 0.3765, 0.1059, 1.0)",
+					"id": 0,
+					"name": "Você",
+					"number": 27,
+					"points": 25,
+					"time": 94.32558206525881
+				},
+				{
+					"color": "(0.8314, 0.2863, 0.298, 1.0)",
+					"id": 3,
+					"name": "Theo Cruz",
+					"number": 7,
+					"points": 20,
+					"time": 113.02648802834396
+				},
+				{
+					"color": "(0.6431, 0.8392, 0.302, 1.0)",
+					"id": 5,
+					"name": "Caio Lima",
+					"number": 61,
+					"points": 16,
+					"time": 115.15293595690503
+				},
+				{
+					"color": "(1.0, 0.8157, 0.2784, 1.0)",
+					"id": 2,
+					"name": "Davi Nunes",
+					"number": 84,
+					"points": 13,
+					"time": 118.87888329832639
+				},
+				{
+					"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+					"id": 1,
+					"name": "Bia Lopes",
+					"number": 12,
+					"points": 11,
+					"time": 120.13764168299849
+				},
+				{
+					"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+					"id": 4,
+					"name": "Luna Reis",
+					"number": 39,
+					"points": 10,
+					"time": 123.3686709678516
+				}
+			],
+			"roster": [
+				{
+					"activeSamples": 1887,
+					"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+					"maxS": 1725.7614412384332,
+					"maxSpeed": 23.86349848536724,
+					"minS": -3.63,
+					"name": "Bia Lopes",
+					"number": 12
+				},
+				{
+					"activeSamples": 1887,
+					"color": "(1.0, 0.8157, 0.2784, 1.0)",
+					"maxS": 1753.836164288509,
+					"maxSpeed": 25.09557399188446,
+					"minS": 3.55,
+					"name": "Davi Nunes",
+					"number": 84
+				},
+				{
+					"activeSamples": 1887,
+					"color": "(0.8314, 0.2863, 0.298, 1.0)",
+					"maxS": 1852.895425625112,
+					"maxSpeed": 25.303612351533992,
+					"minS": 3.1,
+					"name": "Theo Cruz",
+					"number": 7
+				},
+				{
+					"activeSamples": 1887,
+					"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+					"maxS": 1680.7964781007158,
+					"maxSpeed": 23.79599180749102,
+					"minS": -0.54,
+					"name": "Luna Reis",
+					"number": 39
+				},
+				{
+					"activeSamples": 1887,
+					"color": "(0.6431, 0.8392, 0.302, 1.0)",
+					"maxS": 1810.028081463369,
+					"maxSpeed": 25.815183080104283,
+					"minS": -1.17,
+					"name": "Caio Lima",
+					"number": 61
+				}
+			],
+			"samples": 186,
+			"sha256": "5060e3fd3a23ce4ec23ad53a533a56dd26a9750e4935ca91f4ff51a464e00377",
+			"splits": [
+				8.795009391788088,
+				6.6317762651246195,
+				7.8960275260044614,
+				9.479299892491245,
+				8.53396654747538,
+				6.495356164062557,
+				8.225176316121036,
+				9.363730668394417,
+				7.064714944622651,
+				5.0836366806834405,
+				6.621085519907851,
+				10.135802148583068
+			],
+			"stage": 2,
+			"surfaces": [
+				"soil",
+				"gravel"
+			],
+			"trace": "copa-3.json"
+		},
+		{
+			"activePeak": 5,
+			"airborneEpisodes": 19,
+			"airborneRivalSamples": 949,
+			"analog": {
+				"brake": true,
+				"gas": true,
+				"steer": true
+			},
+			"best": 89.03409337499183,
+			"championship": true,
+			"checkpoints": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11
+			],
+			"closestRivalPairM": 1.5379077196121216,
+			"computedTable": [
+				{
+					"id": 0,
+					"name": "Você",
+					"number": 27,
+					"points": 100,
+					"time": 387.6565112748147,
+					"wins": 4
+				},
+				{
+					"id": 3,
+					"name": "Theo Cruz",
+					"number": 7,
+					"points": 62,
+					"time": 486.01215738282235,
+					"wins": 0
+				},
+				{
+					"id": 1,
+					"name": "Bia Lopes",
+					"number": 12,
+					"points": 58,
+					"time": 489.2436907516831,
+					"wins": 0
+				},
+				{
+					"id": 2,
+					"name": "Davi Nunes",
+					"number": 84,
+					"points": 57,
+					"time": 487.5969625499569,
+					"wins": 0
+				},
+				{
+					"id": 4,
+					"name": "Luna Reis",
+					"number": 39,
+					"points": 57,
+					"time": 489.3416318489434,
+					"wins": 0
+				},
+				{
+					"id": 5,
+					"name": "Caio Lima",
+					"number": 61,
+					"points": 46,
+					"time": 505.20854465030334,
+					"wins": 0
+				}
+			],
+			"elapsed": 89.03409337499183,
+			"frameChecks": 1781,
+			"gears": [
+				1,
+				2,
+				3,
+				4,
+				5
+			],
+			"grid": true,
+			"id": "copa-4",
+			"leanDegrees": [
+				-37.97520433049844,
+				38.90109501993362
+			],
+			"lengthM": 1400.0,
+			"maxCameraStepDegrees": 2.289702810874734,
+			"maxImpact": 0.9200444146293233,
+			"maxOffsetM": 0.5389031971545335,
+			"maxStrokeDifferenceM": 0.2021203116534379,
+			"nearestOpponentM": 1.749384880065918,
+			"newBest": true,
+			"overlapSamples": 0,
+			"peakSpeedKmh": 96.93636294434695,
+			"position": 1,
+			"positions": [
+				3,
+				2,
+				1
+			],
+			"rankComparisons": 1716,
+			"rankMismatches": 0,
+			"records": [
+				109.59137422102012,
+				94.70546161354396,
+				94.32558206525881,
+				89.03409337499183
+			],
+			"results": [
+				{
+					"color": "(1.0, 0.3765, 0.1059, 1.0)",
+					"id": 0,
+					"name": "Você",
+					"number": 27,
+					"points": 25,
+					"time": 89.03409337499183
+				},
+				{
+					"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+					"id": 4,
+					"name": "Luna Reis",
+					"number": 39,
+					"points": 20,
+					"time": 107.30559765140777
+				},
+				{
+					"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+					"id": 1,
+					"name": "Bia Lopes",
+					"number": 12,
+					"points": 16,
+					"time": 111.51332626768203
+				},
+				{
+					"color": "(0.8314, 0.2863, 0.298, 1.0)",
+					"id": 3,
+					"name": "Theo Cruz",
+					"number": 7,
+					"points": 13,
+					"time": 114.90747380545885
+				},
+				{
+					"color": "(1.0, 0.8157, 0.2784, 1.0)",
+					"id": 2,
+					"name": "Davi Nunes",
+					"number": 84,
+					"points": 11,
+					"time": 116.82939666849404
+				},
+				{
+					"color": "(0.6431, 0.8392, 0.302, 1.0)",
+					"id": 5,
+					"name": "Caio Lima",
+					"number": 61,
+					"points": 10,
+					"time": 118.75731226735715
+				}
+			],
+			"roster": [
+				{
+					"activeSamples": 1781,
+					"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+					"maxS": 1097.3079125636511,
+					"maxSpeed": 17.959567774348404,
+					"minS": 3.1,
+					"name": "Bia Lopes",
+					"number": 12
+				},
+				{
+					"activeSamples": 1781,
+					"color": "(1.0, 0.8157, 0.2784, 1.0)",
+					"maxS": 1036.0204717259103,
+					"maxSpeed": 18.001722047916598,
+					"minS": -0.54,
+					"name": "Davi Nunes",
+					"number": 84
+				},
+				{
+					"activeSamples": 1781,
+					"color": "(0.8314, 0.2863, 0.298, 1.0)",
+					"maxS": 1052.9221128488266,
+					"maxSpeed": 18.4318104687749,
+					"minS": -1.17,
+					"name": "Theo Cruz",
+					"number": 7
+				},
+				{
+					"activeSamples": 1781,
+					"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+					"maxS": 1137.4197357084333,
+					"maxSpeed": 19.07714444489257,
+					"minS": -3.63,
+					"name": "Luna Reis",
+					"number": 39
+				},
+				{
+					"activeSamples": 1781,
+					"color": "(0.6431, 0.8392, 0.302, 1.0)",
+					"maxS": 1029.3837381316073,
+					"maxSpeed": 17.650002581755004,
+					"minS": 3.55,
+					"name": "Caio Lima",
+					"number": 61
+				}
+			],
+			"samples": 174,
+			"sha256": "5f02e333d62cc39dd382c87420b9b0d39ee2dd8c50f7ab90d35d71e6216c9fb8",
+			"splits": [
+				8.775853890169305,
+				6.334371912848871,
+				7.500042457907826,
+				7.27922656914193,
+				7.279465390976121,
+				5.20673637664936,
+				7.003223060148969,
+				5.903840389285442,
+				8.375833881795472,
+				8.36105689073051,
+				10.453030205644154,
+				6.561412349693867
+			],
+			"stage": 3,
+			"surfaces": [
+				"soil",
+				"gravel"
+			],
+			"trace": "copa-4.json"
+		}
+	],
+	"round": "01",
+	"screenshots": {},
+	"snapshots": [
+		{
+			"assist": false,
+			"best": 109.59137422102012,
+			"championship": true,
+			"cup": {
+				"difficulty": 0,
+				"results": [
+					[
+						{
+							"color": "(1.0, 0.3765, 0.1059, 1.0)",
+							"id": 0,
+							"name": "Você",
+							"number": 27,
+							"points": 25,
+							"time": 109.59137422102012
+						},
+						{
+							"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+							"id": 1,
+							"name": "Bia Lopes",
+							"number": 12,
+							"points": 20,
+							"time": 131.74929580245484
+						},
+						{
+							"color": "(0.8314, 0.2863, 0.298, 1.0)",
+							"id": 3,
+							"name": "Theo Cruz",
+							"number": 7,
+							"points": 16,
+							"time": 134.95994005093402
+						},
+						{
+							"color": "(1.0, 0.8157, 0.2784, 1.0)",
+							"id": 2,
+							"name": "Davi Nunes",
+							"number": 84,
+							"points": 13,
+							"time": 137.87062712206628
+						},
+						{
+							"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+							"id": 4,
+							"name": "Luna Reis",
+							"number": 39,
+							"points": 11,
+							"time": 139.5703908063236
+						},
+						{
+							"color": "(0.6431, 0.8392, 0.302, 1.0)",
+							"id": 5,
+							"name": "Caio Lima",
+							"number": 61,
+							"points": 10,
+							"time": 145.02854189887347
+						}
+					]
+				],
+				"round": 1,
+				"standings": [
+					{
+						"color": "(1.0, 0.3765, 0.1059, 1.0)",
+						"id": 0,
+						"name": "Você",
+						"number": 27,
+						"points": 25,
+						"time": 109.59137422102012,
+						"wins": 1
+					},
+					{
+						"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+						"id": 1,
+						"name": "Bia Lopes",
+						"number": 12,
+						"points": 20,
+						"time": 131.74929580245484,
+						"wins": 0
+					},
+					{
+						"color": "(0.8314, 0.2863, 0.298, 1.0)",
+						"id": 3,
+						"name": "Theo Cruz",
+						"number": 7,
+						"points": 16,
+						"time": 134.95994005093402,
+						"wins": 0
+					},
+					{
+						"color": "(1.0, 0.8157, 0.2784, 1.0)",
+						"id": 2,
+						"name": "Davi Nunes",
+						"number": 84,
+						"points": 13,
+						"time": 137.87062712206628,
+						"wins": 0
+					},
+					{
+						"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+						"id": 4,
+						"name": "Luna Reis",
+						"number": 39,
+						"points": 11,
+						"time": 139.5703908063236,
+						"wins": 0
+					},
+					{
+						"color": "(0.6431, 0.8392, 0.302, 1.0)",
+						"id": 5,
+						"name": "Caio Lima",
+						"number": 61,
+						"points": 10,
+						"time": 145.02854189887347,
+						"wins": 0
+					}
+				]
+			},
+			"grid": true,
+			"label": "copa-1",
+			"phase": "finish",
+			"podium": false,
+			"position": 1,
+			"records": [
+				109.59137422102012,
+				-1.0,
+				-1.0,
+				-1.0
+			],
+			"stage": 0
+		},
+		{
+			"assist": true,
+			"best": 109.59137422102012,
+			"championship": false,
+			"cup": {
+				"difficulty": 0,
+				"results": [
+					[
+						{
+							"color": "(1.0, 0.3765, 0.1059, 1.0)",
+							"id": 0,
+							"name": "Você",
+							"number": 27,
+							"points": 25,
+							"time": 109.59137422102012
+						},
+						{
+							"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+							"id": 1,
+							"name": "Bia Lopes",
+							"number": 12,
+							"points": 20,
+							"time": 131.74929580245484
+						},
+						{
+							"color": "(0.8314, 0.2863, 0.298, 1.0)",
+							"id": 3,
+							"name": "Theo Cruz",
+							"number": 7,
+							"points": 16,
+							"time": 134.95994005093402
+						},
+						{
+							"color": "(1.0, 0.8157, 0.2784, 1.0)",
+							"id": 2,
+							"name": "Davi Nunes",
+							"number": 84,
+							"points": 13,
+							"time": 137.87062712206628
+						},
+						{
+							"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+							"id": 4,
+							"name": "Luna Reis",
+							"number": 39,
+							"points": 11,
+							"time": 139.5703908063236
+						},
+						{
+							"color": "(0.6431, 0.8392, 0.302, 1.0)",
+							"id": 5,
+							"name": "Caio Lima",
+							"number": 61,
+							"points": 10,
+							"time": 145.02854189887347
+						}
+					]
+				],
+				"round": 1,
+				"standings": [
+					{
+						"color": "(1.0, 0.3765, 0.1059, 1.0)",
+						"id": 0,
+						"name": "Você",
+						"number": 27,
+						"points": 25,
+						"time": 109.59137422102012,
+						"wins": 1
+					},
+					{
+						"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+						"id": 1,
+						"name": "Bia Lopes",
+						"number": 12,
+						"points": 20,
+						"time": 131.74929580245484,
+						"wins": 0
+					},
+					{
+						"color": "(0.8314, 0.2863, 0.298, 1.0)",
+						"id": 3,
+						"name": "Theo Cruz",
+						"number": 7,
+						"points": 16,
+						"time": 134.95994005093402,
+						"wins": 0
+					},
+					{
+						"color": "(1.0, 0.8157, 0.2784, 1.0)",
+						"id": 2,
+						"name": "Davi Nunes",
+						"number": 84,
+						"points": 13,
+						"time": 137.87062712206628,
+						"wins": 0
+					},
+					{
+						"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+						"id": 4,
+						"name": "Luna Reis",
+						"number": 39,
+						"points": 11,
+						"time": 139.5703908063236,
+						"wins": 0
+					},
+					{
+						"color": "(0.6431, 0.8392, 0.302, 1.0)",
+						"id": 5,
+						"name": "Caio Lima",
+						"number": 61,
+						"points": 10,
+						"time": 145.02854189887347,
+						"wins": 0
+					}
+				]
+			},
+			"grid": false,
+			"label": "retomar-primeira",
+			"phase": "menu",
+			"podium": false,
+			"position": 1,
+			"records": [
+				109.59137422102012,
+				-1.0,
+				-1.0,
+				-1.0
+			],
+			"stage": 0
+		},
+		{
+			"assist": false,
+			"best": 94.70546161354396,
+			"championship": true,
+			"cup": {
+				"difficulty": 0,
+				"results": [
+					[
+						{
+							"color": "(1.0, 0.3765, 0.1059, 1.0)",
+							"id": 0,
+							"name": "Você",
+							"number": 27,
+							"points": 25,
+							"time": 109.59137422102012
+						},
+						{
+							"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+							"id": 1,
+							"name": "Bia Lopes",
+							"number": 12,
+							"points": 20,
+							"time": 131.74929580245484
+						},
+						{
+							"color": "(0.8314, 0.2863, 0.298, 1.0)",
+							"id": 3,
+							"name": "Theo Cruz",
+							"number": 7,
+							"points": 16,
+							"time": 134.95994005093402
+						},
+						{
+							"color": "(1.0, 0.8157, 0.2784, 1.0)",
+							"id": 2,
+							"name": "Davi Nunes",
+							"number": 84,
+							"points": 13,
+							"time": 137.87062712206628
+						},
+						{
+							"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+							"id": 4,
+							"name": "Luna Reis",
+							"number": 39,
+							"points": 11,
+							"time": 139.5703908063236
+						},
+						{
+							"color": "(0.6431, 0.8392, 0.302, 1.0)",
+							"id": 5,
+							"name": "Caio Lima",
+							"number": 61,
+							"points": 10,
+							"time": 145.02854189887347
+						}
+					],
+					[
+						{
+							"color": "(1.0, 0.3765, 0.1059, 1.0)",
+							"id": 0,
+							"name": "Você",
+							"number": 27,
+							"points": 25,
+							"time": 94.70546161354396
+						},
+						{
+							"color": "(1.0, 0.8157, 0.2784, 1.0)",
+							"id": 2,
+							"name": "Davi Nunes",
+							"number": 84,
+							"points": 20,
+							"time": 114.0180554610702
+						},
+						{
+							"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+							"id": 4,
+							"name": "Luna Reis",
+							"number": 39,
+							"points": 16,
+							"time": 119.09697242336047
+						},
+						{
+							"color": "(0.8314, 0.2863, 0.298, 1.0)",
+							"id": 3,
+							"name": "Theo Cruz",
+							"number": 7,
+							"points": 13,
+							"time": 123.11825549808553
+						},
+						{
+							"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+							"id": 1,
+							"name": "Bia Lopes",
+							"number": 12,
+							"points": 11,
+							"time": 125.84342699854774
+						},
+						{
+							"color": "(0.6431, 0.8392, 0.302, 1.0)",
+							"id": 5,
+							"name": "Caio Lima",
+							"number": 61,
+							"points": 10,
+							"time": 126.26975452716768
+						}
+					]
+				],
+				"round": 2,
+				"standings": [
+					{
+						"color": "(1.0, 0.3765, 0.1059, 1.0)",
+						"id": 0,
+						"name": "Você",
+						"number": 27,
+						"points": 50,
+						"time": 204.2968358345641,
+						"wins": 2
+					},
+					{
+						"color": "(1.0, 0.8157, 0.2784, 1.0)",
+						"id": 2,
+						"name": "Davi Nunes",
+						"number": 84,
+						"points": 33,
+						"time": 251.88868258313647,
+						"wins": 0
+					},
+					{
+						"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+						"id": 1,
+						"name": "Bia Lopes",
+						"number": 12,
+						"points": 31,
+						"time": 257.5927228010026,
+						"wins": 0
+					},
+					{
+						"color": "(0.8314, 0.2863, 0.298, 1.0)",
+						"id": 3,
+						"name": "Theo Cruz",
+						"number": 7,
+						"points": 29,
+						"time": 258.07819554901954,
+						"wins": 0
+					},
+					{
+						"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+						"id": 4,
+						"name": "Luna Reis",
+						"number": 39,
+						"points": 27,
+						"time": 258.66736322968404,
+						"wins": 0
+					},
+					{
+						"color": "(0.6431, 0.8392, 0.302, 1.0)",
+						"id": 5,
+						"name": "Caio Lima",
+						"number": 61,
+						"points": 20,
+						"time": 271.29829642604113,
+						"wins": 0
+					}
+				]
+			},
+			"grid": true,
+			"label": "copa-2",
+			"phase": "finish",
+			"podium": false,
+			"position": 1,
+			"records": [
+				109.59137422102012,
+				94.70546161354396,
+				-1.0,
+				-1.0
+			],
+			"stage": 1
+		},
+		{
+			"assist": false,
+			"best": 94.32558206525881,
+			"championship": true,
+			"cup": {
+				"difficulty": 0,
+				"results": [
+					[
+						{
+							"color": "(1.0, 0.3765, 0.1059, 1.0)",
+							"id": 0,
+							"name": "Você",
+							"number": 27,
+							"points": 25,
+							"time": 109.59137422102012
+						},
+						{
+							"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+							"id": 1,
+							"name": "Bia Lopes",
+							"number": 12,
+							"points": 20,
+							"time": 131.74929580245484
+						},
+						{
+							"color": "(0.8314, 0.2863, 0.298, 1.0)",
+							"id": 3,
+							"name": "Theo Cruz",
+							"number": 7,
+							"points": 16,
+							"time": 134.95994005093402
+						},
+						{
+							"color": "(1.0, 0.8157, 0.2784, 1.0)",
+							"id": 2,
+							"name": "Davi Nunes",
+							"number": 84,
+							"points": 13,
+							"time": 137.87062712206628
+						},
+						{
+							"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+							"id": 4,
+							"name": "Luna Reis",
+							"number": 39,
+							"points": 11,
+							"time": 139.5703908063236
+						},
+						{
+							"color": "(0.6431, 0.8392, 0.302, 1.0)",
+							"id": 5,
+							"name": "Caio Lima",
+							"number": 61,
+							"points": 10,
+							"time": 145.02854189887347
+						}
+					],
+					[
+						{
+							"color": "(1.0, 0.3765, 0.1059, 1.0)",
+							"id": 0,
+							"name": "Você",
+							"number": 27,
+							"points": 25,
+							"time": 94.70546161354396
+						},
+						{
+							"color": "(1.0, 0.8157, 0.2784, 1.0)",
+							"id": 2,
+							"name": "Davi Nunes",
+							"number": 84,
+							"points": 20,
+							"time": 114.0180554610702
+						},
+						{
+							"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+							"id": 4,
+							"name": "Luna Reis",
+							"number": 39,
+							"points": 16,
+							"time": 119.09697242336047
+						},
+						{
+							"color": "(0.8314, 0.2863, 0.298, 1.0)",
+							"id": 3,
+							"name": "Theo Cruz",
+							"number": 7,
+							"points": 13,
+							"time": 123.11825549808553
+						},
+						{
+							"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+							"id": 1,
+							"name": "Bia Lopes",
+							"number": 12,
+							"points": 11,
+							"time": 125.84342699854774
+						},
+						{
+							"color": "(0.6431, 0.8392, 0.302, 1.0)",
+							"id": 5,
+							"name": "Caio Lima",
+							"number": 61,
+							"points": 10,
+							"time": 126.26975452716768
+						}
+					],
+					[
+						{
+							"color": "(1.0, 0.3765, 0.1059, 1.0)",
+							"id": 0,
+							"name": "Você",
+							"number": 27,
+							"points": 25,
+							"time": 94.32558206525881
+						},
+						{
+							"color": "(0.8314, 0.2863, 0.298, 1.0)",
+							"id": 3,
+							"name": "Theo Cruz",
+							"number": 7,
+							"points": 20,
+							"time": 113.02648802834396
+						},
+						{
+							"color": "(0.6431, 0.8392, 0.302, 1.0)",
+							"id": 5,
+							"name": "Caio Lima",
+							"number": 61,
+							"points": 16,
+							"time": 115.15293595690503
+						},
+						{
+							"color": "(1.0, 0.8157, 0.2784, 1.0)",
+							"id": 2,
+							"name": "Davi Nunes",
+							"number": 84,
+							"points": 13,
+							"time": 118.87888329832639
+						},
+						{
+							"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+							"id": 1,
+							"name": "Bia Lopes",
+							"number": 12,
+							"points": 11,
+							"time": 120.13764168299849
+						},
+						{
+							"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+							"id": 4,
+							"name": "Luna Reis",
+							"number": 39,
+							"points": 10,
+							"time": 123.3686709678516
+						}
+					]
+				],
+				"round": 3,
+				"standings": [
+					{
+						"color": "(1.0, 0.3765, 0.1059, 1.0)",
+						"id": 0,
+						"name": "Você",
+						"number": 27,
+						"points": 75,
+						"time": 298.6224178998229,
+						"wins": 3
+					},
+					{
+						"color": "(0.8314, 0.2863, 0.298, 1.0)",
+						"id": 3,
+						"name": "Theo Cruz",
+						"number": 7,
+						"points": 49,
+						"time": 371.1046835773635,
+						"wins": 0
+					},
+					{
+						"color": "(1.0, 0.8157, 0.2784, 1.0)",
+						"id": 2,
+						"name": "Davi Nunes",
+						"number": 84,
+						"points": 46,
+						"time": 370.7675658814629,
+						"wins": 0
+					},
+					{
+						"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+						"id": 1,
+						"name": "Bia Lopes",
+						"number": 12,
+						"points": 42,
+						"time": 377.7303644840011,
+						"wins": 0
+					},
+					{
+						"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+						"id": 4,
+						"name": "Luna Reis",
+						"number": 39,
+						"points": 37,
+						"time": 382.0360341975356,
+						"wins": 0
+					},
+					{
+						"color": "(0.6431, 0.8392, 0.302, 1.0)",
+						"id": 5,
+						"name": "Caio Lima",
+						"number": 61,
+						"points": 36,
+						"time": 386.45123238294616,
+						"wins": 0
+					}
+				]
+			},
+			"grid": true,
+			"label": "copa-3",
+			"phase": "finish",
+			"podium": false,
+			"position": 1,
+			"records": [
+				109.59137422102012,
+				94.70546161354396,
+				94.32558206525881,
+				-1.0
+			],
+			"stage": 2
+		},
+		{
+			"assist": false,
+			"best": 89.03409337499183,
+			"championship": true,
+			"cup": {
+				"difficulty": 0,
+				"results": [
+					[
+						{
+							"color": "(1.0, 0.3765, 0.1059, 1.0)",
+							"id": 0,
+							"name": "Você",
+							"number": 27,
+							"points": 25,
+							"time": 109.59137422102012
+						},
+						{
+							"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+							"id": 1,
+							"name": "Bia Lopes",
+							"number": 12,
+							"points": 20,
+							"time": 131.74929580245484
+						},
+						{
+							"color": "(0.8314, 0.2863, 0.298, 1.0)",
+							"id": 3,
+							"name": "Theo Cruz",
+							"number": 7,
+							"points": 16,
+							"time": 134.95994005093402
+						},
+						{
+							"color": "(1.0, 0.8157, 0.2784, 1.0)",
+							"id": 2,
+							"name": "Davi Nunes",
+							"number": 84,
+							"points": 13,
+							"time": 137.87062712206628
+						},
+						{
+							"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+							"id": 4,
+							"name": "Luna Reis",
+							"number": 39,
+							"points": 11,
+							"time": 139.5703908063236
+						},
+						{
+							"color": "(0.6431, 0.8392, 0.302, 1.0)",
+							"id": 5,
+							"name": "Caio Lima",
+							"number": 61,
+							"points": 10,
+							"time": 145.02854189887347
+						}
+					],
+					[
+						{
+							"color": "(1.0, 0.3765, 0.1059, 1.0)",
+							"id": 0,
+							"name": "Você",
+							"number": 27,
+							"points": 25,
+							"time": 94.70546161354396
+						},
+						{
+							"color": "(1.0, 0.8157, 0.2784, 1.0)",
+							"id": 2,
+							"name": "Davi Nunes",
+							"number": 84,
+							"points": 20,
+							"time": 114.0180554610702
+						},
+						{
+							"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+							"id": 4,
+							"name": "Luna Reis",
+							"number": 39,
+							"points": 16,
+							"time": 119.09697242336047
+						},
+						{
+							"color": "(0.8314, 0.2863, 0.298, 1.0)",
+							"id": 3,
+							"name": "Theo Cruz",
+							"number": 7,
+							"points": 13,
+							"time": 123.11825549808553
+						},
+						{
+							"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+							"id": 1,
+							"name": "Bia Lopes",
+							"number": 12,
+							"points": 11,
+							"time": 125.84342699854774
+						},
+						{
+							"color": "(0.6431, 0.8392, 0.302, 1.0)",
+							"id": 5,
+							"name": "Caio Lima",
+							"number": 61,
+							"points": 10,
+							"time": 126.26975452716768
+						}
+					],
+					[
+						{
+							"color": "(1.0, 0.3765, 0.1059, 1.0)",
+							"id": 0,
+							"name": "Você",
+							"number": 27,
+							"points": 25,
+							"time": 94.32558206525881
+						},
+						{
+							"color": "(0.8314, 0.2863, 0.298, 1.0)",
+							"id": 3,
+							"name": "Theo Cruz",
+							"number": 7,
+							"points": 20,
+							"time": 113.02648802834396
+						},
+						{
+							"color": "(0.6431, 0.8392, 0.302, 1.0)",
+							"id": 5,
+							"name": "Caio Lima",
+							"number": 61,
+							"points": 16,
+							"time": 115.15293595690503
+						},
+						{
+							"color": "(1.0, 0.8157, 0.2784, 1.0)",
+							"id": 2,
+							"name": "Davi Nunes",
+							"number": 84,
+							"points": 13,
+							"time": 118.87888329832639
+						},
+						{
+							"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+							"id": 1,
+							"name": "Bia Lopes",
+							"number": 12,
+							"points": 11,
+							"time": 120.13764168299849
+						},
+						{
+							"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+							"id": 4,
+							"name": "Luna Reis",
+							"number": 39,
+							"points": 10,
+							"time": 123.3686709678516
+						}
+					],
+					[
+						{
+							"color": "(1.0, 0.3765, 0.1059, 1.0)",
+							"id": 0,
+							"name": "Você",
+							"number": 27,
+							"points": 25,
+							"time": 89.03409337499183
+						},
+						{
+							"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+							"id": 4,
+							"name": "Luna Reis",
+							"number": 39,
+							"points": 20,
+							"time": 107.30559765140777
+						},
+						{
+							"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+							"id": 1,
+							"name": "Bia Lopes",
+							"number": 12,
+							"points": 16,
+							"time": 111.51332626768203
+						},
+						{
+							"color": "(0.8314, 0.2863, 0.298, 1.0)",
+							"id": 3,
+							"name": "Theo Cruz",
+							"number": 7,
+							"points": 13,
+							"time": 114.90747380545885
+						},
+						{
+							"color": "(1.0, 0.8157, 0.2784, 1.0)",
+							"id": 2,
+							"name": "Davi Nunes",
+							"number": 84,
+							"points": 11,
+							"time": 116.82939666849404
+						},
+						{
+							"color": "(0.6431, 0.8392, 0.302, 1.0)",
+							"id": 5,
+							"name": "Caio Lima",
+							"number": 61,
+							"points": 10,
+							"time": 118.75731226735715
+						}
+					]
+				],
+				"round": 4,
+				"standings": [
+					{
+						"color": "(1.0, 0.3765, 0.1059, 1.0)",
+						"id": 0,
+						"name": "Você",
+						"number": 27,
+						"points": 100,
+						"time": 387.6565112748147,
+						"wins": 4
+					},
+					{
+						"color": "(0.8314, 0.2863, 0.298, 1.0)",
+						"id": 3,
+						"name": "Theo Cruz",
+						"number": 7,
+						"points": 62,
+						"time": 486.01215738282235,
+						"wins": 0
+					},
+					{
+						"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+						"id": 1,
+						"name": "Bia Lopes",
+						"number": 12,
+						"points": 58,
+						"time": 489.2436907516831,
+						"wins": 0
+					},
+					{
+						"color": "(1.0, 0.8157, 0.2784, 1.0)",
+						"id": 2,
+						"name": "Davi Nunes",
+						"number": 84,
+						"points": 57,
+						"time": 487.5969625499569,
+						"wins": 0
+					},
+					{
+						"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+						"id": 4,
+						"name": "Luna Reis",
+						"number": 39,
+						"points": 57,
+						"time": 489.3416318489434,
+						"wins": 0
+					},
+					{
+						"color": "(0.6431, 0.8392, 0.302, 1.0)",
+						"id": 5,
+						"name": "Caio Lima",
+						"number": 61,
+						"points": 46,
+						"time": 505.20854465030334,
+						"wins": 0
+					}
+				]
+			},
+			"grid": true,
+			"label": "copa-4",
+			"phase": "finish",
+			"podium": true,
+			"position": 1,
+			"records": [
+				109.59137422102012,
+				94.70546161354396,
+				94.32558206525881,
+				89.03409337499183
+			],
+			"stage": 3
+		},
+		{
+			"assist": false,
+			"best": 109.59137422102012,
+			"championship": false,
+			"cup": {
+				"difficulty": 0,
+				"results": [
+					[
+						{
+							"color": "(1.0, 0.3765, 0.1059, 1.0)",
+							"id": 0,
+							"name": "Você",
+							"number": 27,
+							"points": 25,
+							"time": 109.59137422102012
+						},
+						{
+							"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+							"id": 1,
+							"name": "Bia Lopes",
+							"number": 12,
+							"points": 20,
+							"time": 131.74929580245484
+						},
+						{
+							"color": "(0.8314, 0.2863, 0.298, 1.0)",
+							"id": 3,
+							"name": "Theo Cruz",
+							"number": 7,
+							"points": 16,
+							"time": 134.95994005093402
+						},
+						{
+							"color": "(1.0, 0.8157, 0.2784, 1.0)",
+							"id": 2,
+							"name": "Davi Nunes",
+							"number": 84,
+							"points": 13,
+							"time": 137.87062712206628
+						},
+						{
+							"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+							"id": 4,
+							"name": "Luna Reis",
+							"number": 39,
+							"points": 11,
+							"time": 139.5703908063236
+						},
+						{
+							"color": "(0.6431, 0.8392, 0.302, 1.0)",
+							"id": 5,
+							"name": "Caio Lima",
+							"number": 61,
+							"points": 10,
+							"time": 145.02854189887347
+						}
+					],
+					[
+						{
+							"color": "(1.0, 0.3765, 0.1059, 1.0)",
+							"id": 0,
+							"name": "Você",
+							"number": 27,
+							"points": 25,
+							"time": 94.70546161354396
+						},
+						{
+							"color": "(1.0, 0.8157, 0.2784, 1.0)",
+							"id": 2,
+							"name": "Davi Nunes",
+							"number": 84,
+							"points": 20,
+							"time": 114.0180554610702
+						},
+						{
+							"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+							"id": 4,
+							"name": "Luna Reis",
+							"number": 39,
+							"points": 16,
+							"time": 119.09697242336048
+						},
+						{
+							"color": "(0.8314, 0.2863, 0.298, 1.0)",
+							"id": 3,
+							"name": "Theo Cruz",
+							"number": 7,
+							"points": 13,
+							"time": 123.11825549808552
+						},
+						{
+							"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+							"id": 1,
+							"name": "Bia Lopes",
+							"number": 12,
+							"points": 11,
+							"time": 125.84342699854774
+						},
+						{
+							"color": "(0.6431, 0.8392, 0.302, 1.0)",
+							"id": 5,
+							"name": "Caio Lima",
+							"number": 61,
+							"points": 10,
+							"time": 126.26975452716768
+						}
+					],
+					[
+						{
+							"color": "(1.0, 0.3765, 0.1059, 1.0)",
+							"id": 0,
+							"name": "Você",
+							"number": 27,
+							"points": 25,
+							"time": 94.3255820652588
+						},
+						{
+							"color": "(0.8314, 0.2863, 0.298, 1.0)",
+							"id": 3,
+							"name": "Theo Cruz",
+							"number": 7,
+							"points": 20,
+							"time": 113.02648802834396
+						},
+						{
+							"color": "(0.6431, 0.8392, 0.302, 1.0)",
+							"id": 5,
+							"name": "Caio Lima",
+							"number": 61,
+							"points": 16,
+							"time": 115.15293595690504
+						},
+						{
+							"color": "(1.0, 0.8157, 0.2784, 1.0)",
+							"id": 2,
+							"name": "Davi Nunes",
+							"number": 84,
+							"points": 13,
+							"time": 118.8788832983264
+						},
+						{
+							"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+							"id": 1,
+							"name": "Bia Lopes",
+							"number": 12,
+							"points": 11,
+							"time": 120.13764168299848
+						},
+						{
+							"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+							"id": 4,
+							"name": "Luna Reis",
+							"number": 39,
+							"points": 10,
+							"time": 123.3686709678516
+						}
+					],
+					[
+						{
+							"color": "(1.0, 0.3765, 0.1059, 1.0)",
+							"id": 0,
+							"name": "Você",
+							"number": 27,
+							"points": 25,
+							"time": 89.03409337499183
+						},
+						{
+							"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+							"id": 4,
+							"name": "Luna Reis",
+							"number": 39,
+							"points": 20,
+							"time": 107.30559765140777
+						},
+						{
+							"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+							"id": 1,
+							"name": "Bia Lopes",
+							"number": 12,
+							"points": 16,
+							"time": 111.51332626768205
+						},
+						{
+							"color": "(0.8314, 0.2863, 0.298, 1.0)",
+							"id": 3,
+							"name": "Theo Cruz",
+							"number": 7,
+							"points": 13,
+							"time": 114.90747380545884
+						},
+						{
+							"color": "(1.0, 0.8157, 0.2784, 1.0)",
+							"id": 2,
+							"name": "Davi Nunes",
+							"number": 84,
+							"points": 11,
+							"time": 116.82939666849404
+						},
+						{
+							"color": "(0.6431, 0.8392, 0.302, 1.0)",
+							"id": 5,
+							"name": "Caio Lima",
+							"number": 61,
+							"points": 10,
+							"time": 118.75731226735716
+						}
+					]
+				],
+				"round": 4,
+				"standings": [
+					{
+						"color": "(1.0, 0.3765, 0.1059, 1.0)",
+						"id": 0,
+						"name": "Você",
+						"number": 27,
+						"points": 100,
+						"time": 387.6565112748147,
+						"wins": 4
+					},
+					{
+						"color": "(0.8314, 0.2863, 0.298, 1.0)",
+						"id": 3,
+						"name": "Theo Cruz",
+						"number": 7,
+						"points": 62,
+						"time": 486.01215738282235,
+						"wins": 0
+					},
+					{
+						"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+						"id": 1,
+						"name": "Bia Lopes",
+						"number": 12,
+						"points": 58,
+						"time": 489.2436907516831,
+						"wins": 0
+					},
+					{
+						"color": "(1.0, 0.8157, 0.2784, 1.0)",
+						"id": 2,
+						"name": "Davi Nunes",
+						"number": 84,
+						"points": 57,
+						"time": 487.5969625499569,
+						"wins": 0
+					},
+					{
+						"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+						"id": 4,
+						"name": "Luna Reis",
+						"number": 39,
+						"points": 57,
+						"time": 489.3416318489434,
+						"wins": 0
+					},
+					{
+						"color": "(0.6431, 0.8392, 0.302, 1.0)",
+						"id": 5,
+						"name": "Caio Lima",
+						"number": 61,
+						"points": 46,
+						"time": 505.20854465030334,
+						"wins": 0
+					}
+				]
+			},
+			"grid": false,
+			"label": "retomar-final",
+			"phase": "menu",
+			"podium": false,
+			"position": 1,
+			"records": [
+				109.59137422102012,
+				94.70546161354396,
+				94.3255820652588,
+				89.03409337499183
+			],
+			"stage": 0
+		},
+		{
+			"assist": false,
+			"best": 89.03409337499183,
+			"championship": true,
+			"cup": {
+				"difficulty": 0,
+				"results": [
+					[
+						{
+							"color": "(1.0, 0.3765, 0.1059, 1.0)",
+							"id": 0,
+							"name": "Você",
+							"number": 27,
+							"points": 25,
+							"time": 109.59137422102012
+						},
+						{
+							"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+							"id": 1,
+							"name": "Bia Lopes",
+							"number": 12,
+							"points": 20,
+							"time": 131.74929580245484
+						},
+						{
+							"color": "(0.8314, 0.2863, 0.298, 1.0)",
+							"id": 3,
+							"name": "Theo Cruz",
+							"number": 7,
+							"points": 16,
+							"time": 134.95994005093402
+						},
+						{
+							"color": "(1.0, 0.8157, 0.2784, 1.0)",
+							"id": 2,
+							"name": "Davi Nunes",
+							"number": 84,
+							"points": 13,
+							"time": 137.87062712206628
+						},
+						{
+							"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+							"id": 4,
+							"name": "Luna Reis",
+							"number": 39,
+							"points": 11,
+							"time": 139.5703908063236
+						},
+						{
+							"color": "(0.6431, 0.8392, 0.302, 1.0)",
+							"id": 5,
+							"name": "Caio Lima",
+							"number": 61,
+							"points": 10,
+							"time": 145.02854189887347
+						}
+					],
+					[
+						{
+							"color": "(1.0, 0.3765, 0.1059, 1.0)",
+							"id": 0,
+							"name": "Você",
+							"number": 27,
+							"points": 25,
+							"time": 94.70546161354396
+						},
+						{
+							"color": "(1.0, 0.8157, 0.2784, 1.0)",
+							"id": 2,
+							"name": "Davi Nunes",
+							"number": 84,
+							"points": 20,
+							"time": 114.0180554610702
+						},
+						{
+							"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+							"id": 4,
+							"name": "Luna Reis",
+							"number": 39,
+							"points": 16,
+							"time": 119.09697242336048
+						},
+						{
+							"color": "(0.8314, 0.2863, 0.298, 1.0)",
+							"id": 3,
+							"name": "Theo Cruz",
+							"number": 7,
+							"points": 13,
+							"time": 123.11825549808552
+						},
+						{
+							"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+							"id": 1,
+							"name": "Bia Lopes",
+							"number": 12,
+							"points": 11,
+							"time": 125.84342699854774
+						},
+						{
+							"color": "(0.6431, 0.8392, 0.302, 1.0)",
+							"id": 5,
+							"name": "Caio Lima",
+							"number": 61,
+							"points": 10,
+							"time": 126.26975452716768
+						}
+					],
+					[
+						{
+							"color": "(1.0, 0.3765, 0.1059, 1.0)",
+							"id": 0,
+							"name": "Você",
+							"number": 27,
+							"points": 25,
+							"time": 94.3255820652588
+						},
+						{
+							"color": "(0.8314, 0.2863, 0.298, 1.0)",
+							"id": 3,
+							"name": "Theo Cruz",
+							"number": 7,
+							"points": 20,
+							"time": 113.02648802834396
+						},
+						{
+							"color": "(0.6431, 0.8392, 0.302, 1.0)",
+							"id": 5,
+							"name": "Caio Lima",
+							"number": 61,
+							"points": 16,
+							"time": 115.15293595690504
+						},
+						{
+							"color": "(1.0, 0.8157, 0.2784, 1.0)",
+							"id": 2,
+							"name": "Davi Nunes",
+							"number": 84,
+							"points": 13,
+							"time": 118.8788832983264
+						},
+						{
+							"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+							"id": 1,
+							"name": "Bia Lopes",
+							"number": 12,
+							"points": 11,
+							"time": 120.13764168299848
+						},
+						{
+							"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+							"id": 4,
+							"name": "Luna Reis",
+							"number": 39,
+							"points": 10,
+							"time": 123.3686709678516
+						}
+					],
+					[
+						{
+							"color": "(1.0, 0.3765, 0.1059, 1.0)",
+							"id": 0,
+							"name": "Você",
+							"number": 27,
+							"points": 25,
+							"time": 89.03409337499183
+						},
+						{
+							"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+							"id": 4,
+							"name": "Luna Reis",
+							"number": 39,
+							"points": 20,
+							"time": 107.30559765140777
+						},
+						{
+							"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+							"id": 1,
+							"name": "Bia Lopes",
+							"number": 12,
+							"points": 16,
+							"time": 111.51332626768205
+						},
+						{
+							"color": "(0.8314, 0.2863, 0.298, 1.0)",
+							"id": 3,
+							"name": "Theo Cruz",
+							"number": 7,
+							"points": 13,
+							"time": 114.90747380545884
+						},
+						{
+							"color": "(1.0, 0.8157, 0.2784, 1.0)",
+							"id": 2,
+							"name": "Davi Nunes",
+							"number": 84,
+							"points": 11,
+							"time": 116.82939666849404
+						},
+						{
+							"color": "(0.6431, 0.8392, 0.302, 1.0)",
+							"id": 5,
+							"name": "Caio Lima",
+							"number": 61,
+							"points": 10,
+							"time": 118.75731226735716
+						}
+					]
+				],
+				"round": 4,
+				"standings": [
+					{
+						"color": "(1.0, 0.3765, 0.1059, 1.0)",
+						"id": 0,
+						"name": "Você",
+						"number": 27,
+						"points": 100,
+						"time": 387.6565112748147,
+						"wins": 4
+					},
+					{
+						"color": "(0.8314, 0.2863, 0.298, 1.0)",
+						"id": 3,
+						"name": "Theo Cruz",
+						"number": 7,
+						"points": 62,
+						"time": 486.01215738282235,
+						"wins": 0
+					},
+					{
+						"color": "(0.1529, 0.8039, 0.7804, 1.0)",
+						"id": 1,
+						"name": "Bia Lopes",
+						"number": 12,
+						"points": 58,
+						"time": 489.2436907516831,
+						"wins": 0
+					},
+					{
+						"color": "(1.0, 0.8157, 0.2784, 1.0)",
+						"id": 2,
+						"name": "Davi Nunes",
+						"number": 84,
+						"points": 57,
+						"time": 487.5969625499569,
+						"wins": 0
+					},
+					{
+						"color": "(0.3098, 0.5451, 0.9294, 1.0)",
+						"id": 4,
+						"name": "Luna Reis",
+						"number": 39,
+						"points": 57,
+						"time": 489.3416318489434,
+						"wins": 0
+					},
+					{
+						"color": "(0.6431, 0.8392, 0.302, 1.0)",
+						"id": 5,
+						"name": "Caio Lima",
+						"number": 61,
+						"points": 46,
+						"time": 505.20854465030334,
+						"wins": 0
+					}
+				]
+			},
+			"grid": true,
+			"label": "rever-podio",
+			"phase": "finish",
+			"podium": true,
+			"position": 1,
+			"records": [
+				109.59137422102012,
+				94.70546161354396,
+				94.3255820652588,
+				89.03409337499183
+			],
+			"stage": 3
+		}
+	],
+	"startedUtc": "2026-12-29T02:59:13",
+	"status": "passed",
+	"suite": "cup",
+	"testProfile": true,
+	"timingEnabled": false,
+	"viewport": [
+		64,
+		64
+	]
+}

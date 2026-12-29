@@ -1,0 +1,417 @@
+{
+  "engine": "4.7.2-stable (official)",
+  "method": "Sondagem vertical contra triângulos reais do terreno. Vãos com 29 colunas e 21 raios por coluna. Fitas com 7 amostras por segmento. Verificação estática, sem animação de vento ou colisão contínua.",
+  "stages": [
+    {
+      "assets": {
+        "tripo_fern": {
+          "checked_vertices": 277134,
+          "encroachments": 0,
+          "hidden": 0,
+          "highest_base_m": -0.0572929382324219,
+          "min_road_margin_m": 2.945716381073,
+          "objects": 221,
+          "suspended": 0,
+          "total_vertices": 277134
+        },
+        "tripo_gate": {
+          "checked_vertices": 57936,
+          "encroachments": 0,
+          "hidden": 0,
+          "highest_base_m": -0.399432182312012,
+          "min_road_margin_m": 0.589726686477661,
+          "objects": 12,
+          "suspended": 0,
+          "total_vertices": 57936
+        },
+        "tripo_log": {
+          "checked_vertices": 286600,
+          "encroachments": 0,
+          "hidden": 0,
+          "highest_base_m": -0.187381744384766,
+          "min_road_margin_m": 2.46537232398987,
+          "objects": 100,
+          "suspended": 0,
+          "total_vertices": 286600
+        },
+        "tripo_rock": {
+          "checked_vertices": 831626,
+          "encroachments": 0,
+          "hidden": 0,
+          "highest_base_m": -0.157901287078857,
+          "min_road_margin_m": 2.63056564331055,
+          "objects": 326,
+          "suspended": 0,
+          "total_vertices": 831626
+        }
+      },
+      "length": 1800,
+      "measurements": {
+        "finish": 48,
+        "flags": 60,
+        "highest_post_base_m": -0.249939918518066,
+        "lowest_clearance_m": 4.80196475982666,
+        "posts": 720,
+        "ribbon_max_m": 0.929701805114746,
+        "ribbon_min_m": 0.312108993530273,
+        "ribbon_pieces": 2160,
+        "road_contacts": 0,
+        "road_samples": 89284,
+        "tree_intrusions": 0,
+        "tree_margin_m": 1.25286316871643,
+        "tree_margin_samples": 50642,
+        "trees_and_bales": 476,
+        "view_samples": 5400
+      },
+      "openings": [
+        {
+          "center_7m_height_m": 6.77505779266357,
+          "checkpoint_m": 0.0,
+          "columns": 29,
+          "min_height_m": 6.77450561523438,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 5.52487182617188,
+          "checkpoint_m": 150.0,
+          "columns": 29,
+          "min_height_m": 4.82601928710938,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 5.30489349365234,
+          "checkpoint_m": 284.0,
+          "columns": 29,
+          "min_height_m": 4.83057403564453,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 5.53323554992676,
+          "checkpoint_m": 441.0,
+          "columns": 29,
+          "min_height_m": 4.9158821105957,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 5.87888336181641,
+          "checkpoint_m": 562.0,
+          "columns": 29,
+          "min_height_m": 4.93220520019531,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 5.85005950927734,
+          "checkpoint_m": 690.0,
+          "columns": 29,
+          "min_height_m": 4.94870948791504,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 5.9117317199707,
+          "checkpoint_m": 834.0,
+          "columns": 29,
+          "min_height_m": 4.90542507171631,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 5.47021389007568,
+          "checkpoint_m": 958.0,
+          "columns": 29,
+          "min_height_m": 4.80196475982666,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 5.59053611755371,
+          "checkpoint_m": 1093.0,
+          "columns": 29,
+          "min_height_m": 4.96514225006104,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 4.8968448638916,
+          "checkpoint_m": 1274.0,
+          "columns": 29,
+          "min_height_m": 4.89076995849609,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 5.11505126953125,
+          "checkpoint_m": 1425.0,
+          "columns": 29,
+          "min_height_m": 4.8617057800293,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 5.18735122680664,
+          "checkpoint_m": 1594.0,
+          "columns": 29,
+          "min_height_m": 5.00307083129883,
+          "rays": 609
+        }
+      ],
+      "stage": 1
+    },
+    {
+      "assets": {
+        "tripo_fern": {
+          "checked_vertices": 771210,
+          "encroachments": 0,
+          "hidden": 0,
+          "highest_base_m": -0.0563321113586426,
+          "min_road_margin_m": 2.96888661384583,
+          "objects": 615,
+          "suspended": 0,
+          "total_vertices": 771210
+        },
+        "tripo_gate": {
+          "checked_vertices": 57936,
+          "encroachments": 0,
+          "hidden": 0,
+          "highest_base_m": -0.384745597839355,
+          "min_road_margin_m": 0.594140410423279,
+          "objects": 12,
+          "suspended": 0,
+          "total_vertices": 57936
+        },
+        "tripo_log": {
+          "checked_vertices": 260806,
+          "encroachments": 0,
+          "hidden": 0,
+          "highest_base_m": -0.246196269989014,
+          "min_road_margin_m": 2.76689434051514,
+          "objects": 91,
+          "suspended": 0,
+          "total_vertices": 260806
+        },
+        "tripo_rock": {
+          "checked_vertices": 612240,
+          "encroachments": 0,
+          "hidden": 0,
+          "highest_base_m": -0.129519462585449,
+          "min_road_margin_m": 2.74856281280518,
+          "objects": 240,
+          "suspended": 0,
+          "total_vertices": 612240
+        }
+      },
+      "length": 2200,
+      "measurements": {
+        "finish": 48,
+        "flags": 60,
+        "highest_post_base_m": -0.249948501586914,
+        "lowest_clearance_m": 4.76542329788208,
+        "posts": 880,
+        "ribbon_max_m": 0.892164707183838,
+        "ribbon_min_m": 0.439586162567139,
+        "ribbon_pieces": 2640,
+        "road_contacts": 0,
+        "road_samples": 114426,
+        "tree_intrusions": 0,
+        "tree_margin_m": 1.31795370578766,
+        "tree_margin_samples": 108980,
+        "trees_and_bales": 424,
+        "view_samples": 6600
+      },
+      "openings": [
+        {
+          "center_7m_height_m": 6.76549339294434,
+          "checkpoint_m": 0.0,
+          "columns": 29,
+          "min_height_m": 6.76493072509766,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 4.76542329788208,
+          "checkpoint_m": 182.0,
+          "columns": 29,
+          "min_height_m": 4.76542329788208,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 5.40003204345703,
+          "checkpoint_m": 357.0,
+          "columns": 29,
+          "min_height_m": 4.86759185791016,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 5.23622894287109,
+          "checkpoint_m": 549.0,
+          "columns": 29,
+          "min_height_m": 4.80949211120605,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 4.85869026184082,
+          "checkpoint_m": 775.0,
+          "columns": 29,
+          "min_height_m": 4.84328937530518,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 5.22405052185059,
+          "checkpoint_m": 958.0,
+          "columns": 29,
+          "min_height_m": 4.87939262390137,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 5.21296310424805,
+          "checkpoint_m": 1126.0,
+          "columns": 29,
+          "min_height_m": 4.81162071228027,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 5.4667797088623,
+          "checkpoint_m": 1325.0,
+          "columns": 29,
+          "min_height_m": 4.8192024230957,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 4.9124698638916,
+          "checkpoint_m": 1530.0,
+          "columns": 29,
+          "min_height_m": 4.86915397644043,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 5.39177894592285,
+          "checkpoint_m": 1690.0,
+          "columns": 29,
+          "min_height_m": 4.86441802978516,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 4.87842464447021,
+          "checkpoint_m": 1823.0,
+          "columns": 29,
+          "min_height_m": 4.80523109436035,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 5.24937152862549,
+          "checkpoint_m": 1973.0,
+          "columns": 29,
+          "min_height_m": 4.85994529724121,
+          "rays": 609
+        }
+      ],
+      "stage": 2
+    },
+    {
+      "assets": {
+        "tripo_gate": {
+          "checked_vertices": 57936,
+          "encroachments": 0,
+          "hidden": 0,
+          "highest_base_m": -0.378264427185059,
+          "min_road_margin_m": 0.591819882392883,
+          "objects": 12,
+          "suspended": 0,
+          "total_vertices": 57936
+        }
+      },
+      "length": 1400,
+      "measurements": {
+        "finish": 48,
+        "flags": 60,
+        "highest_post_base_m": -0.249949932098389,
+        "lowest_clearance_m": 4.77065420150757,
+        "posts": 560,
+        "ribbon_max_m": 1.0050585269928,
+        "ribbon_min_m": 0.298302412033081,
+        "ribbon_pieces": 1680,
+        "view_samples": 4200
+      },
+      "openings": [
+        {
+          "center_7m_height_m": 6.76474714279175,
+          "checkpoint_m": 0.0,
+          "columns": 29,
+          "min_height_m": 6.76419258117676,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 4.77342653274536,
+          "checkpoint_m": 141.0,
+          "columns": 29,
+          "min_height_m": 4.77342653274536,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 4.8277850151062,
+          "checkpoint_m": 238.0,
+          "columns": 29,
+          "min_height_m": 4.81969118118286,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 6.77064037322998,
+          "checkpoint_m": 342.0,
+          "columns": 29,
+          "min_height_m": 6.77064037322998,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 5.89090442657471,
+          "checkpoint_m": 459.0,
+          "columns": 29,
+          "min_height_m": 4.78342723846436,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 6.76841592788696,
+          "checkpoint_m": 569.0,
+          "columns": 29,
+          "min_height_m": 6.76841592788696,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 5.983069896698,
+          "checkpoint_m": 657.0,
+          "columns": 29,
+          "min_height_m": 4.80266237258911,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 7.16002082824707,
+          "checkpoint_m": 766.0,
+          "columns": 29,
+          "min_height_m": 6.97996425628662,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 5.97687005996704,
+          "checkpoint_m": 854.0,
+          "columns": 29,
+          "min_height_m": 4.78989124298096,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 5.98229837417603,
+          "checkpoint_m": 981.0,
+          "columns": 29,
+          "min_height_m": 4.82630252838135,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 5.96603488922119,
+          "checkpoint_m": 1112.0,
+          "columns": 29,
+          "min_height_m": 4.79038047790527,
+          "rays": 609
+        },
+        {
+          "center_7m_height_m": 4.77436828613281,
+          "checkpoint_m": 1273.0,
+          "columns": 29,
+          "min_height_m": 4.77065420150757,
+          "rays": 609
+        }
+      ],
+      "stage": 3
+    }
+  ]
+}

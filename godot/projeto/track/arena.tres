@@ -1,0 +1,30 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://track/dry.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://textures/copa/dirt_Diffuse.jpg" id="dirt"]
+[ext_resource type="Texture2D" path="res://textures/copa/dirt_nor_gl.jpg" id="dirt_n"]
+[ext_resource type="Texture2D" path="res://textures/copa/dirt_arm.jpg" id="dirt_arm"]
+[ext_resource type="Texture2D" path="res://textures/copa/dry_ground_rocks_Diffuse.jpg" id="grit"]
+[ext_resource type="Texture2D" path="res://textures/copa/dry_ground_rocks_nor_gl.jpg" id="grit_n"]
+[ext_resource type="Texture2D" path="res://textures/copa/quarry_wall_Diffuse.jpg" id="verge"]
+[ext_resource type="Texture2D" path="res://textures/copa/quarry_wall_nor_gl.jpg" id="verge_n"]
+[ext_resource type="Texture2D" path="res://textures/muddy_tracks_Diffuse.jpg" id="tracks"]
+[ext_resource type="Texture2D" path="res://textures/muddy_tracks_nor_gl.jpg" id="tracks_n"]
+
+[resource]
+resource_name = "ArenaDaPedreira"
+shader = ExtResource("1")
+shader_parameter/stage = 3
+shader_parameter/base_tint = Vector3(1.36, 1.1, 0.96)
+shader_parameter/edge_tint = Vector3(1.08, 0.99, 0.93)
+shader_parameter/grit_tint = Vector3(0.76, 0.79, 0.76)
+shader_parameter/soil_light = 1.0
+shader_parameter/dirt = ExtResource("dirt")
+shader_parameter/dirt_n = ExtResource("dirt_n")
+shader_parameter/dirt_arm = ExtResource("dirt_arm")
+shader_parameter/grit = ExtResource("grit")
+shader_parameter/grit_n = ExtResource("grit_n")
+shader_parameter/verge = ExtResource("verge")
+shader_parameter/verge_n = ExtResource("verge_n")
+shader_parameter/tracks = ExtResource("tracks")
+shader_parameter/tracks_n = ExtResource("tracks_n")

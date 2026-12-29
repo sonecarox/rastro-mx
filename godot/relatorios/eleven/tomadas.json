@@ -1,0 +1,91 @@
+[
+  {
+    "stage": 0,
+    "movieFrames": 7910,
+    "gameplayFrames": 6895,
+    "firstStart": 537,
+    "finish": 7432,
+    "events": {
+      "count": 3,
+      "finish": 1,
+      "gate": 11,
+      "gear": 21,
+      "go": 1,
+      "landing": 14,
+      "splash": 9,
+      "thump": 35
+    },
+    "sameTelemetry": true,
+    "timelineSha256Before": "3cf1b63b72b7276ceb1b5eb49ffd9ef3aa0a49f7c827ee36c2bd8c910259cf60",
+    "timelineSha256After": "3cf1b63b72b7276ceb1b5eb49ffd9ef3aa0a49f7c827ee36c2bd8c910259cf60",
+    "fxSha256": "fd62de3852488ab1357e54e1bed89d0c4cb9789da3fe957c9ad7a3b7343e88b0",
+    "sampleCount": 6328000,
+    "peakDbfs": -7.852
+  },
+  {
+    "stage": 1,
+    "movieFrames": 6767,
+    "gameplayFrames": 5924,
+    "firstStart": 365,
+    "finish": 6289,
+    "events": {
+      "count": 3,
+      "finish": 1,
+      "gate": 11,
+      "gear": 15,
+      "go": 1,
+      "landing": 14,
+      "thump": 29
+    },
+    "sameTelemetry": true,
+    "timelineSha256Before": "9e49edc2bcdd5e81972de8e52a6b8b1793378727bff3545ca59854ec5b1596b7",
+    "timelineSha256After": "9e49edc2bcdd5e81972de8e52a6b8b1793378727bff3545ca59854ec5b1596b7",
+    "fxSha256": "75c050c096e3ddafb7c306c44734212777414a723feb424c898809ad7e53aada",
+    "sampleCount": 5413600,
+    "peakDbfs": -8.074
+  },
+  {
+    "stage": 2,
+    "movieFrames": 6779,
+    "gameplayFrames": 5936,
+    "firstStart": 365,
+    "finish": 6301,
+    "events": {
+      "count": 3,
+      "finish": 1,
+      "gate": 11,
+      "gear": 9,
+      "go": 1,
+      "landing": 14,
+      "thump": 23
+    },
+    "sameTelemetry": true,
+    "timelineSha256Before": "32ef1bfb4c4f01ab9db03be5f83fccd3e554d3af3d72b135ff995f3268f100b7",
+    "timelineSha256After": "32ef1bfb4c4f01ab9db03be5f83fccd3e554d3af3d72b135ff995f3268f100b7",
+    "fxSha256": "9ec28fb009a7d667fed987e0f4f6aa17b2d4156bcd0ef0a3903e210797b855ef",
+    "sampleCount": 5423200,
+    "peakDbfs": -8.177
+  },
+  {
+    "stage": 3,
+    "movieFrames": 7010,
+    "gameplayFrames": 5490,
+    "firstStart": 365,
+    "finish": 5855,
+    "events": {
+      "count": 3,
+      "finish": 1,
+      "gate": 11,
+      "gear": 3,
+      "go": 1,
+      "landing": 19,
+      "thump": 22
+    },
+    "sameTelemetry": true,
+    "timelineSha256Before": "8cdb9cbae178409b352ce00799a7bcbc6a5a4f85b59789e80daafa4b13f87db4",
+    "timelineSha256After": "8cdb9cbae178409b352ce00799a7bcbc6a5a4f85b59789e80daafa4b13f87db4",
+    "fxSha256": "ad4692a9d53db06934811a886ef2afb5aa11cfd1513e9ed20d4bee8c4841a8b5",
+    "sampleCount": 5608000,
+    "peakDbfs": -8.001
+  }
+]

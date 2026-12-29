@@ -1,0 +1,62 @@
+RASTRO MX
+Serra da Neblina · Contrarrelógio de 2 km
+
+COMO JOGAR
+
+1. Extraia a pasta inteira antes de abrir o jogo.
+2. Use o Node.js LTS 22.12 ou mais recente, disponível em https://nodejs.org/
+3. No Windows, execute Jogar.cmd e mantenha o terminal aberto.
+   No macOS ou Linux, abra o terminal nesta pasta e rode node tools/serve.mjs
+4. Selecione Largar ou pressione Enter. Depois da contagem, acelere com W.
+
+Jogo                  http://127.0.0.1:6273/
+Comparação 3D         http://127.0.0.1:6273/?mode=compare
+
+Se a porta estiver ocupada, use o endereço que o atalho mostrar no terminal.
+Para encerrar o servidor, pressione Ctrl+C. O jogo carrega por HTTP local.
+Abrir dist/index.html diretamente pelo explorador não carrega os modelos.
+Use um navegador para computador com WebGL 2 e aceleração gráfica ativa.
+O jogo inclui os modelos e o som. Não exige login, internet ou créditos.
+
+ÁUDIO
+
+Clique na página ou use o teclado para o navegador liberar o áudio.
+Em Ajustes, os volumes de Música e Efeitos são independentes. Para ouvir
+só a moto, a chuva e a pista, leve Música a 0%. M silencia os dois.
+No comparador, use o controle no alto da página para ajustar a trilha.
+O navegador guarda os níveis e a preferência de som para este endereço.
+
+Serra da Neblina foi criada com ElevenLabs Music v2.5 via Higgsfield.
+A edição web usa 24 efeitos da ElevenLabs Sound Effects v3. A moto
+responde à rotação, ao acelerador, à marcha e ao contato com o piso.
+A Copa com quatro circuitos fica na edição para Windows do Godot.
+
+TECLADO
+
+W ou ↑        Acelerar
+S ou ↓        Frear
+A e D ou ← →  Virar
+Espaço        Acionar o freio traseiro e derrapar
+R             Retornar ao posto sem zerar o tempo
+T             Reiniciar a corrida
+B             Alternar entre Blocos e Combo
+P ou Esc      Pausar ou continuar
+M             Ligar ou silenciar o som
+
+CONTROLE
+
+Use o analógico esquerdo, RT/R2 para acelerar e LT/L2 para frear.
+A/× inicia a prova e funciona como freio traseiro durante a pilotagem.
+X/□ volta ao posto, Y/△ troca os modelos e Start pausa ou continua.
+Back/Select reinicia a tentativa. As marchas mudam automaticamente.
+
+DICAS
+
+Siga a seta, cruze os 12 arcos na ordem e freie antes das curvas fechadas.
+Ajustes permite mudar a qualidade gráfica. O ícone de camadas abre a lista
+dos modelos usados. O recorde fica salvo no navegador para o mesmo endereço.
+
+Em Comparar Astra e Tripo, arraste qualquer moto ou gire a roda do mouse.
+O botão Malha mostra a geometria e a Ficha técnica explica as medições.
+
+Os avisos de licença estão em dist/licenses/creditos.txt.

@@ -1,0 +1,53 @@
+{
+  "reference": {
+    "source": "OpenAI ImageGen",
+    "costUSD": null,
+    "url": "./comparison/reference.png",
+    "prompt": "./comparison/prompt.txt",
+    "imageSHA256": "54887129e9f3571ce90cf6b9ba30a50606a3737bc13075c1f5d0b20ffd6a484d",
+    "promptSHA256": "a851b077647f9fa1be2e0fb1b2dc30ab45ad7c2764260d252fffb869d1b82982"
+  },
+  "tripo": {
+    "model": "Nexus-v2.0-20260801",
+    "available": true,
+    "credits": 155,
+    "elapsedMs": 204782,
+    "costUSD": null,
+    "generationMs": 72819,
+    "segmentationMs": 131963,
+    "exportMs": 9174,
+    "rawTriangles": 57683,
+    "segmentationVersion": "v2.0-20260430",
+    "url": "./assets/tripo/bike.glb",
+    "triangles": 57669,
+    "bytes": 4072804,
+    "sha256": "8a791d006cbcbd95cba23ad062daf7c05cce32f9aab9f69ebb8783857494b56c",
+    "notes": "A moto de jogo usa o GLB segmentado do P2. O MCP aceitou a imagem original. A operação por imagem não aceita um segundo campo com a descrição. A versão nativa usou também o texto."
+  },
+  "native": {
+    "model": "Astra 6.3",
+    "available": true,
+    "url": "./assets/astra-control/bike.glb",
+    "credits": 0,
+    "costUSD": null,
+    "elapsedMs": 470.80000000447035,
+    "developmentMs": 414791,
+    "reviewedBuildMs": 790337,
+    "buildMs": 410.70000000298023,
+    "exportMs": 60.100000001490116,
+    "triangles": 93830,
+    "bytes": 4152228,
+    "sha256": "f839292eeb8ce68e22029a650cdcbc222cb8dd3e105aa46efe5e4df345dbed80",
+    "notes": "Controle independente em Three.js. O tempo mede a construção e a exportação do GLB. A criação do código é medida separadamente. A sessão não fornece custo em moeda nem confirma a variante exata do modelo de linguagem."
+  },
+  "totalCredits": 755,
+  "tripoAssets": [
+    "bike",
+    "glove",
+    "pine",
+    "fern",
+    "rock",
+    "log",
+    "gate"
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "round": "02",
+  "suites": {
+    "routes": {
+      "reportSHA256": "04be41811aa823ab6958ed0a0a8e5fea788d3dbf72dbf8bc62d5a9d459bf3e6b",
+      "checks": 52,
+      "photos": 0,
+      "races": 0,
+      "sectors": 0,
+      "distanceM": 0,
+      "gridRaces": 0,
+      "sampledFrames": 0,
+      "rankComparisons": 0
+    },
+    "rules": {
+      "reportSHA256": "664682b3678cf7bc0a9e62024aff7e744d7483f316af1df3a2323b94598c8a10",
+      "checks": 29,
+      "photos": 0,
+      "races": 0,
+      "sectors": 0,
+      "distanceM": 0,
+      "gridRaces": 0,
+      "sampledFrames": 0,
+      "rankComparisons": 0
+    },
+    "cup": {
+      "reportSHA256": "fec460773424f272c966e5236d26e243753f9e8a9fa52e13a33d940088715d24",
+      "checks": 287,
+      "photos": 0,
+      "races": 4,
+      "sectors": 48,
+      "distanceM": 7400.0,
+      "gridRaces": 4,
+      "sampledFrames": 7755,
+      "rankComparisons": 7482
+    },
+    "modes": {
+      "reportSHA256": "44513f882b2f13d13db72144f9bb151547907d77c8bc710b3fd6839316d27724",
+      "checks": 231,
+      "photos": 0,
+      "races": 6,
+      "sectors": 72,
+      "distanceM": 11600.0,
+      "gridRaces": 2,
+      "sampledFrames": 11876,
+      "rankComparisons": 3515
+    },
+    "solo": {
+      "reportSHA256": "96c93a5e2bea46e40bb0b8eaa26e2a2c1a21f911445d98ec39532b0c7ec5d171",
+      "checks": 120,
+      "photos": 0,
+      "races": 1,
+      "sectors": 12,
+      "distanceM": 2000,
+      "gridRaces": 0,
+      "sampledFrames": 0,
+      "rankComparisons": 0
+    },
+    "ui": {
+      "reportSHA256": "a2102630eb0506ff2cf8c4f3531dca3d7ed5d2f5758e4452e7e131f94ba90d45",
+      "checks": 223,
+      "photos": 0,
+      "races": 1,
+      "sectors": 12,
+      "distanceM": 2000.0,
+      "gridRaces": 1,
+      "sampledFrames": 2192,
+      "rankComparisons": 2115
+    },
+    "menus": {
+      "reportSHA256": "a28b155f8917b5178ef319ee85261b44bcac7d636b996af1130f13ce02b4f9d3",
+      "checks": 269,
+      "photos": 21,
+      "races": 1,
+      "sectors": 12,
+      "distanceM": 2000.0,
+      "gridRaces": 1,
+      "sampledFrames": 1644,
+      "rankComparisons": 1586
+    },
+    "transitions": {
+      "reportSHA256": "b073d1498ebe57a182074f94592c84a0747309ed4583cafa939a8576fd8f1d9d",
+      "checks": 86,
+      "photos": 6,
+      "races": 0,
+      "sectors": 0,
+      "distanceM": 0,
+      "gridRaces": 0,
+      "sampledFrames": 0,
+      "rankComparisons": 0
+    },
+    "visual": {
+      "reportSHA256": "f90a0fa9462c9adf6bc368f745ee18c1c65f93c33360cadcbcc221eb548e0008",
+      "checks": 263,
+      "photos": 21,
+      "races": 4,
+      "sectors": 48,
+      "distanceM": 7400.0,
+      "gridRaces": 4,
+      "sampledFrames": 5856,
+      "rankComparisons": 5025
+    }
+  },
+  "errors": [],
+  "checkPngFiles": true,
+  "checks": 1560,
+  "photos": 48,
+  "races": 17,
+  "sectors": 204,
+  "distanceM": 32400.0,
+  "gridRaces": 12,
+  "sampledFrames": 29323,
+  "rankComparisons": 19723,
+  "passed": true,
+  "verifiedPngFiles": 48
+}

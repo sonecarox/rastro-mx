@@ -1,0 +1,294 @@
+{
+  "browser": "161.0.8219.4",
+  "indexSha256": "16e54280c9cf92c5a369afaeeb972fe88276007e9d5347b6bc6ea6af98831eec",
+  "measurements": [
+    {
+      "label": "menu",
+      "contexts": 1,
+      "tracks": 1,
+      "musicStarts": 1,
+      "time": 0.592,
+      "loops": 14,
+      "effects": {
+        "gain": 0.6800000071525574,
+        "rms": 0.014404125151765678
+      },
+      "music": {
+        "gain": 0.569627583026886,
+        "rms": 0.05972345941667416
+      }
+    },
+    {
+      "label": "só efeitos",
+      "contexts": 1,
+      "tracks": 1,
+      "musicStarts": 1,
+      "time": 0.912,
+      "loops": 14,
+      "effects": {
+        "gain": 0.6800000071525574,
+        "rms": 0.017483373020871145
+      },
+      "music": {
+        "gain": 0.00005655938366544433,
+        "rms": 0.000019989806163939774
+      }
+    },
+    {
+      "label": "só música",
+      "contexts": 1,
+      "tracks": 1,
+      "musicStarts": 1,
+      "time": 1.12,
+      "loops": 14,
+      "effects": {
+        "gain": 0.000056116747146006674,
+        "rms": 0.000006634836839463301
+      },
+      "music": {
+        "gain": 0.8798481822013855,
+        "rms": 0.0812490205127468
+      }
+    },
+    {
+      "label": "ajustes",
+      "contexts": 1,
+      "tracks": 1,
+      "musicStarts": 1,
+      "time": 1.2613333333333334,
+      "loops": 14,
+      "effects": {
+        "gain": 0.6110966801643372,
+        "rms": 0.014896418351678086
+      },
+      "music": {
+        "gain": 0.7932918071746826,
+        "rms": 0.08818451502373569
+      }
+    },
+    {
+      "label": "silêncio global",
+      "contexts": 1,
+      "tracks": 1,
+      "musicStarts": 1,
+      "time": 1.44,
+      "loops": 14,
+      "effects": {
+        "gain": 0.000050430739065632224,
+        "rms": 0.000005771112361703748
+      },
+      "music": {
+        "gain": 0,
+        "rms": 7.347765840458479e-7
+      }
+    },
+    {
+      "label": "oficina",
+      "contexts": 1,
+      "tracks": 1,
+      "musicStarts": 1,
+      "time": 2.5813333333333333,
+      "loops": 14,
+      "effects": {
+        "gain": 0,
+        "rms": 0
+      },
+      "music": {
+        "gain": 0.756053626537323,
+        "rms": 0.07124515340661527
+      }
+    },
+    {
+      "label": "volume da oficina",
+      "contexts": 1,
+      "tracks": 1,
+      "musicStarts": 1,
+      "time": 2.6906666666666665,
+      "loops": 14,
+      "effects": {
+        "gain": 0,
+        "rms": 0
+      },
+      "music": {
+        "gain": 0.6728839874267578,
+        "rms": 0.04784758933356441
+      }
+    },
+    {
+      "label": "M na oficina",
+      "contexts": 1,
+      "tracks": 1,
+      "musicStarts": 1,
+      "time": 2.8213333333333335,
+      "loops": 14,
+      "effects": {
+        "gain": 0,
+        "rms": 0
+      },
+      "music": {
+        "gain": 0.00005958963083685376,
+        "rms": 0.00004806863713291858
+      }
+    },
+    {
+      "label": "voltar sem som",
+      "contexts": 1,
+      "tracks": 1,
+      "musicStarts": 1,
+      "time": 2.941333333333333,
+      "loops": 14,
+      "effects": {
+        "gain": 0,
+        "rms": 0
+      },
+      "music": {
+        "gain": 0,
+        "rms": 0
+      }
+    },
+    {
+      "label": "retorno ao menu",
+      "contexts": 1,
+      "tracks": 1,
+      "musicStarts": 1,
+      "time": 3.0613333333333332,
+      "loops": 14,
+      "effects": {
+        "gain": 0.6108924150466919,
+        "rms": 0.0136278569347232
+      },
+      "music": {
+        "gain": 0.7038664817810059,
+        "rms": 0.09063657850029887
+      }
+    },
+    {
+      "label": "recarregar",
+      "contexts": 1,
+      "tracks": 1,
+      "musicStarts": 1,
+      "time": 0.552,
+      "loops": 14,
+      "effects": {
+        "gain": 0.6119999885559082,
+        "rms": 0.012775289983237292
+      },
+      "music": {
+        "gain": 0.7010797262191772,
+        "rms": 0.0735057513616001
+      }
+    },
+    {
+      "label": "contagem",
+      "contexts": 1,
+      "tracks": 1,
+      "musicStarts": 1,
+      "time": 1.552,
+      "loops": 14,
+      "effects": {
+        "gain": 0.6119999885559082,
+        "rms": 0.06781526240442542
+      },
+      "music": {
+        "gain": 0.41888245940208435,
+        "rms": 0.04751490924963522
+      }
+    },
+    {
+      "label": "corrida",
+      "contexts": 1,
+      "tracks": 1,
+      "musicStarts": 1,
+      "time": 4.250666666666667,
+      "loops": 14,
+      "effects": {
+        "gain": 0.6119999885559082,
+        "rms": 0.056204400643232864
+      },
+      "music": {
+        "gain": 0.5893487334251404,
+        "rms": 0.0685906635319515
+      }
+    },
+    {
+      "label": "pausa",
+      "contexts": 1,
+      "tracks": 1,
+      "musicStarts": 1,
+      "time": 4.952,
+      "loops": 14,
+      "effects": {
+        "gain": 0.6119999885559082,
+        "rms": 0.006136056481390269
+      },
+      "music": {
+        "gain": 0.31498438119888306,
+        "rms": 0.05459865648342595
+      }
+    },
+    {
+      "label": "link direto",
+      "contexts": 1,
+      "tracks": 1,
+      "musicStarts": 1,
+      "time": 0.5413333333333333,
+      "loops": 1,
+      "music": {
+        "gain": 0.670365035533905,
+        "rms": 0.07263839611509187
+      }
+    },
+    {
+      "label": "silêncio no link direto",
+      "contexts": 1,
+      "tracks": 1,
+      "musicStarts": 1,
+      "time": 0.712,
+      "loops": 1,
+      "music": {
+        "gain": 0,
+        "rms": 0.00002681756751004579
+      }
+    },
+    {
+      "label": "som no link direto",
+      "contexts": 1,
+      "tracks": 1,
+      "musicStarts": 1,
+      "time": 0.792,
+      "loops": 1,
+      "music": {
+        "gain": 0.6697800755500793,
+        "rms": 0.16677783070413812
+      }
+    }
+  ],
+  "errors": [],
+  "audioFiles": [
+    "chain.wav",
+    "count.wav",
+    "crash.wav",
+    "dirt.wav",
+    "drops.wav",
+    "exhaust.wav",
+    "finish.wav",
+    "gate.wav",
+    "gear.wav",
+    "go.wav",
+    "gravel.wav",
+    "grit.wav",
+    "high.wav",
+    "hover.wav",
+    "idle.wav",
+    "landing.wav",
+    "mid.wav",
+    "mud.wav",
+    "rain.wav",
+    "select.wav",
+    "serra-da-neblina.mp3",
+    "skid.wav",
+    "splash.wav",
+    "thump.wav",
+    "wind.wav"
+  ]
+}

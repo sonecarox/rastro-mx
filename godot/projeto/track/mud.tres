@@ -1,0 +1,32 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://track/mud.gdshader" id="1_ground"]
+[ext_resource type="Texture2D" path="res://textures/muddy_tracks_Diffuse.jpg" id="2_road_color"]
+[ext_resource type="Texture2D" path="res://textures/muddy_tracks_arm.jpg" id="3_road_arm"]
+[ext_resource type="Texture2D" path="res://textures/muddy_tracks_nor_gl.jpg" id="4_road_normal"]
+[ext_resource type="Texture2D" path="res://textures/brown_mud_03_Diffuse.jpg" id="5_soil_color"]
+[ext_resource type="Texture2D" path="res://textures/brown_mud_03_arm.jpg" id="6_soil_arm"]
+[ext_resource type="Texture2D" path="res://textures/brown_mud_03_nor_gl.jpg" id="7_soil_normal"]
+[ext_resource type="Texture2D" path="res://textures/brown_mud_rocks_01_Diffuse.jpg" id="8_gravel_color"]
+[ext_resource type="Texture2D" path="res://textures/brown_mud_rocks_01_arm.jpg" id="9_gravel_arm"]
+[ext_resource type="Texture2D" path="res://textures/brown_mud_rocks_01_nor_gl.jpg" id="10_gravel_normal"]
+[ext_resource type="Texture2D" path="res://textures/forest_ground_04_Diffuse.jpg" id="11_forest_color"]
+[ext_resource type="Texture2D" path="res://textures/forest_ground_04_nor_gl.jpg" id="12_forest_normal"]
+[ext_resource type="Texture2D" path="res://forest/contacts.res" id="13_canopy_ao"]
+
+[resource]
+resource_name = "Barro, cascalho e folhas"
+shader = ExtResource("1_ground")
+shader_parameter/road_color = ExtResource("2_road_color")
+shader_parameter/road_arm = ExtResource("3_road_arm")
+shader_parameter/road_normal = ExtResource("4_road_normal")
+shader_parameter/soil_color = ExtResource("5_soil_color")
+shader_parameter/soil_arm = ExtResource("6_soil_arm")
+shader_parameter/soil_normal = ExtResource("7_soil_normal")
+shader_parameter/gravel_color = ExtResource("8_gravel_color")
+shader_parameter/gravel_arm = ExtResource("9_gravel_arm")
+shader_parameter/gravel_normal = ExtResource("10_gravel_normal")
+shader_parameter/forest_color = ExtResource("11_forest_color")
+shader_parameter/forest_normal = ExtResource("12_forest_normal")
+shader_parameter/canopy_ao = ExtResource("13_canopy_ao")
+shader_parameter/soil_light = 1.0

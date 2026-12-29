@@ -1,0 +1,219 @@
+{
+  "triggers": {
+    "idle": 1,
+    "mid": 1,
+    "high": 1,
+    "rain": 1,
+    "wind": 1,
+    "dirt": 1,
+    "gravel": 1,
+    "mud": 1,
+    "skid": 1,
+    "exhaust": 1,
+    "chain": 1,
+    "grit": 1,
+    "drops": 1,
+    "count": 3,
+    "go": 1,
+    "gear": 29,
+    "thump": 45,
+    "landing": 16,
+    "gate": 11,
+    "splash": 9,
+    "finish": 1
+  },
+  "files": {
+    "Rastro-MX-Web-Previa.mp4": {
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "60/1",
+          "start_time": "0.000000",
+          "duration": "43.000000",
+          "nb_frames": "2580",
+          "side_data_list": [
+            {}
+          ]
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "duration": "43.000000",
+          "nb_frames": "2017"
+        }
+      ],
+      "chapters": [],
+      "sameVideoStream": true,
+      "newAudioStream": true,
+      "sha256": "5bbcb468506592afedad6138145ccf4c7cee2263ac70a5ae03727c93f4b90c10",
+      "videoSha256": "ee64c1fd8a813048ba059df71166164bb6b0809646474c11803d0a7ac7d0be34",
+      "audioSha256": "1daa4a3c461251544c349f1ba745bf3693c916b58ebd83717b43b9b08edb5f5f",
+      "musicStemSha256": "f51b5141fcc9585f3ee2c818d10d7a36142a4a487b639ec1029d3faf1ae0b908",
+      "newEffectsSha256": "2d831d51db84a80437433e7cdfe857b6dfa1ac0b3811060daa4514c2a559b430",
+      "peakDbfs": -1.5698427816266944,
+      "rmsDbfs": -17.425319648542803,
+      "minCorrelation": 0.9927565632204951,
+      "silence": 0
+    },
+    "Rastro-MX-Web-Volta-Completa.mp4": {
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "60/1",
+          "start_time": "0.000000",
+          "duration": "119.633333",
+          "nb_frames": "7178",
+          "side_data_list": [
+            {}
+          ]
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "duration": "119.633000",
+          "nb_frames": "5609"
+        },
+        {
+          "codec_name": "bin_data",
+          "codec_type": "data",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "duration": "119.633000",
+          "nb_frames": "15"
+        }
+      ],
+      "chapters": [
+        {
+          "start_time": "0.000000",
+          "end_time": "2.500000",
+          "tags": {
+            "title": "Serra da Neblina"
+          }
+        },
+        {
+          "start_time": "2.500000",
+          "end_time": "5.483000",
+          "tags": {
+            "title": "Contagem regressiva"
+          }
+        },
+        {
+          "start_time": "5.483000",
+          "end_time": "15.383000",
+          "tags": {
+            "title": "Setor 01"
+          }
+        },
+        {
+          "start_time": "15.383000",
+          "end_time": "24.767000",
+          "tags": {
+            "title": "Setor 02"
+          }
+        },
+        {
+          "start_time": "24.767000",
+          "end_time": "34.183000",
+          "tags": {
+            "title": "Setor 03"
+          }
+        },
+        {
+          "start_time": "34.183000",
+          "end_time": "43.733000",
+          "tags": {
+            "title": "Setor 04"
+          }
+        },
+        {
+          "start_time": "43.733000",
+          "end_time": "53.683000",
+          "tags": {
+            "title": "Setor 05"
+          }
+        },
+        {
+          "start_time": "53.683000",
+          "end_time": "62.433000",
+          "tags": {
+            "title": "Setor 06"
+          }
+        },
+        {
+          "start_time": "62.433000",
+          "end_time": "70.967000",
+          "tags": {
+            "title": "Setor 07"
+          }
+        },
+        {
+          "start_time": "70.967000",
+          "end_time": "80.083000",
+          "tags": {
+            "title": "Setor 08"
+          }
+        },
+        {
+          "start_time": "80.083000",
+          "end_time": "90.283000",
+          "tags": {
+            "title": "Setor 09"
+          }
+        },
+        {
+          "start_time": "90.283000",
+          "end_time": "99.100000",
+          "tags": {
+            "title": "Setor 10"
+          }
+        },
+        {
+          "start_time": "99.100000",
+          "end_time": "108.517000",
+          "tags": {
+            "title": "Setor 11"
+          }
+        },
+        {
+          "start_time": "108.517000",
+          "end_time": "115.633000",
+          "tags": {
+            "title": "Setor 12"
+          }
+        },
+        {
+          "start_time": "115.633000",
+          "end_time": "119.633000",
+          "tags": {
+            "title": "Resultado da volta"
+          }
+        }
+      ],
+      "sameVideoStream": true,
+      "newAudioStream": true,
+      "sha256": "cf969ffda99c692d003f4cfed399d5975292dc300f25c240b84f7c8aebd97f95",
+      "videoSha256": "10e373864725f5069471332f121d11b40e417e17e0bc74d6540ee4d829d00c7e",
+      "audioSha256": "0a46ebb7a652df7d37ecdc08f1a1e297221c5ed4e32efd82be5bd96beb7572cf",
+      "musicStemSha256": "f74d8d740f679e37dea3b7a8088a9b62c512a2569cb03ee18c54ad4f33ec3ad0",
+      "newEffectsSha256": "769fcdcb8c991635b8f84c2fe9323f85fe30c4b726700adafa02fca33a077710",
+      "peakDbfs": -1.8499709030766864,
+      "rmsDbfs": -17.31139360297633,
+      "minCorrelation": 0.998474715439997,
+      "silence": 0
+    }
+  }
+}

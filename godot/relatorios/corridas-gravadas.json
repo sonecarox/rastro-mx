@@ -1,0 +1,347 @@
+{
+  "nivel": "Intermediário",
+  "pilotoDeTeste": true,
+  "fps": 60,
+  "mixRate": 48000,
+  "corridas": [
+    {
+      "etapa": 1,
+      "pista": "Serra da Neblina",
+      "inicio": 537,
+      "chegada": 7432,
+      "quadros": 7910,
+      "tempos": {
+        "Bia Lopes": 114.803753743065,
+        "Moto 27": 114.904135414303,
+        "Theo Cruz": 116.506190419133,
+        "Davi Nunes": 119.363682241338,
+        "Luna Reis": 120.795633619211,
+        "Caio Lima": 125.279317969219
+      },
+      "posicao": 2,
+      "pontosAcumulados": 20,
+      "picoKmh": 90,
+      "quedas": 0,
+      "saltos": 14,
+      "posicoes": [
+        [
+          537,
+          3
+        ],
+        [
+          571,
+          4
+        ],
+        [
+          590,
+          5
+        ],
+        [
+          808,
+          6
+        ],
+        [
+          832,
+          5
+        ],
+        [
+          1179,
+          4
+        ],
+        [
+          1283,
+          3
+        ],
+        [
+          1386,
+          2
+        ],
+        [
+          1446,
+          3
+        ],
+        [
+          1633,
+          2
+        ],
+        [
+          1684,
+          3
+        ],
+        [
+          1824,
+          2
+        ],
+        [
+          2817,
+          1
+        ],
+        [
+          3151,
+          2
+        ],
+        [
+          4521,
+          1
+        ],
+        [
+          4574,
+          2
+        ],
+        [
+          6144,
+          1
+        ],
+        [
+          6218,
+          2
+        ],
+        [
+          6722,
+          1
+        ],
+        [
+          6973,
+          2
+        ]
+      ],
+      "efeitos": {
+        "count": 3,
+        "finish": 1,
+        "gate": 11,
+        "gear": 21,
+        "go": 1,
+        "landing": 14,
+        "splash": 9,
+        "thump": 35
+      }
+    },
+    {
+      "etapa": 2,
+      "pista": "Vale do Barro",
+      "inicio": 365,
+      "chegada": 6289,
+      "quadros": 6767,
+      "tempos": {
+        "Moto 27": 98.7188852239835,
+        "Davi Nunes": 98.8543421890378,
+        "Luna Reis": 102.971480661539,
+        "Bia Lopes": 105.358487596686,
+        "Theo Cruz": 106.687357570883,
+        "Caio Lima": 108.724657174596
+      },
+      "posicao": 1,
+      "pontosAcumulados": 45,
+      "picoKmh": 91,
+      "quedas": 0,
+      "saltos": 14,
+      "posicoes": [
+        [
+          365,
+          3
+        ],
+        [
+          394,
+          4
+        ],
+        [
+          415,
+          5
+        ],
+        [
+          887,
+          4
+        ],
+        [
+          913,
+          3
+        ],
+        [
+          1783,
+          2
+        ],
+        [
+          1804,
+          3
+        ],
+        [
+          1952,
+          2
+        ],
+        [
+          5184,
+          1
+        ]
+      ],
+      "efeitos": {
+        "count": 3,
+        "finish": 1,
+        "gate": 11,
+        "gear": 15,
+        "go": 1,
+        "landing": 14,
+        "thump": 29
+      }
+    },
+    {
+      "etapa": 3,
+      "pista": "Dunas do Farol",
+      "inicio": 365,
+      "chegada": 6301,
+      "quadros": 6779,
+      "tempos": {
+        "Theo Cruz": 98.7574074752903,
+        "Moto 27": 98.9236782785198,
+        "Caio Lima": 99.9646559689352,
+        "Davi Nunes": 102.832407390362,
+        "Bia Lopes": 104.481118462189,
+        "Luna Reis": 106.862974773829
+      },
+      "posicao": 2,
+      "pontosAcumulados": 65,
+      "picoKmh": 94,
+      "quedas": 0,
+      "saltos": 14,
+      "posicoes": [
+        [
+          365,
+          3
+        ],
+        [
+          394,
+          4
+        ],
+        [
+          415,
+          5
+        ],
+        [
+          682,
+          6
+        ],
+        [
+          758,
+          5
+        ],
+        [
+          1354,
+          4
+        ],
+        [
+          1991,
+          3
+        ],
+        [
+          3954,
+          2
+        ]
+      ],
+      "efeitos": {
+        "count": 3,
+        "finish": 1,
+        "gate": 11,
+        "gear": 9,
+        "go": 1,
+        "landing": 14,
+        "thump": 23
+      }
+    },
+    {
+      "etapa": 4,
+      "pista": "Arena da Pedreira",
+      "inicio": 365,
+      "chegada": 5855,
+      "quadros": 7010,
+      "tempos": {
+        "Moto 27": 91.4960626130467,
+        "Luna Reis": 93.1179480497754,
+        "Bia Lopes": 96.4001615018025,
+        "Theo Cruz": 98.5606183382237,
+        "Davi Nunes": 100.512663765453,
+        "Caio Lima": 102.078761544585
+      },
+      "posicao": 1,
+      "pontosAcumulados": 90,
+      "picoKmh": 87,
+      "quedas": 0,
+      "saltos": 19,
+      "posicoes": [
+        [
+          365,
+          3
+        ],
+        [
+          394,
+          4
+        ],
+        [
+          415,
+          5
+        ],
+        [
+          756,
+          4
+        ],
+        [
+          812,
+          3
+        ],
+        [
+          834,
+          2
+        ],
+        [
+          1029,
+          1
+        ]
+      ],
+      "efeitos": {
+        "count": 3,
+        "finish": 1,
+        "gate": 11,
+        "gear": 3,
+        "go": 1,
+        "landing": 19,
+        "thump": 22
+      }
+    }
+  ],
+  "classificacao": [
+    {
+      "piloto": "Moto 27",
+      "pontos": 90,
+      "vitorias": 2,
+      "tempo": 404.042761529853
+    },
+    {
+      "piloto": "Theo Cruz",
+      "pontos": 65,
+      "vitorias": 1,
+      "tempo": 420.51157380353
+    },
+    {
+      "piloto": "Bia Lopes",
+      "pontos": 65,
+      "vitorias": 1,
+      "tempo": 421.0435213037425
+    },
+    {
+      "piloto": "Davi Nunes",
+      "pontos": 57,
+      "vitorias": 0,
+      "tempo": 421.5630955861908
+    },
+    {
+      "piloto": "Luna Reis",
+      "pontos": 57,
+      "vitorias": 0,
+      "tempo": 423.7480371043544
+    },
+    {
+      "piloto": "Caio Lima",
+      "pontos": 46,
+      "vitorias": 0,
+      "tempo": 436.04739265733525
+    }
+  ]
+}

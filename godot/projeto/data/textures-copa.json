@@ -1,0 +1,218 @@
+[
+  {
+    "file": "textures/copa/coast_sand_02_Diffuse.jpg",
+    "asset": "coast_sand_02",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coast_sand_02/coast_sand_02_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/coast_sand_02",
+    "license": "CC0-1.0",
+    "bytes": 3381179,
+    "sha256": "3dba77f23cecaa8ab16889fe9b30f2018a24f2afb002d1c046143b9a5e097946"
+  },
+  {
+    "file": "textures/copa/coast_sand_02_nor_gl.jpg",
+    "asset": "coast_sand_02",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coast_sand_02/coast_sand_02_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/coast_sand_02",
+    "license": "CC0-1.0",
+    "bytes": 1113299,
+    "sha256": "285a9b5c7f39215a1446c51a69d81228a01277ebafc48b9aeebd115066b4f796"
+  },
+  {
+    "file": "textures/copa/dirt_Diffuse.jpg",
+    "asset": "dirt",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/dirt/dirt_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/dirt",
+    "license": "CC0-1.0",
+    "bytes": 3053062,
+    "sha256": "126d3e4886cc94b494ba609ddc323a77ff0362a1b156c3750d5d2a0a0ead02b8"
+  },
+  {
+    "file": "textures/copa/dirt_arm.jpg",
+    "asset": "dirt",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dirt/dirt_arm_1k.jpg",
+    "source": "https://polyhaven.com/a/dirt",
+    "license": "CC0-1.0",
+    "bytes": 653784,
+    "sha256": "54bd300ba53a3bcc4772e4b5bdab7670bf52e23cc698b628c2b38315c5a9bae8"
+  },
+  {
+    "file": "textures/copa/dirt_nor_gl.jpg",
+    "asset": "dirt",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dirt/dirt_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/dirt",
+    "license": "CC0-1.0",
+    "bytes": 1202783,
+    "sha256": "5a5f97d920fdcdf352b350b95558bf48bb306be1fe61a47418aadc60b7deb0ce"
+  },
+  {
+    "file": "textures/copa/dry_ground_rocks_Diffuse.jpg",
+    "asset": "dry_ground_rocks",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dry_ground_rocks/dry_ground_rocks_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/dry_ground_rocks",
+    "license": "CC0-1.0",
+    "bytes": 826834,
+    "sha256": "491ac5be54859171730c620ad768a615f600b81ce00d83bbeab8a7aed7b199d8"
+  },
+  {
+    "file": "textures/copa/dry_ground_rocks_nor_gl.jpg",
+    "asset": "dry_ground_rocks",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dry_ground_rocks/dry_ground_rocks_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/dry_ground_rocks",
+    "license": "CC0-1.0",
+    "bytes": 1263934,
+    "sha256": "0bba49a710d0d1f7497ac7c72db2f0ed622ed07397539ce2d5ba756bf5fb3051"
+  },
+  {
+    "file": "textures/copa/gravelly_sand_Diffuse.jpg",
+    "asset": "gravelly_sand",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravelly_sand/gravelly_sand_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/gravelly_sand",
+    "license": "CC0-1.0",
+    "bytes": 1062525,
+    "sha256": "bc1624594ce807f04eaa023f6f9df93ffefd20904570cd46ca302b954ef80eec"
+  },
+  {
+    "file": "textures/copa/gravelly_sand_nor_gl.jpg",
+    "asset": "gravelly_sand",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravelly_sand/gravelly_sand_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/gravelly_sand",
+    "license": "CC0-1.0",
+    "bytes": 1387739,
+    "sha256": "7ccb08525d46520a6d00262f4f73483b3569cc6cbc2908da069f033290d1c2f8"
+  },
+  {
+    "file": "textures/copa/palm_tree_bark_Diffuse.jpg",
+    "asset": "palm_tree_bark",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/palm_tree_bark/palm_tree_bark_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/palm_tree_bark",
+    "license": "CC0-1.0",
+    "bytes": 1974940,
+    "sha256": "38da1d987ea88af120cedd66ad7d2f26ea3351d23c061e7d22bebc37ed22d9ef"
+  },
+  {
+    "file": "textures/copa/quarry_wall_Diffuse.jpg",
+    "asset": "quarry_wall",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/quarry_wall/quarry_wall_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/quarry_wall",
+    "license": "CC0-1.0",
+    "bytes": 957172,
+    "sha256": "929c85d9acf3a3949bd271cd310d2c892ec8756d575b39861f179be31a41ad49"
+  },
+  {
+    "file": "textures/copa/quarry_wall_nor_gl.jpg",
+    "asset": "quarry_wall",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/quarry_wall/quarry_wall_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/quarry_wall",
+    "license": "CC0-1.0",
+    "bytes": 1079488,
+    "sha256": "64a0ded0b720fd73efb38be1a725662fcb1fe7ce789420c79049908c194dda86"
+  },
+  {
+    "file": "textures/copa/red_dirt_mud_01_Diffuse.jpg",
+    "asset": "red_dirt_mud_01",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_dirt_mud_01/red_dirt_mud_01_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/red_dirt_mud_01",
+    "license": "CC0-1.0",
+    "bytes": 3246646,
+    "sha256": "d5367afb82bd4fc09ec234e0c09ec43a7f6fc14dbe0469fe5ed7045b7660631e"
+  },
+  {
+    "file": "textures/copa/red_dirt_mud_01_arm.jpg",
+    "asset": "red_dirt_mud_01",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_dirt_mud_01/red_dirt_mud_01_arm_1k.jpg",
+    "source": "https://polyhaven.com/a/red_dirt_mud_01",
+    "license": "CC0-1.0",
+    "bytes": 443264,
+    "sha256": "748abbee5c017446547deb26e627882c0b83d34c84433ef602423f6614c1fece"
+  },
+  {
+    "file": "textures/copa/red_dirt_mud_01_nor_gl.jpg",
+    "asset": "red_dirt_mud_01",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_dirt_mud_01/red_dirt_mud_01_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/red_dirt_mud_01",
+    "license": "CC0-1.0",
+    "bytes": 1136486,
+    "sha256": "c9dde2809a950e18c4155b8e33dcaf18369a6fefeb86ae7354775323bef0b05a"
+  },
+  {
+    "file": "textures/copa/red_laterite_soil_stones_Diffuse.jpg",
+    "asset": "red_laterite_soil_stones",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_laterite_soil_stones/red_laterite_soil_stones_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/red_laterite_soil_stones",
+    "license": "CC0-1.0",
+    "bytes": 906764,
+    "sha256": "949cd648409b30e2267d89066965605d22dba4ce73d601673e155046c41e1219"
+  },
+  {
+    "file": "textures/copa/red_laterite_soil_stones_nor_gl.jpg",
+    "asset": "red_laterite_soil_stones",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_laterite_soil_stones/red_laterite_soil_stones_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/red_laterite_soil_stones",
+    "license": "CC0-1.0",
+    "bytes": 1494933,
+    "sha256": "05500e4daf8ce2d67ffaf1e5394453979cad016462c5aca917f2323b2b7cd11f"
+  },
+  {
+    "file": "textures/copa/red_mud_stones_Diffuse.jpg",
+    "asset": "red_mud_stones",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_mud_stones/red_mud_stones_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/red_mud_stones",
+    "license": "CC0-1.0",
+    "bytes": 635824,
+    "sha256": "1c78f46a55d45500542c0ef0e1b9675a43efa1e00406ab5d56d15d885fc04659"
+  },
+  {
+    "file": "textures/copa/red_mud_stones_nor_gl.jpg",
+    "asset": "red_mud_stones",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_mud_stones/red_mud_stones_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/red_mud_stones",
+    "license": "CC0-1.0",
+    "bytes": 1544207,
+    "sha256": "64fbd69fe7c079fa9df209fafa1d68b29cba4c42a3e97f55f3a680abf4c374c4"
+  },
+  {
+    "file": "textures/copa/sand_02_Diffuse.jpg",
+    "asset": "sand_02",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sand_02/sand_02_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/sand_02",
+    "license": "CC0-1.0",
+    "bytes": 4368947,
+    "sha256": "8d19fa2a0bdec258e9d6a84afcb7ea866506e6b461d75e65792d0865c0043b88"
+  },
+  {
+    "file": "textures/copa/sand_02_arm.jpg",
+    "asset": "sand_02",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sand_02/sand_02_arm_1k.jpg",
+    "source": "https://polyhaven.com/a/sand_02",
+    "license": "CC0-1.0",
+    "bytes": 533405,
+    "sha256": "a590802b0afef16ec17ce04bde119f870a4251a54b7036bd1ef756649dde4212"
+  },
+  {
+    "file": "textures/copa/sand_02_nor_gl.jpg",
+    "asset": "sand_02",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sand_02/sand_02_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/sand_02",
+    "license": "CC0-1.0",
+    "bytes": 1110354,
+    "sha256": "95d3686b83b60313892d545607cab21a2957e69c81cbf91d725dc3f20c443a8e"
+  },
+  {
+    "file": "textures/copa/withered_grass_Diffuse.jpg",
+    "asset": "withered_grass",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/withered_grass/withered_grass_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/withered_grass",
+    "license": "CC0-1.0",
+    "bytes": 1138384,
+    "sha256": "8bebfb639ef74f651bc445526c46c845beee52a86d831848b82eb2bbbf2d98ee"
+  },
+  {
+    "file": "textures/copa/withered_grass_nor_gl.jpg",
+    "asset": "withered_grass",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/withered_grass/withered_grass_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/withered_grass",
+    "license": "CC0-1.0",
+    "bytes": 1472149,
+    "sha256": "5afc122862b4c91fa5fc4d4290e1b61d5abfdfa36a2ae05b754b5a8e32e9a110"
+  }
+]

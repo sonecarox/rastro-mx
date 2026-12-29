@@ -1,0 +1,661 @@
+{
+	"audio": "Dummy",
+	"audioEvents": {
+		"chain": 0,
+		"count": 6,
+		"crash": 1,
+		"dirt": 0,
+		"drops": 0,
+		"exhaust": 0,
+		"finish": 1,
+		"gate": 12,
+		"gear": 34,
+		"go": 2,
+		"gravel": 0,
+		"grit": 0,
+		"high": 0,
+		"idle": 0,
+		"landing": 15,
+		"mid": 0,
+		"mud": 0,
+		"rain": 0,
+		"skid": 0,
+		"splash": 9,
+		"stands": 0,
+		"surf": 0,
+		"thump": 50,
+		"valley": 0,
+		"wind": 0
+	},
+	"checks": [
+		{
+			"name": "Simulação a 120 Hz",
+			"ok": true
+		},
+		{
+			"name": "Carregar a cena principal",
+			"ok": true
+		},
+		{
+			"name": "Concluir carregamento",
+			"ok": true
+		},
+		{
+			"name": "Física a 120 Hz",
+			"ok": true
+		},
+		{
+			"name": "Menu inicial",
+			"ok": true
+		},
+		{
+			"name": "Modo detalhado com Tripo",
+			"ok": true
+		},
+		{
+			"name": "Câmera principal em uso",
+			"ok": true
+		},
+		{
+			"name": "Preferências de volume válidas",
+			"ok": true
+		},
+		{
+			"name": "Trilha local em reprodução contínua",
+			"ok": true
+		},
+		{
+			"name": "Camadas de motor, ambiente e terreno carregadas",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · settings",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · settings",
+			"ok": true
+		},
+		{
+			"name": "Ajustes abertos",
+			"ok": true
+		},
+		{
+			"name": "Atalho de áudio no painel",
+			"ok": true
+		},
+		{
+			"name": "Silenciamento nos dois barramentos",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · sound",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · sound",
+			"ok": true
+		},
+		{
+			"name": "Botão de áudio restaura o estado",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · low",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · low",
+			"ok": true
+		},
+		{
+			"name": "Qualidade selecionada · low",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · medium",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · medium",
+			"ok": true
+		},
+		{
+			"name": "Qualidade selecionada · medium",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · high",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · high",
+			"ok": true
+		},
+		{
+			"name": "Qualidade selecionada · high",
+			"ok": true
+		},
+		{
+			"name": "Controle visível · music",
+			"ok": true
+		},
+		{
+			"name": "Volume independente · music",
+			"ok": true
+		},
+		{
+			"name": "Zerar apenas o barramento escolhido · music",
+			"ok": true
+		},
+		{
+			"name": "Controle visível · effects",
+			"ok": true
+		},
+		{
+			"name": "Volume independente · effects",
+			"ok": true
+		},
+		{
+			"name": "Zerar apenas o barramento escolhido · effects",
+			"ok": true
+		},
+		{
+			"name": "Esc fecha apenas a gaveta",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · compare",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · compare",
+			"ok": true
+		},
+		{
+			"name": "Entrar em compare",
+			"ok": true
+		},
+		{
+			"name": "Oficina 3D visível",
+			"ok": true
+		},
+		{
+			"name": "Oficina mantém a trilha e silencia efeitos da pista",
+			"ok": true
+		},
+		{
+			"name": "Giro automático",
+			"ok": true
+		},
+		{
+			"name": "Pausa do giro",
+			"ok": true
+		},
+		{
+			"name": "Malha ativa",
+			"ok": true
+		},
+		{
+			"name": "Aproximação altera o zoom",
+			"ok": true
+		},
+		{
+			"name": "Afastamento reverte a direção do zoom",
+			"ok": true
+		},
+		{
+			"name": "Enquadramento restaurado",
+			"ok": true
+		},
+		{
+			"name": "Ficha técnica aberta",
+			"ok": true
+		},
+		{
+			"name": "Esc fecha apenas a ficha",
+			"ok": true
+		},
+		{
+			"name": "Entrar em menu",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · time_trial",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · time_trial",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · stage0",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · stage0",
+			"ok": true
+		},
+		{
+			"name": "Entrar em countdown",
+			"ok": true
+		},
+		{
+			"name": "Contagem bloqueia aceleração e cronômetro",
+			"ok": true
+		},
+		{
+			"name": "Entrar em running",
+			"ok": true
+		},
+		{
+			"name": "Cronômetro avança após a largada",
+			"ok": true
+		},
+		{
+			"name": "Atalho B mostra os blocos",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · toggle",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · toggle",
+			"ok": true
+		},
+		{
+			"name": "Botão restaura Combo sem deslocar a moto",
+			"ok": true
+		},
+		{
+			"name": "Tab permite navegar pelos botões da prova",
+			"ok": true
+		},
+		{
+			"name": "Esc sai da navegação sem pausar",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · assets",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · assets",
+			"ok": true
+		},
+		{
+			"name": "Painel de modelos aberto",
+			"ok": true
+		},
+		{
+			"name": "Modelos pausam a corrida",
+			"ok": true
+		},
+		{
+			"name": "Botão Y sintético alterna modelos na gaveta",
+			"ok": true
+		},
+		{
+			"name": "B restaura os modelos na gaveta",
+			"ok": true
+		},
+		{
+			"name": "Fechar os modelos e retornar à tela de origem",
+			"ok": true
+		},
+		{
+			"name": "Entrar em running",
+			"ok": true
+		},
+		{
+			"name": "W acelera a moto",
+			"ok": true
+		},
+		{
+			"name": "Rotação responde ao acelerador",
+			"ok": true
+		},
+		{
+			"name": "A esterça à esquerda",
+			"ok": true
+		},
+		{
+			"name": "Seta esterça à direita",
+			"ok": true
+		},
+		{
+			"name": "HUD coincide com velocidade, rotação e marcha",
+			"ok": true
+		},
+		{
+			"name": "Espaço aciona derrapagem",
+			"ok": true
+		},
+		{
+			"name": "S reduz a velocidade",
+			"ok": true
+		},
+		{
+			"name": "Entrar em paused",
+			"ok": true
+		},
+		{
+			"name": "Pausa congela posição e tempo",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · resume",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · resume",
+			"ok": true
+		},
+		{
+			"name": "Entrar em running",
+			"ok": true
+		},
+		{
+			"name": "Reposição sem zerar o tempo",
+			"ok": true
+		},
+		{
+			"name": "Cruzar o primeiro posto",
+			"ok": true
+		},
+		{
+			"name": "Primeira parcial positiva",
+			"ok": true
+		},
+		{
+			"name": "Retorno manual ao primeiro posto",
+			"ok": true
+		},
+		{
+			"name": "Retomar após o posto",
+			"ok": true
+		},
+		{
+			"name": "Entrar em crash",
+			"ok": true
+		},
+		{
+			"name": "Queda após colisão lateral",
+			"ok": true
+		},
+		{
+			"name": "Entrar em running",
+			"ok": true
+		},
+		{
+			"name": "Penalidade no cronômetro",
+			"ok": true
+		},
+		{
+			"name": "Recuperação no mesmo posto",
+			"ok": true
+		},
+		{
+			"name": "Entrar em countdown",
+			"ok": true
+		},
+		{
+			"name": "Nova largada limpa parciais e distância",
+			"ok": true
+		},
+		{
+			"name": "Volta em alta qualidade com Combo",
+			"ok": true
+		},
+		{
+			"name": "Contagem 3, 2 e 1",
+			"ok": true
+		},
+		{
+			"name": "Prova em movimento",
+			"ok": true
+		},
+		{
+			"name": "Volta completa sem queda",
+			"ok": true
+		},
+		{
+			"name": "Doze postos na ordem",
+			"ok": true
+		},
+		{
+			"name": "Cinco marchas",
+			"ok": true
+		},
+		{
+			"name": "Quatro superfícies",
+			"ok": true
+		},
+		{
+			"name": "Comandos analógicos parciais",
+			"ok": true
+		},
+		{
+			"name": "Inclinação nos dois sentidos",
+			"ok": true
+		},
+		{
+			"name": "Há saltos e impactos",
+			"ok": true
+		},
+		{
+			"name": "Suspensão independente",
+			"ok": true
+		},
+		{
+			"name": "Pico acima de 90 km/h",
+			"ok": true
+		},
+		{
+			"name": "Doze parciais positivas somam o tempo da volta",
+			"ok": true
+		},
+		{
+			"name": "Primeiro recorde da sessão",
+			"ok": true
+		},
+		{
+			"name": "Som da largada, troca, água, pouso, posto e chegada",
+			"ok": true
+		},
+		{
+			"name": "Som da colisão deliberada",
+			"ok": true
+		},
+		{
+			"name": "Trilha permanece ativa na chegada",
+			"ok": true
+		},
+		{
+			"name": "Tempo e recorde no HUD",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · restart",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · restart",
+			"ok": true
+		},
+		{
+			"name": "Entrar em countdown",
+			"ok": true
+		},
+		{
+			"name": "Reiniciar conserva o recorde da sessão",
+			"ok": true
+		},
+		{
+			"name": "Entrar em paused",
+			"ok": true
+		},
+		{
+			"name": "Botão visível · menu",
+			"ok": true
+		},
+		{
+			"name": "Botão acessível e dentro da tela · menu",
+			"ok": true
+		},
+		{
+			"name": "Entrar em menu",
+			"ok": true
+		}
+	],
+	"display": "headless",
+	"endedUtc": "2026-12-29T04:23:35",
+	"engine": "4.7.2-stable (official)",
+	"failed": 0,
+	"gateFrames": [
+		{
+			"elapsed": 0.0,
+			"index": 0,
+			"timeUs": 5773761
+		},
+		{
+			"elapsed": 9.900000000000079,
+			"index": 1,
+			"timeUs": 6739613
+		},
+		{
+			"elapsed": 19.299999999999546,
+			"index": 2,
+			"timeUs": 7545251
+		},
+		{
+			"elapsed": 28.499999999999023,
+			"index": 3,
+			"timeUs": 8360138
+		},
+		{
+			"elapsed": 38.06666666666515,
+			"index": 4,
+			"timeUs": 9242343
+		},
+		{
+			"elapsed": 48.03333333333125,
+			"index": 5,
+			"timeUs": 10063569
+		},
+		{
+			"elapsed": 56.79999999999742,
+			"index": 6,
+			"timeUs": 10823971
+		},
+		{
+			"elapsed": 65.34999999999808,
+			"index": 7,
+			"timeUs": 11626247
+		},
+		{
+			"elapsed": 74.50000000000536,
+			"index": 8,
+			"timeUs": 12504956
+		},
+		{
+			"elapsed": 84.66666666668011,
+			"index": 9,
+			"timeUs": 13431190
+		},
+		{
+			"elapsed": 93.51666666668716,
+			"index": 10,
+			"timeUs": 14281027
+		},
+		{
+			"elapsed": 102.55000000002768,
+			"index": 11,
+			"timeUs": 15161394
+		}
+	],
+	"interactions": [],
+	"physicsHz": 120,
+	"races": [],
+	"recovery": {
+		"collisionS": 180.35377174269402,
+		"elapsedS": 1.2999999999999279,
+		"offsetM": 5.392275015812808,
+		"returnS": 166.0
+	},
+	"ride": {
+		"airborneEpisodes": 14,
+		"analog": {
+			"brake": true,
+			"gas": true,
+			"steer": true
+		},
+		"best": 109.59137422102012,
+		"checkpoints": [
+			0,
+			1,
+			2,
+			3,
+			4,
+			5,
+			6,
+			7,
+			8,
+			9,
+			10,
+			11
+		],
+		"elapsed": 109.59137422102012,
+		"gears": [
+			1,
+			2,
+			3,
+			4,
+			5
+		],
+		"leanDegrees": [
+			-41.61693086019001,
+			41.37468729926797
+		],
+		"maxCameraStepDegrees": 0.8925572306443587,
+		"maxImpact": 0.9200444146293233,
+		"maxOffsetM": 2.331392743272308,
+		"maxStrokeDifferenceM": 0.23649709958575357,
+		"peakSpeedKmh": 102.06263179753121,
+		"phase": "finish",
+		"splits": [
+			9.895812599000061,
+			9.391882162122288,
+			9.211608348806855,
+			9.565304060965754,
+			9.960341867880054,
+			8.76964482336055,
+			8.546558477151883,
+			9.143034180106511,
+			10.177770560505621,
+			8.845469912352087,
+			9.04152669116769,
+			7.042420537600762
+		],
+		"surfaces": [
+			"soil",
+			"mud",
+			"gravel",
+			"water"
+		]
+	},
+	"round": "03",
+	"screenshots": {},
+	"snapshots": [],
+	"startedUtc": "2026-12-29T04:23:19",
+	"status": "passed",
+	"suite": "solo",
+	"testProfile": false,
+	"timingEnabled": false,
+	"traceGates": false,
+	"viewport": [
+		64,
+		64
+	]
+}
