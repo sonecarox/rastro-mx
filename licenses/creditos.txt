@@ -1,0 +1,78 @@
+RASTRO MX · SERRA DA NEBLINA
+Créditos e condições de uso dos componentes
+Verificação em 29/12/2026
+
+Motor e tipografia
+
+Three.js 0.188.0 utiliza a licença MIT. Veja three-MIT.txt.
+O decodificador meshoptimizer incluído pelo Three.js utiliza a licença MIT.
+Veja meshoptimizer-MIT.txt.
+Rapier 3D compat 0.21.0 utiliza a licença Apache 2.0. Veja
+rapier-Apache-2.0.txt. A compilação web separa os bytes WebAssembly do
+invólucro JavaScript para que o navegador carregue o módulo por streaming.
+O código do invólucro empacotado passa a apontar para esse arquivo local.
+
+Barlow, Barlow Condensed e IBM Plex Mono vêm dos pacotes Fontsource 6.0.1.
+Os direitos das fontes estão sob a SIL Open Font License 1.1. Veja
+barlow-OFL.txt, barlow-condensed-OFL.txt e ibm-plex-mono-OFL.txt.
+
+Solo, casca de pinheiro, rocha e iluminação
+
+As texturas e os panoramas HDR da Poly Haven estão disponíveis sob CC0 1.0.
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+https://polyhaven.com/a/brown_mud_03
+https://polyhaven.com/a/brown_mud_rocks_01
+https://polyhaven.com/a/forest_ground_04
+https://polyhaven.com/a/gravel_road
+https://polyhaven.com/a/kloofendal_overcast_puresky
+https://polyhaven.com/a/misty_pines
+https://polyhaven.com/a/mossy_rock
+https://polyhaven.com/a/muddy_tracks
+https://polyhaven.com/a/pine_bark
+
+Os endereços de origem e os hashes SHA-256 estão em metrics/texture-sources.json.
+A geração em código de folhas, sinalização e grafismos complementares está
+documentada em src/forest/build-atlas.mjs no pacote de fontes.
+
+Geração por IA e comparação
+
+A referência da moto 27 foi criada para o projeto com OpenAI ImageGen.
+https://openai.com/policies/terms-of-use/
+A moto de controle foi construída por código em Three.js. Astra 6.3 é o
+rótulo adotado para essa coluna da comparação. A sessão de geração não
+informou a variante exata do modelo de linguagem.
+
+A moto de jogo, a luva, o pinheiro, a samambaia, a rocha, o tronco e o arco
+foram gerados por IA no Tripo 3D Studio pelo MCP oficial para este projeto.
+Os arquivos GLB do Studio mantêm os bytes e identificadores exportados.
+Veja metrics/tripo-asset-log.json para versões, etapas, créditos e hashes.
+
+https://www.tripo3d.ai/terms
+Termos do Tripo atualizados em 13/11/2026, seções 3.2, 3.7, 5.2 e 5.4.
+O titular pode distribuir e explorar comercialmente o conteúdo gerado,
+observadas as leis, as condições do serviço e os direitos de terceiros.
+A seção 5.2.1 prevê uso público amplo das saídas gratuitas. A seção 5.2.2
+preserva os direitos do titular sobre o conteúdo pago. A publicação
+voluntária de conteúdo pago segue também a seção 5.2.3. Termos específicos
+de programas promocionais podem prevalecer. Preserve os identificadores de IA.
+Este aviso não atribui exclusividade às gerações nem concede uma nova
+licença de redistribuição independente aos visitantes.
+
+Áudio
+
+A faixa instrumental Serra da Neblina foi criada com ElevenLabs Music v2.5
+via Higgsfield e editada para o jogo, o comparador e os dois vídeos.
+Os 24 efeitos são edições de sons do acervo do titular gerados com
+ElevenLabs Sound Effects v3. A moto usa recortes de tração, ar e impactos.
+As fontes e os hashes estão em metrics/sound-assets.json. A atualização
+de áudio não consumiu créditos. Os termos da ElevenLabs se aplicam.
+https://elevenlabs.io/terms-of-use
+
+Termos do Higgsfield de 16/12/2026, seções 4.4 e 8
+https://higgsfield.ai/terms-of-use-agreement
+
+O Higgsfield não reivindica a titularidade das saídas nem restringe seu
+uso comercial. A plataforma não garante exclusividade. Também se aplicam
+as políticas de uso dos fornecedores de cada modelo. Este aviso não
+concede licença independente para redistribuir músicas ou efeitos avulsos.

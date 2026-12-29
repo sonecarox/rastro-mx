@@ -1,0 +1,56 @@
+{
+  "model": "Native Three.js",
+  "method": "Independent parametric geometry, hand-built curves, numerical race decals, algorithmic color and normal maps, GLTFExporter",
+  "reference": {
+    "path": "comparison/reference.png",
+    "sha256": "54887129e9f3571ce90cf6b9ba30a50606a3737bc13075c1f5d0b20ffd6a484d"
+  },
+  "prompt": {
+    "path": "comparison/prompt.txt",
+    "sha256": "a851b077647f9fa1be2e0fb1b2dc30ab45ad7c2764260d252fffb869d1b82982"
+  },
+  "buildMs": 410.70000000298023,
+  "exportMs": 60.100000001490116,
+  "elapsedMs": 470.80000000447035,
+  "dimensions": [
+    0.829923152923584,
+    1.2788153165578842,
+    2.1697599697113037
+  ],
+  "minY": 0,
+  "startUtc": "2026-12-28T22:11:03.655Z",
+  "endUtc": "2026-12-28T22:11:04.128Z",
+  "verification": {
+    "wheelbaseM": 1.48,
+    "shockMaxSeparationM": 1.2412670766236366e-16,
+    "vertices": 90088,
+    "triangles": 93830
+  },
+  "timing": "Browser performance.now() covering construction of one motorcycle, procedural maps, batching and GLB export. Excludes app startup, asset transfer, authoring and visual review.",
+  "development": {
+    "startUtc": "2026-12-28T21:57:54.1875444Z",
+    "endUtc": "2026-12-28T22:04:48.978Z",
+    "elapsedMs": 414791,
+    "method": "Wall time to first verified GLB, including implementation and tool execution.",
+    "reviewedBuildUtc": "2026-12-28T22:11:04.524Z",
+    "reviewedBuildElapsedMs": 790337,
+    "reviewMethod": "Wall time from original model work start to this validation, including review iterations and tool execution."
+  },
+  "path": "public/assets/astra-control/bike.glb",
+  "bytes": 4152228,
+  "triangles": 93830,
+  "meshCount": 47,
+  "materials": 11,
+  "maps": [
+    "image/jpeg",
+    "image/jpeg",
+    "image/jpeg",
+    "image/jpeg",
+    "image/jpeg",
+    "image/jpeg"
+  ],
+  "sha256": "f839292eeb8ce68e22029a650cdcbc222cb8dd3e105aa46efe5e4df345dbed80",
+  "credits": 0,
+  "costUSD": null,
+  "costNote": "No Tripo calls for this control. Model inference, local electricity and hardware costs are not metered."
+}
